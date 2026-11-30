@@ -66,12 +66,15 @@ Install it once: Kroma updates itself. New versions download in the background a
 
 ## More in Kroma
 
+- **Recap narration (new in 0.4).** Kroma watches the video and reads its subtitles, then writes a narration that retells the story, timed to the picture, for one narrator voice. Pick the tone, and nonstop or only between the dialogue. [Recap narration →](https://heang-dev.github.io/kroma/docs/0.4/translation/#recap-narration)
+- **One look for the whole series (new in 0.4).** Style one episode, then give the other episodes its subtitle style, logos and blur boxes, cover design, format, language and voice-over setup, from **Style → Whole series** or as Batch's first step.
+- **Voices with feeling (new in 0.4).** An emotion for each line (happy, sad, whisper, shouting, or your own word), see how much each line is sped up, and let **Fix long lines** rewrite the ones that run too fast. [Timing and emotion →](https://heang-dev.github.io/kroma/docs/0.4/characters-and-voices/#timing-and-emotion)
 - **Batch.** Add many videos at once, from the Download Center or your project files, choose the steps once (subtitles, translate, characters, voice-over, hide the original subtitles, style, export, covers, post text) and press **Process**. Each video goes through every step while you do something else, then waits in **Ready to post** so you check it first.
 - **The right format for each platform.** YouTube gets 16:9; TikTok, Facebook and Reels get 9:16. Kroma exports each format it needs and uploads the right file to each platform.
 - **Download Center.** Paste a whole series, a playlist or a channel, tick the episodes you want, and each video becomes its own project, numbered in a folder. The queue keeps going while you work and picks up after a restart.
-- **Series glossary, my styles and episode covers.** One spelling for every name across a series, your subtitle look saved for every project, and a numbered thumbnail for every episode. [Release notes →](https://heang-dev.github.io/kroma/docs/0.3/release-notes/)
+- **Series glossary, my styles and episode covers.** One spelling for every name across a series, your subtitle look saved for every project, and a numbered thumbnail for every episode. [Release notes →](https://heang-dev.github.io/kroma/docs/0.4/release-notes/)
 - **Story studio.** Write a story one line per speaker, give every character a voice, and Kroma reads it aloud. Save the audio with its subtitles.
-- **A voice engine built in.** One button installs it on your computer, or run it on a free Google Colab GPU. [Voice engine →](https://heang-dev.github.io/kroma/docs/0.3/voice-engine/)
+- **A voice engine built in.** One button installs it on your computer, or run it on a free Google Colab GPU. [Voice engine →](https://heang-dev.github.io/kroma/docs/0.4/voice-engine/)
 - **Notifications.** A bell in the title bar keeps everything that finished or failed, with **Retry** or **Open**, and your computer tells you when Kroma is in the background.
 
 ## About this repository
