@@ -1,0 +1,21 @@
+# Tests for the stats job, on every change to it (kept out of the hourly run, so a broken test never stops stats).
+name: Test stats job
+
+on:
+  push:
+    paths: ["scripts/**", ".github/workflows/**"]
+  pull_request:
+    paths: ["scripts/**", ".github/workflows/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test "scripts/*.test.mjs"
