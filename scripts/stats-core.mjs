@@ -42,9 +42,9 @@ export function siteClicks(hits) {
 	return out;
 }
 
-/** Milestones in (prevTotal, total] not posted yet. */
-export function newMilestones(prevTotal, total, done) {
-	return MILESTONES.filter((m) => m > prevTotal && m <= total && !done.includes(m));
+/** Milestones reached and not posted yet (including one whose post failed earlier). */
+export function newMilestones(total, done) {
+	return MILESTONES.filter((m) => m <= total && !done.includes(m));
 }
 
 const localDate = (iso) => new Date(Date.parse(iso) + TZ_HOURS * 3600_000).toISOString().slice(0, 10);
@@ -71,7 +71,7 @@ export function advance(prev, sample, nowIso) {
 	for (const k of ["mac", "windows", "appimage", "deb"]) site[k] = (site[k] ?? 0) + (sample.clicks?.[k] ?? 0);
 	const countriesSeen = [...new Set([...(p?.countriesSeen ?? []), ...(sample.countries ?? [])])].sort();
 	const done = p?.last.milestones ?? [];
-	const fresh = seeded ? [] : newMilestones(p.downloads.total, downloads.total, done);
+	const fresh = seeded ? [] : newMilestones(downloads.total, done);
 	const milestones = seeded ? MILESTONES.filter((m) => m <= downloads.total) : [...done, ...fresh].sort((a, b) => a - b);
 	const next = {
 		updated: nowIso,
@@ -81,7 +81,8 @@ export function advance(prev, sample, nowIso) {
 		visitors: (p?.visitors ?? 0) + (sample.visitors ?? 0),
 		countries: countriesSeen.length,
 		countriesSeen,
-		last: { runAt: sample.windowEnd, milestones, dailyPostDate: p?.last.dailyPostDate ?? localDate(nowIso), daily: p?.last.daily ?? null },
+		// No GoatCounter numbers this run (failed or not set up): the window stays, so the next run reads it.
+		last: { runAt: sample.windowEnd ?? p?.last.runAt ?? null, milestones, dailyPostDate: p?.last.dailyPostDate ?? localDate(nowIso), daily: p?.last.daily ?? null },
 		newMilestones: fresh,
 	};
 	if (seeded) next.last.daily = snapshot(next);
@@ -141,4 +142,26 @@ export function dailyMessage(state, extras = {}) {
 /** After posting the summary: today's snapshot becomes the base for tomorrow's. */
 export function markDaily(state, nowIso) {
 	return { ...state, last: { ...state.last, dailyPostDate: localDate(nowIso), daily: snapshot(state) } };
+}
+
+const HOUR = 3600_000;
+
+/**
+ * The GoatCounter window for this run. GoatCounter counts by the hour and its `end` is inclusive, so the window ends
+ * one second before the hour this run stops at (`runAt`); the next run starts at `runAt`, and no hour is read twice.
+ */
+export function goatWindow(prevRunAt, now) {
+	const runAt = new Date(Math.floor(now.getTime() / HOUR) * HOUR);
+	const start = prevRunAt ?? new Date(runAt.getTime() - HOUR).toISOString();
+	return { start, end: new Date(runAt.getTime() - 1000).toISOString(), runAt: runAt.toISOString() };
+}
+
+/** The previous stats.json: null when there is none (first run), an error when it's there but broken. */
+export function parsePrev(text) {
+	return text.trim() ? JSON.parse(text) : null;
+}
+
+/** Milestones whose Discord post failed go back to "not posted", so the next run posts them. */
+export function forgetMilestones(state, failed) {
+	return { ...state, last: { ...state.last, milestones: state.last.milestones.filter((m) => !failed.includes(m)) } };
 }

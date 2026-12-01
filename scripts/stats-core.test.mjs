@@ -52,8 +52,8 @@ test("hourly message only when there are new downloads", () => {
 });
 
 test("newMilestones fires each crossed milestone once", () => {
-	assert.deepEqual(newMilestones(240, 510, [100]), [250, 500]);
-	assert.deepEqual(newMilestones(240, 510, [100, 250, 500]), []);
+	assert.deepEqual(newMilestones(510, [100]), [250, 500]);
+	assert.deepEqual(newMilestones(510, [100, 250, 500]), []);
 	assert.match(milestoneMessage(1000), /1,000 downloads/);
 });
 
@@ -96,4 +96,35 @@ test("markDaily makes today's numbers the base for tomorrow's summary", async ()
 test("dailyMessage leaves out countries until there are some", () => {
 	const a = advance(null, sample(), "2026-12-01T10:07:00Z");
 	assert.doesNotMatch(dailyMessage(a), /0 countries/);
+});
+
+test("fix: the GoatCounter window ends one second before the hour it stops at, so no hour is read twice", async () => {
+	const { goatWindow } = await import("./stats-core.mjs");
+	assert.deepEqual(goatWindow("2026-12-01T10:00:00.000Z", new Date("2026-12-01T11:27:00Z")), { start: "2026-12-01T10:00:00.000Z", end: "2026-12-01T10:59:59.000Z", runAt: "2026-12-01T11:00:00.000Z" });
+	assert.deepEqual(goatWindow(undefined, new Date("2026-12-01T11:27:00Z")), { start: "2026-12-01T10:00:00.000Z", end: "2026-12-01T10:59:59.000Z", runAt: "2026-12-01T11:00:00.000Z" });
+});
+
+test("fix: a broken previous stats.json stops the run instead of starting over", async () => {
+	const { parsePrev } = await import("./stats-core.mjs");
+	assert.equal(parsePrev(""), null);
+	assert.equal(parsePrev("  \n"), null);
+	assert.deepEqual(parsePrev('{"a":1}'), { a: 1 });
+	assert.throws(() => parsePrev("{broken"));
+});
+
+test("fix: without GoatCounter numbers the window doesn't move, but GitHub totals still update", () => {
+	const a = advance(null, sample(), "2026-12-01T10:07:00Z");
+	const b = advance(a, { github: gh(300), clicks: null, visitors: 0, countries: [], windowEnd: null }, "2026-12-01T11:07:00Z");
+	assert.equal(b.last.runAt, a.last.runAt);
+	assert.equal(b.downloads.total, 300);
+});
+
+test("fix: milestones whose post failed are posted again next run", async () => {
+	const { forgetMilestones } = await import("./stats-core.mjs");
+	const a = advance(null, sample(), "2026-12-01T10:07:00Z");
+	const b = advance(a, sample({ github: gh(520), windowEnd: "2026-12-01T11:00:00Z" }), "2026-12-01T11:07:00Z");
+	const c = forgetMilestones(b, [500]);
+	assert.deepEqual(c.last.milestones, [100, 250]);
+	const d = advance(c, sample({ github: gh(521), windowEnd: "2026-12-01T12:00:00Z" }), "2026-12-01T12:07:00Z");
+	assert.deepEqual(d.newMilestones, [500]);
 });

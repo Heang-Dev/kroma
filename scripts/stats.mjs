@@ -4,11 +4,12 @@
 //
 // Env: GITHUB_TOKEN, GITHUB_REPOSITORY (default Heang-Dev/kroma), GOATCOUNTER_CODE, GOATCOUNTER_TOKEN,
 //      DISCORD_STATS_WEBHOOK, PREV (previous stats.json path), OUT (where to write), DRY_RUN=1 (print, don't post).
-// A GitHub failure exits 1. A GoatCounter failure writes nothing and posts nothing: the next run covers the gap.
+// A GitHub failure, or a broken previous stats.json, exits 1 without writing. A GoatCounter failure still updates the
+// GitHub numbers, keeps the GoatCounter window for the next run, and exits 1 so the failure shows in Actions.
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
-import { advance, dailyDue, dailyMessage, hourlyMessage, installerTotals, markDaily, milestoneMessage, siteClicks } from "./stats-core.mjs";
+import { advance, dailyDue, dailyMessage, forgetMilestones, goatWindow, hourlyMessage, installerTotals, markDaily, milestoneMessage, parsePrev, siteClicks } from "./stats-core.mjs";
 
 const env = process.env;
 const REPO = env.GITHUB_REPOSITORY || "Heang-Dev/kroma";
@@ -70,52 +71,54 @@ async function dailyExtras(endIso) {
 	return { topCountries: fmt(locs.stats), topReferrers: fmt(refs.stats) };
 }
 
+/** Posts to Discord; true when it went through (a dry run always does). */
 async function post(content) {
-	if (DRY || !env.DISCORD_STATS_WEBHOOK) return console.log(`[discord] ${content}\n`);
-	const res = await fetch(`${env.DISCORD_STATS_WEBHOOK}?wait=true`, {
-		method: "POST",
-		headers: { "Content-Type": "application/json", "User-Agent": "kroma-stats" },
-		body: JSON.stringify({ username: "Kroma Stats", content, allowed_mentions: { parse: [] } }),
-	});
-	if (!res.ok) console.error(`Discord answered ${res.status}`);
-}
-
-function readPrev() {
-	try {
-		const text = env.PREV ? readFileSync(env.PREV, "utf8").trim() : "";
-		return text ? JSON.parse(text) : null;
-	} catch {
-		return null;
+	if (DRY || !env.DISCORD_STATS_WEBHOOK) {
+		console.log(`[discord] ${content}\n`);
+		return true;
 	}
+	try {
+		const res = await fetch(`${env.DISCORD_STATS_WEBHOOK}?wait=true`, {
+			method: "POST",
+			headers: { "Content-Type": "application/json", "User-Agent": "kroma-stats" },
+			body: JSON.stringify({ username: "Kroma Stats", content, allowed_mentions: { parse: [] } }),
+			signal: AbortSignal.timeout(30_000),
+		});
+		if (res.ok) return true;
+		console.error(`Discord answered ${res.status}`);
+	} catch (err) {
+		console.error(`Discord: ${err.message}`);
+	}
+	return false;
 }
 
 async function main() {
 	const now = new Date();
 	const nowIso = now.toISOString();
-	const prev = readPrev();
-	// GoatCounter counts by the hour: ask for whole hours since the last run (a missed run is covered here).
-	const end = new Date(Math.floor(now.getTime() / HOUR) * HOUR).toISOString();
-	const start = prev?.last?.runAt ?? new Date(Date.parse(end) - HOUR).toISOString();
+	// A broken previous stats.json stops here (exit 1): starting over would reset the public totals.
+	const prev = parsePrev(env.PREV ? readFileSync(env.PREV, "utf8") : "");
+	// Whole hours since the last run (a missed run is covered here), never reading an hour twice.
+	const { start, end, runAt } = goatWindow(prev?.last?.runAt, now);
 
 	const github = installerTotals(await githubReleases());
-	let gc;
+	let gc = null;
+	let goatFailed = false;
 	try {
 		gc = await goatcounterSample(start, end);
 	} catch (err) {
-		console.error(`GoatCounter: ${err.message}. Nothing written; the next run covers this hour.`);
-		return;
+		goatFailed = true;
+		console.error(`GoatCounter: ${err.message}. GitHub numbers updated; the next run reads these hours again.`);
 	}
-	const sample = { github, clicks: gc?.clicks, visitors: gc?.visitors ?? 0, countries: gc?.countries ?? [], windowEnd: end };
+	const sample = { github, clicks: gc?.clicks ?? null, visitors: gc?.visitors ?? 0, countries: gc?.countries ?? [], windowEnd: gc ? runAt : null };
 	let next = advance(prev, sample, nowIso);
 	const seeded = !prev?.last?.runAt;
 
 	const hourly = hourlyMessage(prev, next);
 	if (hourly) await post(hourly);
-	for (const m of next.newMilestones) await post(milestoneMessage(m));
-	if (!seeded && dailyDue(nowIso, next.last.dailyPostDate)) {
-		await post(dailyMessage(next, await dailyExtras(end)));
-		next = markDaily(next, nowIso);
-	}
+	const failed = [];
+	for (const m of next.newMilestones) if (!(await post(milestoneMessage(m)))) failed.push(m);
+	if (failed.length) next = forgetMilestones(next, failed);
+	if (!seeded && dailyDue(nowIso, next.last.dailyPostDate) && (await post(dailyMessage(next, await dailyExtras(end))))) next = markDaily(next, nowIso);
 
 	const { newMilestones, ...out } = next;
 	const json = `${JSON.stringify(out, null, 2)}\n`;
@@ -125,6 +128,7 @@ async function main() {
 	}
 	if (DRY || !env.OUT) console.log(json);
 	console.log(`downloads ${out.downloads.total} · site clicks ${out.siteDownloads.total} · visitors ${out.visitors} · countries ${out.countries}${seeded ? " · first run (seeded, nothing posted)" : ""}`);
+	if (goatFailed) process.exitCode = 1;
 }
 
 main().catch((err) => {

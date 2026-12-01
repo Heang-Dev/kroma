@@ -26,8 +26,16 @@ jobs:
       - name: Test
         run: node --test "scripts/*.test.mjs"
       - name: Previous stats
+        # No stats branch yet: start fresh. Any other failure stops the run, so the totals are never reset by accident.
         run: |
-          git fetch --depth=1 origin stats 2>/dev/null && git show origin/stats:stats.json > prev.json || : > prev.json
+          set +e
+          git ls-remote --exit-code --heads origin stats > /dev/null
+          code=$?
+          set -e
+          if [ "$code" = 2 ]; then : > prev.json; exit 0; fi
+          [ "$code" = 0 ] || { echo "Can't read the stats branch (git ls-remote exit $code)"; exit 1; }
+          git fetch --depth=1 origin stats
+          git show origin/stats:stats.json > prev.json
       - name: Collect and post
         run: node scripts/stats.mjs
         env:
