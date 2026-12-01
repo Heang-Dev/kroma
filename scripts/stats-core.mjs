@@ -113,7 +113,7 @@ export function hourlyMessage(prev, next) {
 	const hours = Math.round((Date.parse(next.last.runAt) - Date.parse(prev.last.runAt)) / 3600_000);
 	const parts = [`📥 **${plural(Math.max(installs, 0), "new download")}**${installs > 0 && byPlatform(d) ? ` (${byPlatform(d)})` : ""}`];
 	if (clicks > 0) parts.push(plural(clicks, "click on the site", "clicks on the site"));
-	parts.push(`${plural(visits, "visit")} ${hours > 1 ? `in the last ${hours} hours` : "this hour"}`);
+	if (visits > 0) parts.push(`${plural(visits, "visit")} ${hours > 1 ? `in the last ${hours} hours` : "this hour"}`);
 	return parts.join(" · ");
 }
 

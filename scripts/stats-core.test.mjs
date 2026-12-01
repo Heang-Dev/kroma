@@ -158,3 +158,9 @@ test("better: referrer and country names can't add links or formatting to Discor
 	assert.equal(cleanName("facebook.com"), "facebook.com");
 	assert.equal(cleanName("x".repeat(80)).length, 40);
 });
+
+test("better: the hourly post leaves out visits when there were none", () => {
+	const a = advance(null, sample(), "2026-12-01T10:07:00Z");
+	const b = advance(a, sample({ github: gh(275), windowEnd: "2026-12-01T11:00:00Z" }), "2026-12-01T11:07:00Z");
+	assert.doesNotMatch(hourlyMessage(a, b), /visit/);
+});
