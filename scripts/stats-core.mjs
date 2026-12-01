@@ -65,7 +65,9 @@ export function advance(prev, sample, nowIso) {
 	const p = seeded ? null : prev;
 	const max = (a, b) => Math.max(a ?? 0, b ?? 0);
 	const g = sample.github;
-	const downloads = { total: max(p?.downloads.total, g.total), mac: max(p?.downloads.mac, g.mac), windows: max(p?.downloads.windows, g.windows), linux: max(p?.downloads.linux, g.linux) };
+	// Each platform only grows (a deleted release can't lower it), and the total is always their sum.
+	const downloads = { mac: max(p?.downloads.mac, g.mac), windows: max(p?.downloads.windows, g.windows), linux: max(p?.downloads.linux, g.linux) };
+	downloads.total = downloads.mac + downloads.windows + downloads.linux;
 	const site = { ...(p?.siteDownloads ?? { mac: 0, windows: 0, appimage: 0, deb: 0 }) };
 	delete site.total;
 	for (const k of ["mac", "windows", "appimage", "deb"]) site[k] = (site[k] ?? 0) + (sample.clicks?.[k] ?? 0);
@@ -107,10 +109,11 @@ export function hourlyMessage(prev, next) {
 	const installs = next.downloads.total - prev.downloads.total;
 	const clicks = next.siteDownloads.total - prev.siteDownloads.total;
 	if (installs <= 0 && clicks <= 0) return null;
-	const visitors = next.visitors - prev.visitors;
+	const visits = next.visitors - prev.visitors;
+	const hours = Math.round((Date.parse(next.last.runAt) - Date.parse(prev.last.runAt)) / 3600_000);
 	const parts = [`📥 **${plural(Math.max(installs, 0), "new download")}**${installs > 0 && byPlatform(d) ? ` (${byPlatform(d)})` : ""}`];
 	if (clicks > 0) parts.push(plural(clicks, "click on the site", "clicks on the site"));
-	parts.push(`${plural(visitors, "visitor")} this hour`);
+	parts.push(`${plural(visits, "visit")} ${hours > 1 ? `in the last ${hours} hours` : "this hour"}`);
 	return parts.join(" · ");
 }
 
@@ -131,10 +134,10 @@ export function dailyMessage(state, extras = {}) {
 	const lines = [
 		"📊 **Kroma Studio · daily summary**",
 		`📥 ${plural(now.downloads - base.downloads, "download")}${byPlatform(d) ? ` (${byPlatform(d)})` : ""} · ${plural(now.siteDownloads - base.siteDownloads, "click on the site", "clicks on the site")}`,
-		`👀 ${plural(now.visitors - base.visitors, "visitor")} · 🔄 ${plural(now.updateChecks - base.updateChecks, "update check")} (≈ apps in use, Windows + Linux)`,
+		`👀 ${plural(now.visitors - base.visitors, "visit")} · 🔄 ${plural(now.updateChecks - base.updateChecks, "update check")} (≈ apps in use, Windows + Linux)`,
 	];
-	if (extras.topCountries?.length) lines.push(`🌏 ${extras.topCountries.join(", ")}`);
-	if (extras.topReferrers?.length) lines.push(`🔗 ${extras.topReferrers.join(", ")}`);
+	if (extras.topCountries?.length) lines.push(`🌏 ${extras.label ? `${extras.label}: ` : ""}${extras.topCountries.join(", ")}`);
+	if (extras.topReferrers?.length) lines.push(`🔗 ${extras.label ? `${extras.label}: ` : ""}${extras.topReferrers.join(", ")}`);
 	lines.push(`Σ ${plural(state.downloads.total, "download")} in total${state.countries > 0 ? ` · people in ${plural(state.countries, "country", "countries")}` : ""}`);
 	return lines.join("\n");
 }
@@ -164,4 +167,22 @@ export function parsePrev(text) {
 /** Milestones whose Discord post failed go back to "not posted", so the next run posts them. */
 export function forgetMilestones(state, failed) {
 	return { ...state, last: { ...state.last, milestones: state.last.milestones.filter((m) => !failed.includes(m)) } };
+}
+
+/** Yesterday in Cambodia, as a GoatCounter range (it reports countries and referrers by whole days). */
+export function yesterdayRange(nowIso) {
+	const today = localDate(nowIso);
+	const startOfToday = Date.parse(`${today}T00:00:00Z`) - TZ_HOURS * HOUR;
+	return { start: new Date(startOfToday - 24 * HOUR).toISOString(), end: new Date(startOfToday - 1000).toISOString(), label: localDate(new Date(startOfToday - 1).toISOString()) };
+}
+
+/** A referrer or country name safe to put in a Discord message: no links, no formatting, no mentions, 40 characters at most. */
+export function cleanName(name) {
+	return String(name)
+		.replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1 $2")
+		.replace(/[a-z]+:\/\//gi, "")
+		.replace(/[*_`~|>\[\]()@#<]/g, "")
+		.replace(/\s+/g, " ")
+		.trim()
+		.slice(0, 40);
 }

@@ -48,7 +48,7 @@ test("hourly message only when there are new downloads", () => {
 	assert.match(msg, /Windows 2/);
 	assert.match(msg, /Mac 1/);
 	assert.match(msg, /2 clicks on the site/);
-	assert.match(msg, /41 visitors/);
+	assert.match(msg, /41 visits this hour/);
 });
 
 test("newMilestones fires each crossed milestone once", () => {
@@ -76,7 +76,7 @@ test("dailyMessage reports the day's change from the last daily snapshot", () =>
 	const msg = dailyMessage(b, { topCountries: ["Cambodia 20", "Thailand 5"], topReferrers: ["facebook.com 12"] });
 	assert.match(msg, /10 downloads/);
 	assert.match(msg, /4 clicks on the site/);
-	assert.match(msg, /30 visitors/);
+	assert.match(msg, /30 visits/);
 	assert.match(msg, /15 update checks/);
 	assert.match(msg, /Cambodia 20/);
 	assert.match(msg, /facebook\.com 12/);
@@ -127,4 +127,34 @@ test("fix: milestones whose post failed are posted again next run", async () => 
 	assert.deepEqual(c.last.milestones, [100, 250]);
 	const d = advance(c, sample({ github: gh(521), windowEnd: "2026-12-01T12:00:00Z" }), "2026-12-01T12:07:00Z");
 	assert.deepEqual(d.newMilestones, [500]);
+});
+
+test("better: the daily summary's countries and referrers cover exactly yesterday in Cambodia", async () => {
+	const { yesterdayRange } = await import("./stats-core.mjs");
+	assert.deepEqual(yesterdayRange("2026-12-02T02:07:00Z"), { start: "2026-11-30T17:00:00.000Z", end: "2026-12-01T16:59:59.000Z", label: "2026-12-01" });
+});
+
+test("better: posts say visits (GoatCounter counts a visit per page) and name the real span after missed runs", () => {
+	const a = advance(null, sample(), "2026-12-01T10:07:00Z");
+	const one = advance(a, sample({ github: gh(275), visitors: 4, windowEnd: "2026-12-01T11:00:00Z" }), "2026-12-01T11:07:00Z");
+	assert.match(hourlyMessage(a, one), /4 visits this hour/);
+	const three = advance(one, sample({ github: gh(276), visitors: 9, windowEnd: "2026-12-01T14:00:00Z" }), "2026-12-01T14:07:00Z");
+	assert.match(hourlyMessage(one, three), /9 visits in the last 3 hours/);
+	assert.match(dailyMessage(three), /visits/);
+	assert.doesNotMatch(dailyMessage(three), /visitor/);
+});
+
+test("better: the platform split always adds up to the total", () => {
+	const a = advance(null, sample({ github: gh(274, { mac: 10, windows: 260, linux: 4 }) }), "2026-12-01T10:07:00Z");
+	const b = advance(a, sample({ github: { total: 270, mac: 12, windows: 254, linux: 4, updateChecks: 10 }, windowEnd: "2026-12-01T11:00:00Z" }), "2026-12-01T11:07:00Z");
+	assert.equal(b.downloads.total, b.downloads.mac + b.downloads.windows + b.downloads.linux);
+	assert.ok(b.downloads.total >= a.downloads.total);
+});
+
+test("better: referrer and country names can't add links or formatting to Discord", async () => {
+	const { cleanName } = await import("./stats-core.mjs");
+	assert.equal(cleanName("[click](https://evil.example)"), "click evil.example");
+	assert.equal(cleanName("**bold** _x_ `y` @everyone"), "bold x y everyone");
+	assert.equal(cleanName("facebook.com"), "facebook.com");
+	assert.equal(cleanName("x".repeat(80)).length, 40);
 });

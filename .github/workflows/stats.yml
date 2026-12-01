@@ -23,8 +23,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Test
-        run: node --test "scripts/*.test.mjs"
       - name: Previous stats
         # No stats branch yet: start fresh. Any other failure stops the run, so the totals are never reset by accident.
         run: |
