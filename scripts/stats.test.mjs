@@ -77,3 +77,12 @@ test("a broken previous stats.json stops the run without writing", async () => {
 	const net = fakeNet();
 	await assert.rejects(run({ env, fetch: net.fetch, now: new Date(), prevText: "{broken" }));
 });
+
+test("without GoatCounter set up, the job still moves on, so download posts keep working", async () => {
+	const net = fakeNet();
+	const noGoat = { DISCORD_STATS_WEBHOOK: env.DISCORD_STATS_WEBHOOK, GITHUB_TOKEN: "g" };
+	const r = await run({ env: noGoat, fetch: net.fetch, now: new Date("2026-12-01T12:07:00Z"), prevText: prev() });
+	assert.equal(r.out.last.runAt, "2026-12-01T12:00:00.000Z");
+	assert.equal(r.exitCode, 0);
+	assert.ok(net.calls.some((c) => c.url.startsWith("https://discord.com")), "the new downloads were posted");
+});

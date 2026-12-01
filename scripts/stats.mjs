@@ -125,7 +125,7 @@ export async function run({ env, fetch, now, prevText, log = () => {} }) {
 		goatFailed = true;
 		log(`GoatCounter: ${err.message}. GitHub numbers updated; the next run reads these hours again.`);
 	}
-	const sample = { github, clicks: gc?.clicks ?? null, visitors: gc?.visitors ?? 0, countries: gc?.countries ?? [], windowEnd: gc ? runAt : null };
+	const sample = { github, clicks: gc?.clicks ?? null, visitors: gc?.visitors ?? 0, countries: gc?.countries ?? [], windowEnd: goatFailed ? null : runAt };
 	let next = advance(prev, sample, nowIso);
 	const seeded = !prev?.last?.runAt;
 
