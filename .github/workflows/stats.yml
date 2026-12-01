@@ -1,0 +1,49 @@
+# Hourly site stats: GitHub download counts + GoatCounter → stats.json on the "stats" branch + Discord #site-stats.
+# Secrets: GOATCOUNTER_CODE, GOATCOUNTER_TOKEN, DISCORD_STATS_WEBHOOK. See scripts/stats.mjs.
+name: Site stats
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test
+        run: node --test "scripts/*.test.mjs"
+      - name: Previous stats
+        run: |
+          git fetch --depth=1 origin stats 2>/dev/null && git show origin/stats:stats.json > prev.json || : > prev.json
+      - name: Collect and post
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GOATCOUNTER_CODE: ${{ secrets.GOATCOUNTER_CODE }}
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          DISCORD_STATS_WEBHOOK: ${{ secrets.DISCORD_STATS_WEBHOOK }}
+          PREV: prev.json
+          OUT: out/stats.json
+      - name: Publish stats.json
+        if: hashFiles('out/stats.json') != ''
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          git init -q -b stats
+          git add stats.json
+          git -c user.name="Kroma Stats" -c user.email="Heang-Dev@users.noreply.github.com" commit -qm "Stats $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" stats

@@ -92,3 +92,8 @@ test("markDaily makes today's numbers the base for tomorrow's summary", async ()
 	assert.equal(c.last.daily.downloads, 300);
 	assert.match(dailyMessage(c), /📥 0 downloads/);
 });
+
+test("dailyMessage leaves out countries until there are some", () => {
+	const a = advance(null, sample(), "2026-12-01T10:07:00Z");
+	assert.doesNotMatch(dailyMessage(a), /0 countries/);
+});

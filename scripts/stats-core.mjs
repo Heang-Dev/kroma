@@ -134,7 +134,7 @@ export function dailyMessage(state, extras = {}) {
 	];
 	if (extras.topCountries?.length) lines.push(`🌏 ${extras.topCountries.join(", ")}`);
 	if (extras.topReferrers?.length) lines.push(`🔗 ${extras.topReferrers.join(", ")}`);
-	lines.push(`Σ ${plural(state.downloads.total, "download")} in total · people in ${plural(state.countries, "country", "countries")}`);
+	lines.push(`Σ ${plural(state.downloads.total, "download")} in total${state.countries > 0 ? ` · people in ${plural(state.countries, "country", "countries")}` : ""}`);
 	return lines.join("\n");
 }
 
