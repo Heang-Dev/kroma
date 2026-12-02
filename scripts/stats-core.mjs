@@ -52,7 +52,8 @@ const localHour = (iso) => new Date(Date.parse(iso) + TZ_HOURS * 3600_000).getUT
 const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0);
 
 function snapshot(s) {
-	return { downloads: s.downloads.total, byPlatform: { mac: s.downloads.mac, windows: s.downloads.windows, linux: s.downloads.linux }, updateChecks: s.updateChecks, siteDownloads: s.siteDownloads.total, visitors: s.visitors };
+	const sd = s.siteDownloads;
+	return { downloads: s.downloads.total, updateChecks: s.updateChecks, siteDownloads: sd.total, site: { mac: sd.mac ?? 0, windows: sd.windows ?? 0, appimage: sd.appimage ?? 0, deb: sd.deb ?? 0 }, visitors: s.visitors };
 }
 
 /**
@@ -72,9 +73,14 @@ export function advance(prev, sample, nowIso) {
 	delete site.total;
 	for (const k of ["mac", "windows", "appimage", "deb"]) site[k] = (site[k] ?? 0) + (sample.clicks?.[k] ?? 0);
 	const countriesSeen = [...new Set([...(p?.countriesSeen ?? []), ...(sample.countries ?? [])])].sort();
-	const done = p?.last.milestones ?? [];
-	const fresh = seeded ? [] : newMilestones(downloads.total, done);
-	const milestones = seeded ? MILESTONES.filter((m) => m <= downloads.total) : [...done, ...fresh].sort((a, b) => a - b);
+	const done0 = p?.last.milestones ?? [];
+	// Milestones follow real downloads from the site. GitHub's total is mostly bots fetching every file of every
+	// release and installed apps downloading their updates, so it's reported, never celebrated.
+	const siteTotal = sum(site);
+	// A milestone above the site total can't have been reached (older state counted GitHub's total): post it then.
+	const done = done0.filter((m) => m <= (p?.siteDownloads?.total ?? 0));
+	const fresh = seeded ? [] : newMilestones(siteTotal, done);
+	const milestones = seeded ? MILESTONES.filter((m) => m <= siteTotal) : [...done, ...fresh].sort((a, b) => a - b);
 	const next = {
 		updated: nowIso,
 		downloads,
@@ -92,33 +98,39 @@ export function advance(prev, sample, nowIso) {
 }
 
 const plural = (n, one, many = `${one}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
-const byPlatform = (d) =>
+const bySitePlatform = (d) =>
 	[
 		["Windows", d.windows],
 		["Mac", d.mac],
-		["Linux", d.linux],
+		["AppImage", d.appimage],
+		[".deb", d.deb],
 	]
 		.filter(([, n]) => n > 0)
 		.map(([name, n]) => `${name} ${n}`)
 		.join(", ");
+const diff = (a, b) => ({ mac: (a.mac ?? 0) - (b.mac ?? 0), windows: (a.windows ?? 0) - (b.windows ?? 0), appimage: (a.appimage ?? 0) - (b.appimage ?? 0), deb: (a.deb ?? 0) - (b.deb ?? 0) });
+const GITHUB_LABEL = "GitHub downloads (incl. bots and updates)";
 
-/** The hourly post, or null when there are no new downloads (visitors alone never post). */
+/**
+ * The hourly post, or null when nobody downloaded from the site. GitHub's count goes along as context only: it moves
+ * on every release from bots and from installed apps updating themselves, which is no news.
+ */
 export function hourlyMessage(prev, next) {
 	if (!prev?.last?.runAt) return null;
-	const d = { mac: next.downloads.mac - prev.downloads.mac, windows: next.downloads.windows - prev.downloads.windows, linux: next.downloads.linux - prev.downloads.linux };
-	const installs = next.downloads.total - prev.downloads.total;
 	const clicks = next.siteDownloads.total - prev.siteDownloads.total;
-	if (installs <= 0 && clicks <= 0) return null;
+	if (clicks <= 0) return null;
+	const split = bySitePlatform(diff(next.siteDownloads, prev.siteDownloads));
+	const github = next.downloads.total - prev.downloads.total;
 	const visits = next.visitors - prev.visitors;
 	const hours = Math.round((Date.parse(next.last.runAt) - Date.parse(prev.last.runAt)) / 3600_000);
-	const parts = [`📥 **${plural(Math.max(installs, 0), "new download")}**${installs > 0 && byPlatform(d) ? ` (${byPlatform(d)})` : ""}`];
-	if (clicks > 0) parts.push(plural(clicks, "click on the site", "clicks on the site"));
+	const parts = [`📥 **${plural(clicks, "download from the site", "downloads from the site")}**${split ? ` (${split})` : ""}`];
+	if (github > 0) parts.push(`${github.toLocaleString("en-US")} ${GITHUB_LABEL}`);
 	if (visits > 0) parts.push(`${plural(visits, "visit")} ${hours > 1 ? `in the last ${hours} hours` : "this hour"}`);
 	return parts.join(" · ");
 }
 
 export function milestoneMessage(m) {
-	return `🎉 Kroma Studio passed **${m.toLocaleString("en-US")} downloads**!`;
+	return `🎉 Kroma Studio passed **${m.toLocaleString("en-US")} downloads from the website**!`;
 }
 
 /** Whether today's summary (Cambodia time) is due: after 09:00 and not posted yet today. */
@@ -130,15 +142,15 @@ export function dailyDue(nowIso, lastDailyDate) {
 export function dailyMessage(state, extras = {}) {
 	const base = state.last.daily ?? snapshot(state);
 	const now = snapshot(state);
-	const d = { mac: now.byPlatform.mac - base.byPlatform.mac, windows: now.byPlatform.windows - base.byPlatform.windows, linux: now.byPlatform.linux - base.byPlatform.linux };
+	const split = bySitePlatform(diff(now.site, base.site ?? {}));
 	const lines = [
 		"📊 **Kroma Studio · daily summary**",
-		`📥 ${plural(now.downloads - base.downloads, "download")}${byPlatform(d) ? ` (${byPlatform(d)})` : ""} · ${plural(now.siteDownloads - base.siteDownloads, "click on the site", "clicks on the site")}`,
+		`📥 ${plural(now.siteDownloads - base.siteDownloads, "download from the site", "downloads from the site")}${split ? ` (${split})` : ""} · ${(now.downloads - base.downloads).toLocaleString("en-US")} ${GITHUB_LABEL}`,
 		`👀 ${plural(now.visitors - base.visitors, "visit")} · 🔄 ${plural(now.updateChecks - base.updateChecks, "update check")} (≈ apps in use, Windows + Linux)`,
 	];
 	if (extras.topCountries?.length) lines.push(`🌏 ${extras.label ? `${extras.label}: ` : ""}${extras.topCountries.join(", ")}`);
 	if (extras.topReferrers?.length) lines.push(`🔗 ${extras.label ? `${extras.label}: ` : ""}${extras.topReferrers.join(", ")}`);
-	lines.push(`Σ ${plural(state.downloads.total, "download")} in total${state.countries > 0 ? ` · people in ${plural(state.countries, "country", "countries")}` : ""}`);
+	lines.push(`Σ ${plural(state.siteDownloads.total, "download")} from the site · ${state.downloads.total.toLocaleString("en-US")} on GitHub${state.countries > 0 ? ` · people in ${plural(state.countries, "country", "countries")}` : ""}`);
 	return lines.join("\n");
 }
 

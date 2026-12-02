@@ -4,7 +4,11 @@ name: Site stats
 
 on:
   schedule:
-    - cron: "7 * * * *"
+    # Hourly. GitHub may start scheduled runs late (or, for a new workflow, not at all for a while), so a release
+    # also starts a run.
+    - cron: "17 * * * *"
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
