@@ -1,0 +1,623 @@
+1:"$Sreact.fragment"
+3:"/kroma/_next/static/chunks/1ua2kfq9s-me6.js"
+4:"/kroma/_next/static/chunks/0-usg6geh6c_k.js"
+5:"/kroma/_next/static/chunks/1a4ohd0pkdhou.js"
+6:"/kroma/_next/static/chunks/2m9t-wks40qyw.js"
+7:"/kroma/_next/static/chunks/2enz2favowd42.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+b:I[69604,["$3","$4","$5","$6","$7"],"PageViews"]
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5","$6","$7"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6","$7"],"$16"]
+18:"$Sreact.suspense"
+1a:I[68027,["$3","$4","$5","$6","$7"],"default",1]
+:HL["/kroma/_next/static/chunks/3y6mpahfd4kln.css","style"]
+:HL["/kroma/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kroma/_next/static/media/ac3f6c3e4821ab39-s.p.3dytz707x2doa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kroma/_next/static/media/ecc70a8daf50308c-s.p.2wf6rvog29rnd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+e:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",null,"$L12"]}],"p":false,"v":null}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"upgrade","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Q10"}]]
+d:[["children",{"s":{"n":"version","t":"d","k":"0.11","s":[]},"h":197120,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+c:[["children",{"s":"docs","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/kroma/_next/static/chunks/0wtvpw928qwfy.js","async":true,"nonce":"$undefined"}]],["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":null},"c":"$Qd"}]]
+0:{"P":null,"c":["","docs","0.11","upgrade",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kroma/_next/static/chunks/3y6mpahfd4kln.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/kroma/_next/static/chunks/1ua2kfq9s-me6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/kroma/_next/static/chunks/0-usg6geh6c_k.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/kroma/_next/static/chunks/1a4ohd0pkdhou.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/kroma/_next/static/chunks/2m9t-wks40qyw.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/kroma/_next/static/chunks/2enz2favowd42.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"z61v7q_variable -suo1a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(a){try{let b=document.documentElement,c=location.pathname.slice(a.length)||\"/\",d=\"/km\"===c||c.startsWith(\"/km/\");b.lang=d?\"km\":\"en\";let e=localStorage.getItem(\"kroma-theme\");b.classList.toggle(\"dark\",e?\"dark\"===e:matchMedia(\"(prefers-color-scheme: dark)\").matches);let f=localStorage.getItem(\"kroma-lang\"),g=!1;try{let b=new URL(document.referrer);g=b.origin===location.origin&&(b.pathname+\"/\").startsWith(a+\"/\")}catch{}if(!f||g)return;let h=location.search+location.hash;\"km\"!==f||d?\"en\"===f&&d&&location.replace(a+(c.slice(3)||\"/\")+h):location.replace(a+\"/km\"+(\"/\"===c?\"/\":c)+h)}catch{}})(\"/kroma\")"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.hostname===\"heang-dev.github.io\"){var s=document.createElement(\"script\");s.async=true;s.src=\"https://gc.zgo.at/count.js\";s.setAttribute(\"data-goatcounter\",\"https://kromastudio.goatcounter.com/count\");document.head.appendChild(s)}"}}]]}],["$","body",null,{"className":"flex min-h-svh flex-col","children":["$L2",["$","div",null,{"className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$La",["$","$Lb",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/kroma/_next/static/chunks/3y6mpahfd4kln.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"fH2w7pVKowytASYtlkaHZ"}
+1b:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+e:C
+12:["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1d:I[19738,["$3","$4","$5","$6","$7"],"HeaderBar"]
+1e:I[19738,["$3","$4","$5","$6","$7"],"FooterBar"]
+2:["$","$L1d",null,{"stars":2}]
+a:["$","$L1e",null,{"latest":{"version":"0.12.14","date":"2026-12-02T10:10:19Z"}}]
+1f:"/kroma/_next/static/chunks/0wtvpw928qwfy.js"
+20:I[22016,["$3","$4","$5","$6","$7","$1f"],""]
+21:I[32016,["$3","$4","$5","$6","$7","$1f"],"VersionPicker"]
+11:["$","div",null,{"className":"mx-auto w-[min(1280px,100%-32px)] grid grid-cols-1 gap-6 pt-6 pb-10 lg:gap-10 lg:pt-10 lg:grid-cols-[230px_1fr] xl:grid-cols-[230px_1fr_200px]","children":[["$","aside",null,{"className":"lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-100px)] lg:self-start lg:overflow-y-auto lg:pr-2","children":[["$","$L20",null,{"href":"/docs/0.11/","className":"mb-3 block text-xs tracking-wider text-muted-foreground uppercase no-underline hover:text-foreground","children":"Documentation"}],["$","$L21",null,{"versions":[{"version":"0.12","label":"0.12.x","released":"2026-12-01"},{"version":"0.11","label":"0.11.x","released":"2026-12-01"},{"version":"0.10","label":"0.10.x","released":"2026-12-01"},{"version":"0.9","label":"0.9.x","released":"2026-12-01"},{"version":"0.8","label":"0.8.x","released":"2026-11-30"},{"version":"0.7","label":"0.7.x","released":"2026-11-30"},{"version":"0.6","label":"0.6.x","released":"2026-11-30"},{"version":"0.5","label":"0.5.x","released":"2026-11-30"},{"version":"0.4","label":"0.4.x","released":"2026-11-30"},{"version":"0.3","label":"0.3.x","released":"2026-11-28"},{"version":"0.2","label":"0.2.x","released":"2026-11-28"},{"version":"0.1","label":"0.1.x","released":"2026-11-27"}],"current":"0.11","slug":"upgrade","slugsByVersion":{"0.12":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.11":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.10":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.9":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.8":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.7":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.6":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.5":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.4":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.3":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.2":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.1":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","characters-and-voices","voice-library","voice-engine","voice-cloning","posting","keyboard-shortcuts","projects-and-files","settings","troubleshooting","release-notes","upgrade"]},"lang":"en","latestLabel":"latest"}],"$L22"]}],"$L23","$L24"]}]
+25:I[45613,["$3","$4","$5","$6","$7","$1f"],"DocsNavToggle"]
+2a:I[5014,["$3","$4","$5","$6","$7","$1f"],"default"]
+2d:I[51896,["$3","$4","$5","$6","$7","$1f"],"DocsToc"]
+22:["$","$L25",null,{"current":"Upgrade guide","label":"Documentation","children":["$","nav",null,{"aria-label":"Documentation","className":"mt-5 grid gap-5","children":[["$","div","Getting started",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Getting started"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","installation",{"children":["$","$L20",null,{"href":"/docs/0.11/installation/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Installation"}]}],["$","li","configuration",{"children":["$","$L20",null,{"href":"/docs/0.11/configuration/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Add your keys"}]}],["$","li","updates",{"children":["$","$L20",null,{"href":"/docs/0.11/updates/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Updates"}]}],["$","li","the-editor",{"children":["$","$L20",null,{"href":"/docs/0.11/the-editor/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"The editor"}]}]]}]]}],["$","div","Making videos",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Making videos"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","first-video",{"children":["$","$L20",null,{"href":"/docs/0.11/first-video/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Your first video"}]}],["$","li","downloading",{"children":["$","$L20",null,{"href":"/docs/0.11/downloading/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Downloading videos"}]}],["$","li","subtitles",{"children":["$","$L20",null,{"href":"/docs/0.11/subtitles/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Subtitles"}]}],["$","li","translation",{"children":["$","$L20",null,{"href":"/docs/0.11/translation/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Translation"}]}],["$","li","style-and-objects",{"children":["$","$L20",null,{"href":"/docs/0.11/style-and-objects/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Style & objects"}]}],["$","li","export",{"children":["$","$L20",null,{"href":"/docs/0.11/export/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Export"}]}],["$","li","batch",{"children":["$","$L20",null,{"href":"/docs/0.11/batch/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Batch"}]}]]}]]}],"$L26","$L27","$L28","$L29"]}]}]
+2b:T9c19,<p>How to move from 0.10 to 0.11 (or from an older series), what changes, what stays the same, and how to go back to an older version.</p>
+<h2 id="from-0-10-to-0-11-nothing-to-do"><a class="anchor" href="#from-0-10-to-0-11-nothing-to-do" aria-hidden="true">#</a>From 0.10 to 0.11: nothing to do</h2><p>Kroma updates itself to 0.11 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles, glossaries, channel presets, brand and library carry over as they are, and projects look and sound exactly as before.</p>
+<p>A few things work a little differently:</p>
+<ul>
+<li><strong>Projects show as not exported once.</strong> Kroma now recognises an export by its files&#39; names rather than their full paths, so a project opened on another computer from a cloud library still matches its export. The first time, a project you exported before shows its <strong>Export</strong> step as not done, and <strong>Post</strong> exports it again. After that it matches, on every computer.</li>
+<li><strong>Make voice-over finds the characters first.</strong> In a video with no characters yet, it now finds who says each line before voicing, so each character gets their own voice. This is on by default; untick <strong>Find the characters first</strong> under the button for one voice reading every line, as before. Videos that already have characters aren&#39;t changed.</li>
+<li><strong>Moving your work keeps the newer copy of each file.</strong> When the new place already has a Kroma library, a file there is kept when it&#39;s as new as yours or newer, and an older copy is replaced (in 0.10, nothing there was ever replaced). Kroma restarts by itself right after the move.</li>
+<li><strong>Translate the title again</strong> always makes a new title now, and for the project&#39;s own video the project&#39;s title follows.</li>
+<li>With a cloud library, the Download Center&#39;s <strong>Import files…</strong> and <strong>Import a folder…</strong> copy the videos into the library, and <strong>Settings → Folders</strong> warns when the download folder is outside it.</li>
+</ul>
+<p>What&#39;s new in 0.11:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.11</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Preview with the intro, sponsors and outro (as exported)</strong>: the intro and sponsors before your video, a sponsor in the middle, the rest after it, with a <strong>Skip</strong> button</td>
+<td>The player bar, under the preview</td>
+<td><a href="/kroma/docs/0.11/the-editor/#preview-with-your-brand">Preview with your brand</a></td>
+</tr>
+<tr>
+<td><strong>Find the characters first</strong>: <strong>Make voice-over</strong> finds the characters when there are none, so each gets their own voice</td>
+<td><strong>Voice</strong>, under <strong>Make voice-over</strong></td>
+<td><a href="/kroma/docs/0.11/characters-and-voices/#finding-the-characters-first">Finding the characters first</a></td>
+</tr>
+<tr>
+<td>Moving your work keeps the newer copy of each file, marks a place that <strong>already has a Kroma library</strong>, and restarts Kroma by itself</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/docs/0.11/projects-and-files/#moving-your-work">Moving your work</a></td>
+</tr>
+<tr>
+<td>A warning when the download folder is outside a cloud library</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/docs/0.11/settings/#exports-and-downloads">Exports and downloads</a></td>
+</tr>
+<tr>
+<td>An export that stops with the name of a Brand video that was moved or deleted</td>
+<td><strong>Export</strong></td>
+<td><a href="/kroma/docs/0.11/troubleshooting/#an-export-fails">An export fails</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="from-0-9-to-0-10-nothing-to-do"><a class="anchor" href="#from-0-9-to-0-10-nothing-to-do" aria-hidden="true">#</a>From 0.9 to 0.10: nothing to do</h2><p>Kroma updates itself to 0.10 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles, glossaries, channel presets and library carry over as they are, and projects look and sound exactly as before: nothing is added to a video until you add an intro, a sponsor or an outro yourself.</p>
+<p>A few things work a little differently:</p>
+<ul>
+<li><strong>Media</strong> has a new section, <strong>Your downloads</strong>, listing the videos you downloaded before that aren&#39;t in the open project. A new project no longer leaves them out of sight.</li>
+<li>Each video in <strong>Media</strong> has a <strong>⋯</strong> menu next to its <strong>+</strong>.</li>
+<li>Looks and channel presets saved in 0.10 carry the intro, sponsors and outro. A look or preset saved before 0.10 has none, so giving it to a video leaves that video&#39;s intro, sponsors and outro alone.</li>
+<li>Once a video has an intro, sponsors or an outro, its exported file is longer than its timeline. <strong>Style → Brand</strong> shows the <strong>Exported length</strong>.</li>
+</ul>
+<p>What&#39;s new in 0.10:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.10</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Brand</strong>: your intro and outro on every video, each a video of yours or a title card Kroma draws (logo, channel name, the episode&#39;s title)</td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#brand">Brand</a></td>
+</tr>
+<tr>
+<td>Sponsors: any number of sponsor clips <strong>After the intro</strong>, <strong>In the middle</strong> (moved into a gap between two lines, so no sentence is cut) or <strong>Before the outro</strong></td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#sponsors">Sponsors</a></td>
+</tr>
+<tr>
+<td>A live preview of each part, trimming (<strong>Starts at</strong>, <strong>Ends at</strong>) and <strong>Volume</strong> for a video, and a second line, font, text colour, background picture and logo size for a title card</td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#editing-a-part">Editing a part</a>, <a href="/kroma/docs/0.11/style-and-objects/#title-cards">Title cards</a></td>
+</tr>
+<tr>
+<td><strong>Fade in and out</strong> around every part, and <strong>Add them to this video</strong> to leave them out of one video</td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#on-or-off-and-the-fade">On or off, and the fade</a></td>
+</tr>
+<tr>
+<td>Locked marks on the timeline where the intro, sponsors and outro go</td>
+<td>The <strong>Video</strong> track</td>
+<td><a href="/kroma/docs/0.11/the-editor/#your-intro-sponsors-and-outro-on-the-timeline">Your intro, sponsors and outro on the timeline</a></td>
+</tr>
+<tr>
+<td>The intro, sponsors and outro travel with the look, in channel presets and in Batch</td>
+<td><strong>Style → Whole series</strong>, <strong>Channel presets</strong>; <strong>Batch</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#brand-and-the-look">Brand and the look</a></td>
+</tr>
+<tr>
+<td><strong>Your downloads</strong>: every video you downloaded before, newest first, with <strong>Add</strong></td>
+<td><strong>Media</strong></td>
+<td><a href="/kroma/docs/0.11/downloading/#your-downloads">Your downloads</a></td>
+</tr>
+<tr>
+<td>A <strong>⋯</strong> menu on each video: <strong>Show in folder</strong>, <strong>Open the video&#39;s page</strong>, <strong>Copy the link</strong>, <strong>Translate the title again</strong>, <strong>Remove from project</strong></td>
+<td><strong>Media</strong></td>
+<td><a href="/kroma/docs/0.11/downloading/#the-menu-for-each-video">The menu for each video</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="from-0-8-to-0-9-nothing-to-do"><a class="anchor" href="#from-0-8-to-0-9-nothing-to-do" aria-hidden="true">#</a>From 0.8 to 0.9: nothing to do</h2><p>Kroma updates itself to 0.9 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles, glossaries and channel presets carry over as they are. <strong>Your library stays where it is</strong> (<code>Movies/Kroma Studio</code> on a Mac, <code>Videos/Kroma Studio</code> on Windows and Linux) until you move it yourself: nothing is moved for you.</p>
+<p>A few things work a little differently:</p>
+<ul>
+<li>If a cloud&#39;s app (Google Drive, OneDrive, iCloud Drive or Dropbox) is on your computer, Kroma asks once, a few seconds after it opens: <strong>Keep your work on Google Drive?</strong> (or the cloud it found). <strong>Set up</strong> opens <strong>Settings → Folders</strong>; ignore it and it doesn&#39;t ask again.</li>
+<li><strong>Settings → Folders</strong> has a new group, <strong>Where Kroma keeps your work</strong>, in place of the <strong>Library folder</strong> row.</li>
+<li>Projects you save now write files inside the library as <code>@library/…</code> instead of their full location. Projects saved by 0.8 still open as before; save them once in 0.9 before you open them on another computer.</li>
+<li>While the library is in a cloud or another folder, videos and images you add from elsewhere are copied into the library&#39;s <code>media</code> folder.</li>
+</ul>
+<p>What&#39;s new in 0.9:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.9</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Where Kroma keeps your work</strong>: the library in <strong>Google Drive</strong> (the default), <strong>OneDrive</strong>, <strong>iCloud Drive</strong>, <strong>Dropbox</strong>, <strong>This computer</strong> or <strong>Another folder</strong></td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/docs/0.11/settings/#where-kroma-keeps-your-work">Where Kroma keeps your work</a></td>
+</tr>
+<tr>
+<td><strong>Move here…</strong>: copies your library to the new place, then <strong>Restart now</strong>; the old folder is kept</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/docs/0.11/projects-and-files/#moving-your-work">Moving your work</a></td>
+</tr>
+<tr>
+<td>The same projects on every computer that syncs the library, Mac or Windows</td>
+<td>Your cloud&#39;s app</td>
+<td><a href="/kroma/docs/0.11/projects-and-files/#opening-your-work-on-another-computer">Opening your work on another computer</a></td>
+</tr>
+<tr>
+<td>A new install with Google Drive for desktop keeps its work in <code>My Drive/Kroma Studio</code> from the start</td>
+<td>First start</td>
+<td><a href="/kroma/docs/0.11/projects-and-files/#google-drive-is-the-default">Google Drive is the default</a></td>
+</tr>
+<tr>
+<td>A warning when the cloud folder is missing, with this computer&#39;s library used meanwhile</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/docs/0.11/troubleshooting/#my-projects-are-missing">My projects are missing</a></td>
+</tr>
+<tr>
+<td>From 0.8.1: every Facebook Page listed again (<strong>Choose a Page</strong>); no more &quot;Not posted&quot; while a platform is still processing; a question before posting a YouTube video over 15 minutes (<strong>YouTube long videos are on</strong>)</td>
+<td><strong>Settings → Posting</strong>; <strong>Post</strong></td>
+<td><a href="/kroma/docs/0.11/posting/#long-youtube-videos">Long YouTube videos</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="from-0-7-to-0-8-nothing-to-do"><a class="anchor" href="#from-0-7-to-0-8-nothing-to-do" aria-hidden="true">#</a>From 0.7 to 0.8: nothing to do</h2><p>Kroma updates itself to 0.8 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles and glossaries carry over as they are, and projects look and sound exactly as before. Nothing moved or was renamed, and you have no channel presets until you save one.</p>
+<p>A few things work a little differently:</p>
+<ul>
+<li>The player bar under the preview has more buttons, and <strong>R</strong>, <strong>L</strong> and <strong>M</strong> are now shortcuts in the editor (replay the line, repeat the line, mute).</li>
+<li>While the video plays, the <strong>Subtitles</strong> list glides with it and dims the lines not being said. Scroll it yourself and it waits a moment before following again.</li>
+<li>Video titles in another language are translated into Khmer by themselves. Turn that off in <strong>Settings → Downloads → Translate video titles</strong>.</li>
+</ul>
+<p>What&#39;s new since 0.7.0:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.8</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Channel presets</strong>: a channel&#39;s look and Batch&#39;s steps saved under a name, used in one click</td>
+<td><strong>Style → Channel presets</strong>; <strong>Batch → Channel preset</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#channel-presets">Channel presets</a>, <a href="/kroma/docs/0.11/batch/#channel-preset">Channel preset in Batch</a></td>
+</tr>
+<tr>
+<td>A picture of the look before you copy it</td>
+<td><strong>Use this look for other episodes…</strong>; Batch&#39;s <strong>Copy the look from…</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#whole-series">Whole series</a></td>
+</tr>
+<tr>
+<td>▶ in the emotion menu, to hear a line said with an emotion before choosing it</td>
+<td>A line&#39;s emotion chip in the <strong>Subtitles</strong> list</td>
+<td><a href="/kroma/docs/0.11/characters-and-voices/#emotion-for-each-line">Emotion for each line</a></td>
+</tr>
+<tr>
+<td><strong>Go to the start</strong>, <strong>Previous line</strong> / <strong>Next line</strong>, <strong>Replay this line</strong> (<strong>R</strong>), <strong>Repeat this line</strong> (<strong>L</strong>), <strong>Playback speed</strong>, <strong>Mute</strong> (<strong>M</strong>)</td>
+<td>The player bar under the preview</td>
+<td><a href="/kroma/docs/0.11/the-editor/#the-preview">The preview</a>, <a href="/kroma/docs/0.11/keyboard-shortcuts/#playback">Keyboard shortcuts</a></td>
+</tr>
+<tr>
+<td><strong>Background work</strong> in the status bar: what&#39;s running on every page, with progress, cancel and <strong>Finished recently</strong></td>
+<td>The status bar</td>
+<td><a href="/kroma/docs/0.11/the-editor/#work-in-the-background">Work in the background</a></td>
+</tr>
+<tr>
+<td><strong>Undo</strong> after changing the format</td>
+<td><strong>Style → Format</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#format">Format</a></td>
+</tr>
+<tr>
+<td>The <strong>Subtitles</strong> list glides with the video, highlights the line being said, and has floating quick actions</td>
+<td>The <strong>Subtitles</strong> list</td>
+<td><a href="/kroma/docs/0.11/subtitles/#the-subtitles-list">The Subtitles list</a></td>
+</tr>
+<tr>
+<td>Video titles in Khmer, and <strong>Translate</strong> for the cover&#39;s title</td>
+<td>The Download Center, <strong>Media</strong>, <strong>Post → Cover</strong>; <strong>Settings → Downloads</strong></td>
+<td><a href="/kroma/docs/0.11/downloading/#titles-in-khmer">Titles in Khmer</a></td>
+</tr>
+<tr>
+<td><strong>Or drag to choose the frame</strong> for the cover, and <strong>Hide original subtitles</strong> from the cover</td>
+<td><strong>Post → Cover</strong></td>
+<td><a href="/kroma/docs/0.11/posting/#episode-covers">Episode covers</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="from-0-6-to-0-7-nothing-to-do"><a class="anchor" href="#from-0-6-to-0-7-nothing-to-do" aria-hidden="true">#</a>From 0.6 to 0.7: nothing to do</h2><p>Kroma updates itself to 0.7 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles and glossaries carry over as they are, and projects look and sound exactly as before. Nothing moved or was renamed.</p>
+<p>A few things work a little differently:</p>
+<ul>
+<li><strong>Export</strong> may now open <strong>Before you export</strong> before it starts, when something could still be better. <strong>Export anyway</strong> always goes ahead.</li>
+<li>With a Gemini key, <strong>Find characters</strong> listens to the voices, so pressing <strong>Find again</strong> on an older project can give a different (and more accurate) cast. Lines whose speaker you chose by hand stay as they are.</li>
+<li>With the voice-over on, <strong>Subtitles follow the voice</strong> is on, so a voiced line now shows while its voice plays, in the preview and the export. Turn it off in <strong>Voice → Mix</strong> to keep the old timing.</li>
+</ul>
+<p>What&#39;s new in 0.7:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.7</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Before you export</strong>: what&#39;s left to fix, each with its own fix button, and <strong>Export anyway</strong></td>
+<td><strong>Export</strong></td>
+<td><a href="/kroma/docs/0.11/export/#the-check-before-export">The check before export</a></td>
+</tr>
+<tr>
+<td><strong>Fit … too-long lines to their speech</strong>, for lines that stay on screen far too long</td>
+<td>The timeline&#39;s <strong>⋯</strong> menu; the export check</td>
+<td><a href="/kroma/docs/0.11/subtitles/#lines-that-stay-on-too-long">Lines that stay on too long</a></td>
+</tr>
+<tr>
+<td><strong>Find characters</strong> listens to the voices (with a Gemini key)</td>
+<td><strong>Voice → Characters</strong></td>
+<td><a href="/kroma/docs/0.11/characters-and-voices/#listening-or-reading">Listening or reading</a></td>
+</tr>
+<tr>
+<td><strong>Subtitles follow the voice</strong>: a voiced line shows while its voice plays (on by default)</td>
+<td><strong>Voice → Mix</strong></td>
+<td><a href="/kroma/docs/0.11/characters-and-voices/#subtitles-follow-the-voice">Subtitles follow the voice</a></td>
+</tr>
+<tr>
+<td>The timeline glides with the playhead while playing</td>
+<td>The timeline</td>
+<td><a href="/kroma/docs/0.11/subtitles/#moving-around">Moving around</a></td>
+</tr>
+<tr>
+<td><strong>Try again automatically</strong> after a passing failure (<strong>Twice</strong> by default)</td>
+<td><strong>Settings → Notifications</strong></td>
+<td><a href="/kroma/docs/0.11/notifications/#trying-again-automatically">Trying again automatically</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="from-0-5-to-0-6-nothing-to-do"><a class="anchor" href="#from-0-5-to-0-6-nothing-to-do" aria-hidden="true">#</a>From 0.5 to 0.6: nothing to do</h2><p>Kroma updates itself to 0.6 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles and glossaries carry over as they are, and projects look and sound exactly as before. Nothing needs doing by hand.</p>
+<p>Two panels are laid out differently, so a few things are in a new place:</p>
+<ul>
+<li><strong>Voice panel.</strong> The voice-over turns on and off with the <strong>switch in its heading</strong> (it was <strong>Use the voice-over</strong> in <strong>Mix</strong>). The <strong>Voice type</strong> choice (Instant / Designed / Cloned) and the long list of voices are now one searchable <strong>Voice</strong> picker, with ▶ on every voice; <strong>Browse all voices →</strong> and <strong>Clone a voice</strong> sit under it. <strong>Characters</strong> comes after the voice-over, <strong>Mix</strong> only shows while the voice-over is on, and <strong>Timing and emotion</strong> is folded into <strong>Fine-tune: timing and emotion</strong> at the bottom.</li>
+<li><strong>Style panel.</strong> <strong>Subtitle style</strong> comes first, starting with <strong>Size</strong>, <strong>Position</strong> and <strong>Bilingual</strong>; then six presets with <strong>More styles</strong> for all 33, <strong>Animation</strong> and <strong>Font</strong>. <strong>Outline</strong>, <strong>Shadow</strong>, the colours, <strong>Bold</strong> and <strong>Dark box behind the text</strong> are folded into <strong>Fine-tune the look</strong>. <strong>Format</strong> and <strong>When it doesn&#39;t fit</strong> moved below the subtitle style.</li>
+</ul>
+<p>Also: the editing steps in the status bar and the <strong>Export</strong> button show only in the editor, and once a video has subtitles, <strong>Translate</strong>&#39;s main button reads <strong>Redo Khmer subtitles…</strong>.</p>
+<p>What&#39;s new since 0.5.0:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.6</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>One <strong>Voice</strong> picker with ▶ on every voice</td>
+<td><strong>Voice</strong></td>
+<td><a href="/kroma/docs/0.11/characters-and-voices/#choose-the-voice">Choose the voice</a></td>
+</tr>
+<tr>
+<td><strong>Find characters</strong> gives the same answer every time, keeps your names and hand-picked speakers</td>
+<td><strong>Voice → Characters</strong></td>
+<td><a href="/kroma/docs/0.11/characters-and-voices/#find-characters-automatically">Find characters automatically</a></td>
+</tr>
+<tr>
+<td>Live animation preview, fonts shown in their own lettering, <strong>Fine-tune the look</strong></td>
+<td><strong>Style</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#subtitle-style">Subtitle style</a></td>
+</tr>
+<tr>
+<td>Chips to jump to a voice group, smaller cards</td>
+<td>The <strong>Voices</strong> page</td>
+<td><a href="/kroma/docs/0.11/voice-library/#preset-voices">Voice library</a></td>
+</tr>
+<tr>
+<td>Quick actions on each line: <strong>Re-translate this line</strong>, <strong>Copy the translation</strong>, <strong>Delete line</strong></td>
+<td>The <strong>Subtitles</strong> list</td>
+<td><a href="/kroma/docs/0.11/subtitles/#quick-actions-on-each-line">Quick actions on each line</a></td>
+</tr>
+<tr>
+<td><strong>Mixed script</strong> lines flagged, with <strong>Fix</strong> and <strong>Fix all</strong>; automatic fixes during translation</td>
+<td>The <strong>Subtitles</strong> list, the timeline</td>
+<td><a href="/kroma/docs/0.11/translation/#the-wrong-script-check">The wrong-script check</a></td>
+</tr>
+<tr>
+<td>Khmer lines appear while they&#39;re translated</td>
+<td>The timeline and the <strong>Subtitles</strong> list</td>
+<td><a href="/kroma/docs/0.11/translation/#translate-the-video">Translate the video</a></td>
+</tr>
+<tr>
+<td>A second listen to the stretches without lines, and <strong>Find missed lines</strong></td>
+<td>Automatic; the timeline&#39;s <strong>⋯</strong> menu</td>
+<td><a href="/kroma/docs/0.11/subtitles/#listening-again-to-the-gaps">Listening again to the gaps</a></td>
+</tr>
+<tr>
+<td>The <strong>Overview</strong> bar and a clearer time ruler</td>
+<td>Above the timeline</td>
+<td><a href="/kroma/docs/0.11/subtitles/#the-overview-bar">The Overview bar</a></td>
+</tr>
+<tr>
+<td><strong>Home</strong>, <strong>End</strong>, <strong>↑</strong> / <strong>↓</strong>, typing a time, wheel scrolling</td>
+<td>The timeline and the preview</td>
+<td><a href="/kroma/docs/0.11/subtitles/#moving-around">Moving around</a></td>
+</tr>
+<tr>
+<td><strong>Pick the latest [10] videos</strong> of a channel</td>
+<td><strong>Downloads</strong></td>
+<td><a href="/kroma/docs/0.11/downloading/#pick-the-latest-videos">Pick the latest videos</a></td>
+</tr>
+<tr>
+<td><strong>Then process them in Batch</strong> as they download</td>
+<td><strong>Downloads → Options</strong></td>
+<td><a href="/kroma/docs/0.11/downloading/#process-them-as-they-download">Process them as they download</a></td>
+</tr>
+<tr>
+<td>Batch waits for your running task</td>
+<td><strong>Batch</strong></td>
+<td><a href="/kroma/docs/0.11/batch/#processing">Processing</a></td>
+</tr>
+<tr>
+<td>A tidier update card, <strong>Getting Kroma … ready…</strong></td>
+<td>Bottom right</td>
+<td><a href="/kroma/docs/0.11/updates/#how-it-works">Updates</a></td>
+</tr>
+<tr>
+<td>Mac keys never wiped by a missing or damaged <code>settings.json</code></td>
+<td>Automatic</td>
+<td><a href="/kroma/docs/0.11/configuration/#how-your-keys-are-kept-safe">How your keys are kept safe</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="from-0-4-to-0-5-one-click-on-a-mac"><a class="anchor" href="#from-0-4-to-0-5-one-click-on-a-mac" aria-hidden="true">#</a>From 0.4 to 0.5: one click on a Mac</h2><p>Kroma updates itself to 0.5 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, voices, styles and glossaries carry over as they are, and projects look and sound exactly as before.</p>
+<p><strong>On a Mac, your API keys move to the keychain.</strong> The first time 0.5 starts, it moves your saved keys out of <code>settings.json</code> into your login keychain (the <strong>Kroma Studio Keys</strong> item). macOS asks one last time whether Kroma Studio may use &quot;Kroma Studio Safe Storage&quot;: choose <strong>Always Allow</strong>. After that, updates no longer ask. If you choose <strong>Deny</strong>, nothing is lost: the keys stay where they were, and <strong>Settings</strong> says <em>A key is saved, but this version of Kroma can&#39;t read it from the keychain</em> until you allow it or paste the key again. Windows and Linux don&#39;t change. See <a href="/kroma/docs/0.11/configuration/#how-your-keys-are-kept-safe">How your keys are kept safe</a>.</p>
+<p>Nothing moved or was renamed. What&#39;s new:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.5</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Karaoke</strong> captions, and word animations that follow the voice-over</td>
+<td><strong>Style → Animation</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#animation">Animation</a></td>
+</tr>
+<tr>
+<td>Overlapping lines on their own rows, the <strong>Voice</strong> track, and the <strong>to fix</strong> count</td>
+<td>The timeline</td>
+<td><a href="/kroma/docs/0.11/subtitles/#the-timeline">The timeline</a></td>
+</tr>
+<tr>
+<td>Typing into a line, <strong>Add subtitle</strong>, right-click actions, snapping</td>
+<td>The timeline</td>
+<td><a href="/kroma/docs/0.11/subtitles/#editing-a-line-on-the-timeline">Editing a line on the timeline</a></td>
+</tr>
+<tr>
+<td><strong>Expand: show every line in full</strong></td>
+<td>The timeline&#39;s toolbar</td>
+<td><a href="/kroma/docs/0.11/subtitles/#seeing-every-line-in-full">Seeing every line in full</a></td>
+</tr>
+<tr>
+<td>Clearing translations, voice-overs, subtitles or the whole timeline</td>
+<td>The timeline&#39;s <strong>⋯</strong> menu</td>
+<td><a href="/kroma/docs/0.11/subtitles/#the-menu">The ⋯ menu</a></td>
+</tr>
+</tbody></table></div>
+<p>The timeline is a little taller by default (220 px), and grows by itself when overlapping lines need more rows. Drag its top edge to change it, as before.</p>
+<h2 id="from-0-3-to-0-4-nothing-to-do"><a class="anchor" href="#from-0-3-to-0-4-nothing-to-do" aria-hidden="true">#</a>From 0.3 to 0.4: nothing to do</h2><p>Kroma updates itself to 0.4 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles and glossaries carry over as they are, and projects look and sound exactly as before.</p>
+<p>Nothing moved or was renamed. Three things are new:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>New in 0.4</th>
+<th>Where</th>
+<th>More</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Recap narration</strong>: a narrator retells the video, timed to the picture</td>
+<td><strong>Translate → Recap narration → Write a recap…</strong></td>
+<td><a href="/kroma/docs/0.11/translation/#recap-narration">Recap narration</a></td>
+</tr>
+<tr>
+<td><strong>One look for the whole series</strong></td>
+<td><strong>Style → Whole series → Use this look for other episodes…</strong>, and the <strong>Copy the look from…</strong> step in <strong>Batch</strong></td>
+<td><a href="/kroma/docs/0.11/style-and-objects/#whole-series">Whole series</a></td>
+</tr>
+<tr>
+<td><strong>An emotion for each line</strong>, each line&#39;s speed-up, <strong>Fix long lines</strong> and <strong>Find emotions</strong></td>
+<td>The chip and the figure on each line in <strong>Subtitles</strong>, and <strong>Voice → Fine-tune: timing and emotion</strong></td>
+<td><a href="/kroma/docs/0.11/characters-and-voices/#timing-and-emotion">Timing and emotion</a></td>
+</tr>
+</tbody></table></div>
+<p>Recap narration, <strong>Fix long lines</strong> and <strong>Find emotions</strong> need a Gemini or Claude key, like translation does. Emotions are acted by <strong>Designed</strong> and <strong>Cloned</strong> voices only.</p>
+<p>A project saved by 0.4 can hold things 0.3 doesn&#39;t know about, like a line&#39;s emotion. 0.3 still opens it, but doesn&#39;t use them.</p>
+<h2 id="from-0-2-to-0-3-nothing-to-do"><a class="anchor" href="#from-0-2-to-0-3-nothing-to-do" aria-hidden="true">#</a>From 0.2 to 0.3: nothing to do</h2><p>Kroma updates itself to 0.3 like any other update: when the card at the bottom right says <strong>Restart to update</strong>, click it. Your projects, settings, keys, voices, styles and glossaries carry over as they are.</p>
+<p>The one new thing is the language: 0.3 can be used in Khmer. It starts in <strong>Automatic</strong>, so if your computer is set to Khmer, Kroma opens in Khmer after the update; otherwise it stays in English. Change it any time in <strong>Settings → Appearance → Language</strong>. See <a href="/kroma/docs/0.11/settings/#language">Language</a>.</p>
+<h2 id="from-0-1-to-0-2-nothing-to-do"><a class="anchor" href="#from-0-1-to-0-2-nothing-to-do" aria-hidden="true">#</a>From 0.1 to 0.2: nothing to do</h2><p>If you have 0.1.1 or later, Kroma updates itself to 0.2, like any other update:</p>
+<ol>
+<li>Kroma checks for a new version when it starts and every 4 hours.</li>
+<li>It downloads 0.2 in the background. A card at the bottom right shows the progress.</li>
+<li>When the card says <strong>Restart to update</strong>, click it when you&#39;re ready. Kroma restarts on 0.2 and your project opens again.</li>
+</ol>
+<p>There&#39;s nothing to convert and nothing to set up again. Your projects, settings, keys, voices and stories carry over as they are. If <strong>Update automatically</strong> is off, press <strong>Download</strong> on the card, or <strong>Check now</strong> in <strong>Settings → About</strong>. Details for each system are on <a href="/kroma/docs/0.11/updates/">Updates</a>.</p>
+<p>If you still have <strong>0.1.0</strong>, it can&#39;t update itself: download 0.2 once from the <a href="/kroma/#download">download page</a> and install it over the old one, as in <a href="/kroma/docs/0.11/installation/">Installation</a>. On a Mac, drag it into <strong>Applications</strong> and choose to replace the old app.</p>
+<h2 id="two-things-worth-checking"><a class="anchor" href="#two-things-worth-checking" aria-hidden="true">#</a>Two things worth checking</h2><p>These aren&#39;t new in 0.2, but people coming from early 0.1 versions sometimes miss them:</p>
+<ul>
+<li><strong>Your API keys.</strong> Before 0.1.11, an update could make Kroma lose a key it couldn&#39;t read from the Mac&#39;s keychain. If a key field in <strong>Settings → Translation</strong>, <strong>Speech to Text</strong> or <strong>Posting</strong> is empty, or says a key is saved but can&#39;t be read, paste the key again. When your Mac asks, choose <strong>Always Allow</strong>. From 0.1.11 on, keys are kept through updates.</li>
+<li><strong>Notifications.</strong> 0.2 tells you when long work finishes, with a system notification and a sound. If you don&#39;t see them, open <strong>Settings → Notifications → Not seeing them?</strong> and allow Kroma Studio in your system&#39;s settings. See <a href="/kroma/docs/0.11/notifications/#not-seeing-them">Notifications</a>.</li>
+</ul>
+<h2 id="what-s-different-in-0-2"><a class="anchor" href="#what-s-different-in-0-2" aria-hidden="true">#</a>What&#39;s different in 0.2</h2><p>Nothing you used is gone. Some things moved or got new names:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>In 0.1</th>
+<th>In 0.2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Objects → Cover original subtitles</strong>, a box over the lower part of the picture</td>
+<td><strong>Objects → Hide original subtitles</strong> finds the burned-in subtitles and blurs exactly them. See <a href="/kroma/docs/0.11/style-and-objects/#hide-original-subtitles">Hide original subtitles</a>.</td>
+</tr>
+<tr>
+<td>Four presets: <strong>Classic</strong>, <strong>Yellow</strong>, <strong>Box</strong>, <strong>TikTok</strong></td>
+<td>33 presets in four groups. <strong>Box</strong> is now called <strong>Dark box</strong>. Your projects keep their look.</td>
+</tr>
+<tr>
+<td><strong>Translate missing</strong> in <strong>Translate → Step by step</strong></td>
+<td><strong>Only missing</strong></td>
+</tr>
+<tr>
+<td><strong>Image / logo</strong> in <strong>Objects</strong></td>
+<td><strong>Image</strong></td>
+</tr>
+<tr>
+<td>The step bar</td>
+<td>The <strong>status bar</strong>: the same steps and <strong>Next</strong>, plus the voice engine, Batch and updates, on every page</td>
+</tr>
+<tr>
+<td>One video at a time from <strong>Media</strong></td>
+<td><strong>Media</strong> still downloads one video; <strong>Downloads</strong> (the Download Center) does whole series. See <a href="/kroma/docs/0.11/downloading/">Downloading videos</a>.</td>
+</tr>
+<tr>
+<td>Posting one file to every platform</td>
+<td>Each platform gets its own format: YouTube 16:9, Facebook and TikTok 9:16 to start with. See <a href="/kroma/docs/0.11/posting/#formats-per-platform">Posting</a>.</td>
+</tr>
+<tr>
+<td>Khmer Voice Studio, run on its own</td>
+<td>Kroma&#39;s own voice engine: <strong>Settings → Voice Engine → Install voice engine</strong>. See <a href="/kroma/docs/0.11/voice-engine/">The voice engine</a>.</td>
+</tr>
+</tbody></table></div>
+<p>New in the left menu: <strong>Story</strong>, <strong>Downloads</strong> and <strong>Batch</strong>, under <strong>Voices</strong>. New in the title bar: the notification bell.</p>
+<h2 id="what-carries-over"><a class="anchor" href="#what-carries-over" aria-hidden="true">#</a>What carries over</h2><p>Updating only replaces the app. Everything you made is kept, because it lives outside the app (<a href="/kroma/docs/0.11/projects-and-files/#where-files-live">where files live</a>):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Kept?</th>
+<th>Where it lives</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your projects (<code>.kroma</code> files)</td>
+<td>Yes, with exactly the look they had</td>
+<td>Wherever you saved them</td>
+</tr>
+<tr>
+<td>The project you had open</td>
+<td>Yes, it reopens</td>
+<td>The autosave in Kroma&#39;s settings folder</td>
+</tr>
+<tr>
+<td>Settings and API keys</td>
+<td>Yes</td>
+<td><code>settings.json</code> in Kroma&#39;s settings folder</td>
+</tr>
+<tr>
+<td>My styles</td>
+<td>Yes</td>
+<td><code>my-styles.json</code> in Kroma&#39;s settings folder</td>
+</tr>
+<tr>
+<td>The voice engine</td>
+<td>Yes</td>
+<td><code>voice-engine</code> in Kroma&#39;s settings folder</td>
+</tr>
+<tr>
+<td>Cloned voices and voice samples</td>
+<td>Yes</td>
+<td><code>voices</code> in the Kroma Studio library folder</td>
+</tr>
+<tr>
+<td>Stories, the download queue, the batch list</td>
+<td>Yes</td>
+<td><code>stories</code>, <code>downloads</code>, <code>batch.json</code> in the library folder</td>
+</tr>
+<tr>
+<td>Spoken lines, downloads, exports</td>
+<td>Yes</td>
+<td>The Kroma Studio library folder</td>
+</tr>
+<tr>
+<td>Panel sizes, notification history</td>
+<td>Yes</td>
+<td>Kroma&#39;s own storage in the settings folder</td>
+</tr>
+</tbody></table></div>
+<p>Projects made in any 0.1.x version open in 0.2. A project saved by 0.2 can use things 0.1 doesn&#39;t know about, like animated captions or a cover.</p>
+<h2 id="installing-an-older-version"><a class="anchor" href="#installing-an-older-version" aria-hidden="true">#</a>Installing an older version</h2><p>If a new version gives you trouble, you can go back:</p>
+<ol>
+<li>Turn off <strong>Settings → About → Update automatically</strong>, so Kroma doesn&#39;t update again straight away.</li>
+<li>Open <a href="https://github.com/Heang-Dev/kroma/releases" target="_blank" rel="noreferrer">GitHub Releases</a> and find the version you want.</li>
+<li>Under <strong>Assets</strong>, download the file for your system:</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS</td>
+<td><code>Kroma-Studio-&lt;version&gt;-arm64.dmg</code></td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>Kroma-Studio-Setup-&lt;version&gt;.exe</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>Kroma-Studio-&lt;version&gt;-&lt;arch&gt;.AppImage</code> or the <code>.deb</code></td>
+</tr>
+</tbody></table></div>
+<ol start="4">
+<li>Install it over the current one, as in <a href="/kroma/docs/0.11/installation/">Installation</a>.</li>
+</ol>
+<p>Your projects and settings stay. A project saved by a newer version may use things an older version doesn&#39;t know about (an older version shows its subtitles without the animation, for example), so keep a copy of anything important before going back. Going back from 0.9 to 0.8 or older needs more care: those versions only use <code>Movies/Kroma Studio</code> (or <code>Videos/Kroma Studio</code>), not a library in the cloud, and they can&#39;t follow the <code>@library/…</code> paths that 0.9 writes in projects. Move your work back to <strong>This computer</strong> in <strong>Settings → Folders</strong> first, and expect projects saved by 0.9 to miss their videos in the older version. Read the older version&#39;s docs with the version menu at the top of the sidebar, and see what changed in the <a href="/kroma/docs/0.11/release-notes/">release notes</a>.</p>
+<p>Please also <a href="/kroma/docs/0.11/troubleshooting/#reporting-a-problem">report the problem</a>, so it can be fixed.</p>
+<h2 id="moving-to-a-new-computer"><a class="anchor" href="#moving-to-a-new-computer" aria-hidden="true">#</a>Moving to a new computer</h2><p>If your work is in a cloud (see <a href="/kroma/docs/0.11/projects-and-files/#your-work-in-google-drive">Your work in Google Drive</a>), you don&#39;t need steps 4 and 5 below: install the cloud&#39;s app on the new computer, sign in, and let it sync. Your projects, voices, stories and the Batch list come with it.</p>
+<ol>
+<li>Install Kroma on the new computer (<a href="/kroma/docs/0.11/installation/">Installation</a>), and on a Mac install the tools again (<code>brew install ffmpeg yt-dlp</code>).</li>
+<li>Add your API keys again in <a href="/kroma/docs/0.11/settings/">Settings</a>. Keys are encrypted with the old computer&#39;s keychain, so they can&#39;t be copied over.</li>
+<li>Install the voice engine again in <strong>Settings → Voice Engine</strong>, if you use it.</li>
+<li>To keep cloned voices, copy the <code>voices</code> folder from the old Kroma Studio library folder into the new one, at the same place. Copy <code>stories</code> too for your stories, and <code>my-styles.json</code> (in the settings folder) for your styles.</li>
+<li>To bring a project, follow <a href="/kroma/docs/0.11/projects-and-files/#moving-a-project-to-another-computer">Moving a project to another computer</a>. The project file only points to its videos and voice lines, so the library must be copied too. For a series, copy its folder in <code>projects</code>, which holds its <code>kroma-glossary.json</code>.</li>
+</ol>
+<p>Your other settings (translator, folders, theme and so on) are in <code>settings.json</code>. You can copy that file into the new computer&#39;s settings folder while Kroma is closed; the keys in it won&#39;t work, so add them again.</p>
+23:["$","main",null,{"className":"min-w-0","children":[["$","div",null,{"role":"note","className":"mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border border-warning/40 bg-warning/10 px-4 py-3 text-[13px]","children":[["$","$L2a",null,{"ref":"$undefined","icon":{"name":"triangle-exclamation-point","size":24,"node":[["path",{"d":"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3","key":"wmoenq"}],["path",{"d":"M12 9v4","key":"juzpu7"}],["path",{"d":"M12 17h.01","key":"p32p05"}]],"aliases":["alert-triangle","triangle-alert"]},"className":"size-4 shrink-0 text-warning"}],["$","span",null,{"children":"You're reading the docs for Kroma 0.11. The latest version is 0.12.x."}],["$","$L20",null,{"href":"/docs/0.12/upgrade/","className":"font-medium underline underline-offset-2","children":["Go to the latest docs"," →"]}]]}],[["$","p",null,{"className":"text-[12.5px] font-medium tracking-[0.08em] text-brand uppercase","children":"This version"}],["$","h1",null,{"className":"mt-2 text-[clamp(28px,4vw,40px)] font-semibold","children":"Upgrade guide"}],["$","div",null,{"className":"docs-prose mt-6","dangerouslySetInnerHTML":{"__html":"$2b"}}]],"$L2c"]}]
+24:["$","aside",null,{"className":"hidden xl:sticky xl:top-[84px] xl:block xl:self-start","children":[["$","p",null,{"className":"text-xs tracking-wider text-muted-foreground uppercase","children":"On this page"}],["$","$L2d",null,{"items":[{"depth":2,"id":"from-0-10-to-0-11-nothing-to-do","text":"From 0.10 to 0.11: nothing to do"},{"depth":2,"id":"from-0-9-to-0-10-nothing-to-do","text":"From 0.9 to 0.10: nothing to do"},{"depth":2,"id":"from-0-8-to-0-9-nothing-to-do","text":"From 0.8 to 0.9: nothing to do"},{"depth":2,"id":"from-0-7-to-0-8-nothing-to-do","text":"From 0.7 to 0.8: nothing to do"},{"depth":2,"id":"from-0-6-to-0-7-nothing-to-do","text":"From 0.6 to 0.7: nothing to do"},{"depth":2,"id":"from-0-5-to-0-6-nothing-to-do","text":"From 0.5 to 0.6: nothing to do"},{"depth":2,"id":"from-0-4-to-0-5-one-click-on-a-mac","text":"From 0.4 to 0.5: one click on a Mac"},{"depth":2,"id":"from-0-3-to-0-4-nothing-to-do","text":"From 0.3 to 0.4: nothing to do"},{"depth":2,"id":"from-0-2-to-0-3-nothing-to-do","text":"From 0.2 to 0.3: nothing to do"},{"depth":2,"id":"from-0-1-to-0-2-nothing-to-do","text":"From 0.1 to 0.2: nothing to do"},{"depth":2,"id":"two-things-worth-checking","text":"Two things worth checking"},{"depth":2,"id":"what-s-different-in-0-2","text":"What's different in 0.2"},{"depth":2,"id":"what-carries-over","text":"What carries over"},{"depth":2,"id":"installing-an-older-version","text":"Installing an older version"},{"depth":2,"id":"moving-to-a-new-computer","text":"Moving to a new computer"}]}]]}]
+2e:I[23051,["$3","$4","$5","$6","$7","$1f"],"CodeCopy"]
+26:["$","div","Voices",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Voices"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","characters-and-voices",{"children":["$","$L20",null,{"href":"/docs/0.11/characters-and-voices/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Characters & voices"}]}],["$","li","voice-library",{"children":["$","$L20",null,{"href":"/docs/0.11/voice-library/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Voice library"}]}],["$","li","voice-engine",{"children":["$","$L20",null,{"href":"/docs/0.11/voice-engine/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"The voice engine"}]}],["$","li","voice-cloning",{"children":["$","$L20",null,{"href":"/docs/0.11/voice-cloning/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Voice cloning"}]}],["$","li","story",{"children":["$","$L20",null,{"href":"/docs/0.11/story/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Story studio"}]}]]}]]}]
+27:["$","div","Publishing",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Publishing"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","posting",{"children":["$","$L20",null,{"href":"/docs/0.11/posting/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Posting"}]}]]}]]}]
+28:["$","div","Reference",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Reference"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","keyboard-shortcuts",{"children":["$","$L20",null,{"href":"/docs/0.11/keyboard-shortcuts/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Keyboard shortcuts"}]}],["$","li","projects-and-files",{"children":["$","$L20",null,{"href":"/docs/0.11/projects-and-files/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Projects and files"}]}],["$","li","settings",{"children":["$","$L20",null,{"href":"/docs/0.11/settings/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Settings"}]}],["$","li","notifications",{"children":["$","$L20",null,{"href":"/docs/0.11/notifications/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Notifications"}]}],["$","li","troubleshooting",{"children":["$","$L20",null,{"href":"/docs/0.11/troubleshooting/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Troubleshooting"}]}]]}]]}]
+29:["$","div","This version",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"This version"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","release-notes",{"children":["$","$L20",null,{"href":"/docs/0.11/release-notes/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Release notes"}]}],["$","li","upgrade",{"children":["$","$L20",null,{"href":"/docs/0.11/upgrade/","aria-current":"page","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors rounded-r-md border-brand bg-brand/10 font-medium text-brand","children":"Upgrade guide"}]}]]}]]}]
+2c:[["$","$L2e",null,{"copy":"Copy","copied":"Copied"}],["$","div",null,{"className":"mt-14 grid gap-3 border-t pt-6 sm:grid-cols-2","children":[["$","$L20",null,{"href":"/docs/0.11/release-notes/","className":"group rounded-lg border p-4 no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center gap-1.5 text-xs text-muted-foreground","children":[["$","$L2a",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3.5"}]," ","Previous"]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"Release notes"}]]}],"$undefined"]}],["$","a",null,{"href":"https://github.com/Heang-Dev/KROMA.STUDIO/edit/main/website/content/docs/0.11/en/upgrade.md","target":"_blank","rel":"noreferrer","className":"mt-6 inline-flex items-center gap-1.5 text-[13px] text-muted-foreground no-underline hover:text-foreground","children":[["$","$L2a",null,{"ref":"$undefined","icon":{"name":"pencil","size":24,"node":[["path",{"d":"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z","key":"1a8usu"}],["path",{"d":"m15 5 4 4","key":"1mk7zo"}]]},"className":"size-3.5"}]," ","Edit this page on GitHub"]}]]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+2f:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+19:[["$","title","0",{"children":"Upgrade guide · v0.11 · Docs · Kroma Studio"}],["$","meta","1",{"name":"description","content":"Download videos from YouTube, Bilibili, Douyin and 1,000+ sites, translate the subtitles to Khmer, give every character a voice, and post to YouTube, Facebook and TikTok. A free desktop app for macOS, Windows and Linux."}],["$","meta","2",{"property":"og:title","content":"Upgrade guide · v0.11 · Docs · Kroma Studio"}],["$","meta","3",{"property":"og:description","content":"Everything about Kroma Studio, from installing it to posting your videos."}],["$","meta","4",{"property":"og:site_name","content":"Kroma Studio"}],["$","meta","5",{"property":"og:locale","content":"en_US"}],["$","meta","6",{"property":"og:image","content":"https://heang-dev.github.io/kroma/assets/og-docs.png"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"The Kroma Studio docs"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Upgrade guide · v0.11 · Docs · Kroma Studio"}],["$","meta","13",{"name":"twitter:description","content":"Everything about Kroma Studio, from installing it to posting your videos."}],["$","meta","14",{"name":"twitter:image","content":"https://heang-dev.github.io/kroma/assets/og-docs.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"The Kroma Studio docs"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/kroma/assets/kroma-favicon.png"}],["$","$L2f","19",{}]]
+1c:null

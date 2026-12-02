@@ -1,0 +1,370 @@
+1:"$Sreact.fragment"
+3:"/kroma/_next/static/chunks/1ua2kfq9s-me6.js"
+4:"/kroma/_next/static/chunks/0-usg6geh6c_k.js"
+5:"/kroma/_next/static/chunks/1a4ohd0pkdhou.js"
+6:"/kroma/_next/static/chunks/2m9t-wks40qyw.js"
+7:"/kroma/_next/static/chunks/2enz2favowd42.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+b:I[69604,["$3","$4","$5","$6","$7"],"PageViews"]
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5","$6","$7"],"$12"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5","$6","$7"],"$15"]
+17:"$Sreact.suspense"
+19:I[68027,["$3","$4","$5","$6","$7"],"default",1]
+:HL["/kroma/_next/static/chunks/3y6mpahfd4kln.css","style"]
+:HL["/kroma/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kroma/_next/static/media/ac3f6c3e4821ab39-s.p.3dytz707x2doa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kroma/_next/static/media/ecc70a8daf50308c-s.p.2wf6rvog29rnd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+e:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L11","p":false,"v":null}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"projects-and-files","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Q10"}]]
+d:[["children",{"s":{"n":"version","t":"d","k":"0.10","s":[]},"h":197120,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+c:[["children",{"s":"docs","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/kroma/_next/static/chunks/0wtvpw928qwfy.js","async":true,"nonce":"$undefined"}]],["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":null},"c":"$Qd"}]]
+0:{"P":null,"c":["","docs","0.10","projects-and-files",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kroma/_next/static/chunks/3y6mpahfd4kln.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/kroma/_next/static/chunks/1ua2kfq9s-me6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/kroma/_next/static/chunks/0-usg6geh6c_k.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/kroma/_next/static/chunks/1a4ohd0pkdhou.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/kroma/_next/static/chunks/2m9t-wks40qyw.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/kroma/_next/static/chunks/2enz2favowd42.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"z61v7q_variable -suo1a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(a){try{let b=document.documentElement,c=location.pathname.slice(a.length)||\"/\",d=\"/km\"===c||c.startsWith(\"/km/\");b.lang=d?\"km\":\"en\";let e=localStorage.getItem(\"kroma-theme\");b.classList.toggle(\"dark\",e?\"dark\"===e:matchMedia(\"(prefers-color-scheme: dark)\").matches);let f=localStorage.getItem(\"kroma-lang\"),g=!1;try{let b=new URL(document.referrer);g=b.origin===location.origin&&(b.pathname+\"/\").startsWith(a+\"/\")}catch{}if(!f||g)return;let h=location.search+location.hash;\"km\"!==f||d?\"en\"===f&&d&&location.replace(a+(c.slice(3)||\"/\")+h):location.replace(a+\"/km\"+(\"/\"===c?\"/\":c)+h)}catch{}})(\"/kroma\")"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.hostname===\"heang-dev.github.io\"){var s=document.createElement(\"script\");s.async=true;s.src=\"https://gc.zgo.at/count.js\";s.setAttribute(\"data-goatcounter\",\"https://kromastudio.goatcounter.com/count\");document.head.appendChild(s)}"}}]]}],["$","body",null,{"className":"flex min-h-svh flex-col","children":["$L2",["$","div",null,{"className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$La",["$","$Lb",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/kroma/_next/static/chunks/3y6mpahfd4kln.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"fH2w7pVKowytASYtlkaHZ"}
+1b:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+e:C
+11:["$","$1","c",{"children":["$L1a",null,["$","$L1b",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
+1d:I[19738,["$3","$4","$5","$6","$7"],"HeaderBar"]
+1e:I[19738,["$3","$4","$5","$6","$7"],"FooterBar"]
+2:["$","$L1d",null,{"stars":2}]
+a:["$","$L1e",null,{"latest":{"version":"0.12.14","date":"2026-12-02T10:10:19Z"}}]
+1f:"/kroma/_next/static/chunks/0wtvpw928qwfy.js"
+20:I[22016,["$3","$4","$5","$6","$7","$1f"],""]
+21:I[32016,["$3","$4","$5","$6","$7","$1f"],"VersionPicker"]
+1a:["$","div",null,{"className":"mx-auto w-[min(1280px,100%-32px)] grid grid-cols-1 gap-6 pt-6 pb-10 lg:gap-10 lg:pt-10 lg:grid-cols-[230px_1fr] xl:grid-cols-[230px_1fr_200px]","children":[["$","aside",null,{"className":"lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-100px)] lg:self-start lg:overflow-y-auto lg:pr-2","children":[["$","$L20",null,{"href":"/docs/0.10/","className":"mb-3 block text-xs tracking-wider text-muted-foreground uppercase no-underline hover:text-foreground","children":"Documentation"}],["$","$L21",null,{"versions":[{"version":"0.12","label":"0.12.x","released":"2026-12-01"},{"version":"0.11","label":"0.11.x","released":"2026-12-01"},{"version":"0.10","label":"0.10.x","released":"2026-12-01"},{"version":"0.9","label":"0.9.x","released":"2026-12-01"},{"version":"0.8","label":"0.8.x","released":"2026-11-30"},{"version":"0.7","label":"0.7.x","released":"2026-11-30"},{"version":"0.6","label":"0.6.x","released":"2026-11-30"},{"version":"0.5","label":"0.5.x","released":"2026-11-30"},{"version":"0.4","label":"0.4.x","released":"2026-11-30"},{"version":"0.3","label":"0.3.x","released":"2026-11-28"},{"version":"0.2","label":"0.2.x","released":"2026-11-28"},{"version":"0.1","label":"0.1.x","released":"2026-11-27"}],"current":"0.10","slug":"projects-and-files","slugsByVersion":{"0.12":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.11":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.10":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.9":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.8":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.7":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.6":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.5":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.4":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.3":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.2":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.1":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","characters-and-voices","voice-library","voice-engine","voice-cloning","posting","keyboard-shortcuts","projects-and-files","settings","troubleshooting","release-notes","upgrade"]},"lang":"en","latestLabel":"latest"}],"$L22"]}],"$L23","$L24"]}]
+25:I[45613,["$3","$4","$5","$6","$7","$1f"],"DocsNavToggle"]
+2a:I[5014,["$3","$4","$5","$6","$7","$1f"],"default"]
+2d:I[51896,["$3","$4","$5","$6","$7","$1f"],"DocsToc"]
+22:["$","$L25",null,{"current":"Projects and files","label":"Documentation","children":["$","nav",null,{"aria-label":"Documentation","className":"mt-5 grid gap-5","children":[["$","div","Getting started",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Getting started"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","installation",{"children":["$","$L20",null,{"href":"/docs/0.10/installation/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Installation"}]}],["$","li","configuration",{"children":["$","$L20",null,{"href":"/docs/0.10/configuration/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Add your keys"}]}],["$","li","updates",{"children":["$","$L20",null,{"href":"/docs/0.10/updates/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Updates"}]}],["$","li","the-editor",{"children":["$","$L20",null,{"href":"/docs/0.10/the-editor/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"The editor"}]}]]}]]}],["$","div","Making videos",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Making videos"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","first-video",{"children":["$","$L20",null,{"href":"/docs/0.10/first-video/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Your first video"}]}],["$","li","downloading",{"children":["$","$L20",null,{"href":"/docs/0.10/downloading/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Downloading videos"}]}],["$","li","subtitles",{"children":["$","$L20",null,{"href":"/docs/0.10/subtitles/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Subtitles"}]}],["$","li","translation",{"children":["$","$L20",null,{"href":"/docs/0.10/translation/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Translation"}]}],["$","li","style-and-objects",{"children":["$","$L20",null,{"href":"/docs/0.10/style-and-objects/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Style & objects"}]}],["$","li","export",{"children":["$","$L20",null,{"href":"/docs/0.10/export/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Export"}]}],["$","li","batch",{"children":["$","$L20",null,{"href":"/docs/0.10/batch/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Batch"}]}]]}]]}],"$L26","$L27","$L28","$L29"]}]}]
+2b:T5a3d,<p>This page explains how Kroma keeps your work: the project file, autosave, extra windows, where every file lives, and keeping your work in Google Drive (or another cloud) so it opens on any computer.</p>
+<h2 id="the-project-file"><a class="anchor" href="#the-project-file" aria-hidden="true">#</a>The project file</h2><p>A Kroma project is a single file that ends in <strong>.kroma</strong>. It&#39;s a small text file (in a format called JSON) that holds your edit:</p>
+<ul>
+<li>the project name, the frame shape (16:9, 9:16 or 1:1) and how the video fits the frame</li>
+<li>the list of videos you added, and where each one is on your computer</li>
+<li>the clips on the timeline (which part of which video)</li>
+<li>every subtitle line: its time, the original text, the translation and who says it</li>
+<li>the subtitle style, including its font and animation</li>
+<li>your notes for the translator</li>
+<li>the voice-over settings: voices, characters, speed, volumes, and where each spoken line is saved</li>
+<li>objects on the video (blur boxes, images, text)</li>
+<li>the translation language</li>
+<li>the social posts written for the video, and where you posted it</li>
+<li>the cover settings, and the exports made in each format (so Kroma knows when one is still current)</li>
+</ul>
+<p><strong>What it doesn&#39;t hold:</strong> the videos, voice recordings and images themselves. The project only remembers <em>where</em> they are. A file inside your <a href="#the-kroma-studio-library-folder">library</a> is written as <code>@library/…</code> (for example <code>@library/downloads/…/video.mp4</code>), so it&#39;s found wherever another computer keeps the library. Any other file is written with its full location: keep it where it is, or the project can&#39;t find it. See <a href="#moving-a-project-to-another-computer">Moving a project to another computer</a>.</p>
+<h2 id="saving"><a class="anchor" href="#saving" aria-hidden="true">#</a>Saving</h2><div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Button or key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Save project</strong> (⌘S / Ctrl+S)</td>
+<td>Saves to the project&#39;s file. The first time, it asks for a name and place.</td>
+</tr>
+<tr>
+<td>⇧⌘S / Ctrl+Shift+S</td>
+<td>Saves as a new file. Always asks for a name and place.</td>
+</tr>
+<tr>
+<td><strong>Open project</strong> (⌘O / Ctrl+O)</td>
+<td>Opens a <code>.kroma</code> file.</td>
+</tr>
+<tr>
+<td><strong>New project</strong> (⌘N / Ctrl+N)</td>
+<td>Starts an empty project called <strong>Untitled</strong>. Videos you downloaded before stay in your library: add them again from <a href="/kroma/docs/0.10/downloading/#your-downloads">Your downloads</a> in <strong>Media</strong>.</td>
+</tr>
+</tbody></table></div>
+<p>The <strong>Save project</strong>, <strong>Open project</strong> and <strong>New project</strong> buttons are at the top right of the window.</p>
+<p>The save and open dialogs start in your <a href="#where-files-live">Kroma Studio library folder</a>, and the file name starts as the project name. When you add your first video, Kroma names the project after it. Click the name at the top to change it.</p>
+<p>A small dot next to the project name means <strong>Unsaved changes</strong>: the project has changed since you last saved it to a file.</p>
+<p>If you start a new project while the current one has never been saved to a file, Kroma asks first: <em>&quot;Start a new project? The current one isn&#39;t saved to a file (it stays in autosave until you start another).&quot;</em></p>
+<h2 id="autosave-and-recovery"><a class="anchor" href="#autosave-and-recovery" aria-hidden="true">#</a>Autosave and recovery</h2><p>You don&#39;t need to save to keep your work safe. About a second and a half after every change, Kroma writes the open project to an autosave file.</p>
+<p>When you open Kroma again, it reopens your last project and shows <strong>Reopened your last project.</strong> This also covers a crash, a power cut, or closing Kroma without saving. If the project was saved to a file, it reopens linked to that file. If not, it reopens with the unsaved dot, so you remember to save it.</p>
+<p>Projects are saved whole or not at all (through a temporary file), so a crash while saving can&#39;t damage a project file.</p>
+<p>Autosave keeps one project per window. Starting a new project replaces it. So for work you want to keep, use <strong>Save project</strong> too.</p>
+<p>Undo history (100 steps) is not saved: after Kroma restarts, you can&#39;t undo changes from before.</p>
+<h2 id="several-windows"><a class="anchor" href="#several-windows" aria-hidden="true">#</a>Several windows</h2><p>You can work on two projects at once, each in its own window.</p>
+<ul>
+<li><strong>File → New Window</strong> (⇧⌘N / Ctrl+Shift+N)</li>
+<li>Mac: right-click Kroma in the Dock → <strong>New Window</strong></li>
+<li>Windows: right-click Kroma on the taskbar → <strong>New Window</strong></li>
+</ul>
+<p>Each window has its own project and its own autosave slot:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Autosave</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The first window</td>
+<td><code>autosave.json</code>. Reopened when Kroma starts.</td>
+</tr>
+<tr>
+<td>Each extra window</td>
+<td><code>autosave-2.json</code>, <code>autosave-3.json</code> … Deleted when you close that window.</td>
+</tr>
+</tbody></table></div>
+<p>Because an extra window&#39;s autosave goes away, Kroma asks before you close an extra window whose project isn&#39;t saved to a file: <strong>Close this window?</strong> Choose <strong>Cancel</strong>, save the project, then close it.</p>
+<h2 id="only-one-kroma-at-a-time"><a class="anchor" href="#only-one-kroma-at-a-time" aria-hidden="true">#</a>Only one Kroma at a time</h2><p>Kroma runs only once. If you open it again while it&#39;s running (from the Dock, Start menu or a desktop shortcut), it brings the open window to the front instead of starting a second copy. This stops two copies writing the same autosave file. The taskbar&#39;s <strong>New Window</strong> opens a new window in the running Kroma.</p>
+<p>On a Mac, closing every window leaves Kroma running. Click its Dock icon to open a window again. On Windows and Linux, closing the last window quits Kroma.</p>
+<h2 id="where-files-live"><a class="anchor" href="#where-files-live" aria-hidden="true">#</a>Where files live</h2><p>Kroma uses two folders.</p>
+<h3 id="the-settings-folder"><a class="anchor" href="#the-settings-folder" aria-hidden="true">#</a>The settings folder</h3><p>Your settings, keys and autosave.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Folder</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS</td>
+<td><code>~/Library/Application Support/Kroma Studio</code></td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>%APPDATA%\Kroma Studio</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>~/.config/Kroma Studio</code></td>
+</tr>
+</tbody></table></div>
+<p><code>~</code> means your home folder. On Windows, paste <code>%APPDATA%\Kroma Studio</code> into File Explorer&#39;s address bar to open it.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>settings.json</code></td>
+<td>Everything in <a href="/kroma/docs/0.10/settings/">Settings</a>. API keys are encrypted (see below). It&#39;s written whole or not at all, so a crash while saving can&#39;t leave half of it.</td>
+</tr>
+<tr>
+<td><code>settings.broken.json</code></td>
+<td>Only if <code>settings.json</code> was ever damaged: the damaged copy, kept so nothing is lost. Kroma starts with default settings (and, on a Mac, your keys from the keychain).</td>
+</tr>
+<tr>
+<td><code>autosave.json</code>, <code>autosave-2.json</code> …</td>
+<td>The autosaved project of each window</td>
+</tr>
+<tr>
+<td><code>last-export-error.log</code></td>
+<td>Details of the last export that failed (see <a href="/kroma/docs/0.10/troubleshooting/#an-export-fails">Troubleshooting</a>)</td>
+</tr>
+<tr>
+<td><code>updates</code></td>
+<td>A downloaded update, on macOS and Linux <code>.deb</code></td>
+</tr>
+<tr>
+<td><code>my-styles.json</code></td>
+<td>Your saved subtitle looks (<strong>Style → Save as my style</strong>)</td>
+</tr>
+<tr>
+<td><code>voice-engine</code></td>
+<td>Kroma&#39;s voice engine, once you install it (about 2 GB)</td>
+</tr>
+</tbody></table></div>
+<p>The notification history and panel sizes are kept in Kroma&#39;s own storage in this folder too.</p>
+<h3 id="the-kroma-studio-library-folder"><a class="anchor" href="#the-kroma-studio-library-folder" aria-hidden="true">#</a>The Kroma Studio library folder</h3><p>Your videos and everything Kroma makes from them, all in one <code>Kroma Studio</code> folder. Where it is depends on the place chosen in <strong>Settings → Folders → Where Kroma keeps your work</strong> (see <a href="#your-work-in-google-drive">Your work in Google Drive</a>):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Folder</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Google Drive</strong> (the default when Google Drive for desktop is installed)</td>
+<td><code>My Drive/Kroma Studio</code></td>
+</tr>
+<tr>
+<td><strong>OneDrive</strong>, <strong>iCloud Drive</strong>, <strong>Dropbox</strong></td>
+<td><code>Kroma Studio</code> in that cloud&#39;s folder</td>
+</tr>
+<tr>
+<td><strong>This computer</strong>, macOS</td>
+<td><code>~/Movies/Kroma Studio</code></td>
+</tr>
+<tr>
+<td><strong>This computer</strong>, Windows</td>
+<td><code>C:\Users\&lt;you&gt;\Videos\Kroma Studio</code></td>
+</tr>
+<tr>
+<td><strong>This computer</strong>, Linux</td>
+<td><code>~/Videos/Kroma Studio</code></td>
+</tr>
+<tr>
+<td><strong>Another folder</strong></td>
+<td><code>Kroma Studio</code> in the folder you chose</td>
+</tr>
+</tbody></table></div>
+<p><strong>Open</strong> on the row marked <strong>In use</strong>, in <strong>Settings → Folders</strong>, takes you straight there.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Inside</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Exports</code></td>
+<td>Finished videos and subtitle files (unless you chose another export folder)</td>
+</tr>
+<tr>
+<td><code>downloads</code></td>
+<td>Videos downloaded from links. Each download from <strong>Media</strong> gets its own folder; the Download Center uses a folder per series. The site&#39;s subtitles sit next to the video, with a small <code>&lt;video&gt;.kroma.json</code> holding its title and link. <strong>Media → Your downloads</strong> lists them. Also the Download Center&#39;s queue (<code>center.json</code>) and its list of videos already downloaded (<code>archive.txt</code>).</td>
+</tr>
+<tr>
+<td><code>projects</code></td>
+<td>Projects made by the Download Center, one folder per series: <code>projects/&lt;series&gt;/07 - &lt;title&gt;.kroma</code>. Each series folder can hold its <code>kroma-glossary.json</code>.</td>
+</tr>
+<tr>
+<td><code>stories</code></td>
+<td>Your stories from <strong>Story</strong>, one folder each</td>
+</tr>
+<tr>
+<td><code>batch.json</code></td>
+<td>The Batch list and its steps</td>
+</tr>
+<tr>
+<td><code>voices</code></td>
+<td>Your cloned voices and the saved samples of voice templates</td>
+</tr>
+<tr>
+<td><code>voice-cache</code></td>
+<td>Every spoken voice-over line</td>
+</tr>
+<tr>
+<td><code>recordings</code></td>
+<td>Recordings you made with the microphone for cloning</td>
+</tr>
+<tr>
+<td><code>cache/visuals</code></td>
+<td>Timeline pictures and sound waves</td>
+</tr>
+<tr>
+<td><code>cache/separated</code></td>
+<td>The music-and-effects sound made by <strong>Remove the original voices</strong></td>
+</tr>
+<tr>
+<td><code>cache/separator-models</code></td>
+<td>The voice-removal model, downloaded the first time you use it</td>
+</tr>
+<tr>
+<td><code>media</code></td>
+<td>Only when the library is in a cloud or another folder: videos and images you added from elsewhere (the Desktop, a USB stick), copied in so every computer has them</td>
+</tr>
+<tr>
+<td><code>*.kroma</code></td>
+<td>Projects you saved here (the default place)</td>
+</tr>
+</tbody></table></div>
+<p>Exports and covers from Batch go into the export folder in a folder per series: <code>&lt;series&gt;/01 - EP1 (16x9).mp4</code>, with <code>01 - EP1 (16x9) cover.jpg</code> next to it.</p>
+<p>You can move exports and downloads somewhere else in <a href="/kroma/docs/0.10/settings/#exports-and-downloads">Settings → Folders</a>, and move the whole library with <a href="/kroma/docs/0.10/settings/#where-kroma-keeps-your-work">Where Kroma keeps your work</a>.</p>
+<h2 id="your-keys-on-disk"><a class="anchor" href="#your-keys-on-disk" aria-hidden="true">#</a>Your keys on disk</h2><p>On a Mac, API keys aren&#39;t in <code>settings.json</code> at all: they&#39;re in your login keychain (the <strong>Kroma Studio Keys</strong> item). Kroma reads the keychain first, so a missing or damaged <code>settings.json</code> never erases them: a key is only removed when you press <strong>Remove</strong> in Settings. On Windows and Linux they&#39;re encrypted with your system&#39;s protection before they&#39;re written to <code>settings.json</code>. Either way they only work on the computer that saved them. On some Linux systems no keyring is available; there the keys are stored as plain text, so keep that file private.</p>
+<h2 id="your-work-in-google-drive"><a class="anchor" href="#your-work-in-google-drive" aria-hidden="true">#</a>Your work in Google Drive</h2><p>Kroma can keep its whole library in a cloud folder: <strong>Google Drive</strong> (15 GB free), <strong>OneDrive</strong> (5 GB), <strong>iCloud Drive</strong> (Mac only, 5 GB) or <strong>Dropbox</strong> (2 GB). The cloud&#39;s desktop app uploads it in the background, so your projects are kept safe online, and another computer signed in to the same account opens the same projects, Mac or Windows.</p>
+<h3 id="google-drive-is-the-default"><a class="anchor" href="#google-drive-is-the-default" aria-hidden="true">#</a>Google Drive is the default</h3><p>On a new install, if <a href="https://www.google.com/drive/download/" target="_blank" rel="noreferrer">Google Drive for desktop</a> is on the computer, Kroma keeps its library in <code>My Drive/Kroma Studio</code> from the start. You don&#39;t need to set anything up.</p>
+<p>Google Drive for desktop exists for Mac and Windows only. On Linux, use <strong>Dropbox</strong> or <strong>Another folder</strong>.</p>
+<p>If your work is on this computer and a cloud&#39;s app is installed, Kroma asks once, a few seconds after it opens: <strong>Keep your work on Google Drive?</strong> (or the cloud it found). <strong>Set up</strong> opens <strong>Settings → Folders</strong>. Nothing moves until you choose to move it.</p>
+<h3 id="moving-your-work"><a class="anchor" href="#moving-your-work" aria-hidden="true">#</a>Moving your work</h3><ol>
+<li>Open <strong>Settings → Folders</strong>. Under <strong>Where Kroma keeps your work</strong>, every place is listed; the one in use is marked <strong>In use</strong>.</li>
+<li>Press <strong>Move here…</strong> on the place you want, or <strong>Choose…</strong> next to <strong>Another folder</strong> to pick any folder (an external drive, another sync app&#39;s folder). A cloud whose app isn&#39;t installed shows <strong>Get …</strong> instead: install it, sign in, then come back.</li>
+<li><strong>Move your work to …?</strong> shows where it moves <strong>From</strong> and <strong>To</strong>, and its <strong>Size</strong>. Press <strong>Move here</strong>.</li>
+<li>Kroma copies the library. Its progress shows under the list, and in the status bar&#39;s <a href="/kroma/docs/0.10/the-editor/#work-in-the-background">background work</a>. When it&#39;s done, press <strong>Restart now</strong>.</li>
+</ol>
+<p>After the restart, Kroma uses the new place for everything. A few things to know:</p>
+<ul>
+<li><strong>Your old folder is never deleted.</strong> Under the list, Kroma says your earlier library is &quot;still on this computer, untouched&quot;, with <strong>Show it</strong>. Delete it yourself once you&#39;ve checked that everything opens from the new place.</li>
+<li><strong>Not copied:</strong> <code>cache/visuals</code> and <code>cache/separator-models</code>. They&#39;re only speed-ups (the voice-removal model alone is large), and Kroma makes them again when needed.</li>
+<li><strong>Your export and download folders follow.</strong> If you chose an export or download folder inside the old library, it&#39;s changed to the same folder in the new one.</li>
+<li><strong>Projects are updated</strong>: projects in the library, the Batch list, the Download Center and stories are rewritten to point into the new library.</li>
+<li><strong>A move that stopped carries on.</strong> Moving again to the same place skips the files already copied.</li>
+<li><strong>Check the space.</strong> The cloud&#39;s app uploads the files in the background, and big videos take a while. Make sure your plan has room for them.</li>
+</ul>
+<h3 id="files-from-outside-the-library"><a class="anchor" href="#files-from-outside-the-library" aria-hidden="true">#</a>Files from outside the library</h3><p>While the library is in a cloud or another folder, a video or image you add from elsewhere (a video on the Desktop, a logo image) is copied into the library&#39;s <code>media</code> folder first, so the project works on every computer. The same file added again isn&#39;t copied twice. With the library on this computer, files are used where they are.</p>
+<h3 id="opening-your-work-on-another-computer"><a class="anchor" href="#opening-your-work-on-another-computer" aria-hidden="true">#</a>Opening your work on another computer</h3><ol>
+<li>Install Kroma and the same cloud&#39;s app on the other computer, and sign in to the same account.</li>
+<li>Let the cloud&#39;s app finish syncing the <code>Kroma Studio</code> folder.</li>
+<li>In Kroma there, press <strong>Move here…</strong> on the same cloud in <strong>Settings → Folders</strong>, then <strong>Restart now</strong>. On a new install with Google Drive, it&#39;s already in use: nothing to do. Settings marks that cloud <strong>has your work from another computer</strong>, and the dialog says Kroma uses that library. A computer with no work of its own just switches over; one that has work of its own adds only what isn&#39;t there yet. Nothing already in the cloud is replaced (so the Batch list, <code>batch.json</code>, stays the other computer&#39;s).</li>
+</ol>
+<p>Projects, Batch&#39;s list, the Download Center and stories write every path inside the library as <code>@library/…</code>, so the same files open there, even on a Mac when they were made on Windows.</p>
+<p><strong>Don&#39;t open the same project on two computers at the same time</strong>, and let the cloud&#39;s app finish syncing before you open your work on the other computer. Otherwise one computer can save over the other&#39;s changes, or open a project whose videos haven&#39;t arrived yet.</p>
+<p>Your keys and settings stay on each computer: add your keys again in <a href="/kroma/docs/0.10/settings/">Settings</a> on the other one.</p>
+<h3 id="when-the-cloud-folder-is-missing"><a class="anchor" href="#when-the-cloud-folder-is-missing" aria-hidden="true">#</a>When the cloud folder is missing</h3><p>If the cloud&#39;s folder isn&#39;t on the computer when Kroma starts (its app isn&#39;t running, or you signed out), Kroma uses this computer&#39;s library meanwhile, and <strong>Settings → Folders</strong> warns that &quot;that folder isn&#39;t on this computer now&quot;. Start the cloud&#39;s app, sign in, and restart Kroma. See <a href="/kroma/docs/0.10/troubleshooting/#my-projects-are-missing">Troubleshooting</a>.</p>
+<h2 id="moving-a-project-to-another-computer"><a class="anchor" href="#moving-a-project-to-another-computer" aria-hidden="true">#</a>Moving a project to another computer</h2><p>The simplest way is to keep your work in a cloud: see <a href="#opening-your-work-on-another-computer">Opening your work on another computer</a>.</p>
+<p>To move it by hand instead:</p>
+<ol>
+<li>Close Kroma on both computers.</li>
+<li>Copy the whole <code>Kroma Studio</code> library folder to the new computer&#39;s library place (for example <code>Movies/Kroma Studio</code> on a Mac). Also copy any videos or images you added from outside the library, to exactly the same place they had.</li>
+<li>Open the project with <strong>Open project</strong>.</li>
+</ol>
+<p>Paths inside the library are written as <code>@library/…</code>, so they open on the new computer whatever its user name or system. Projects last saved by Kroma 0.8 or older still hold full paths: open and save them once in 0.9 or later before you move them.</p>
+<p>If a project still can&#39;t find its files, start a new project there and bring your subtitles with you:</p>
+<ol>
+<li>On the old computer, open the <strong>Post</strong> panel and, under <strong>Subtitle files</strong>, save the translated <code>.srt</code> (for Khmer, <strong>Khmer .srt</strong>).</li>
+<li>On the new computer, add the video again, then use <strong>Import an .srt file</strong> above the subtitle list.</li>
+</ol>
+<p>An <code>.srt</code> file holds one language, so this brings back the translation, not the original lines, speakers or voice-over.</p>
+<p>Keys don&#39;t move: they&#39;re locked to the computer that saved them. Add them again in <a href="/kroma/docs/0.10/settings/">Settings</a> on the new computer.</p>
+<h2 id="clearing-space"><a class="anchor" href="#clearing-space" aria-hidden="true">#</a>Clearing space</h2><p>Kroma has no &quot;clear cache&quot; button, but you can delete these folders in the library folder yourself when Kroma is closed:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>Safe to delete?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>cache/visuals</code></td>
+<td>Yes, any time. Kroma makes the timeline pictures again when needed.</td>
+</tr>
+<tr>
+<td><code>cache/separator-models</code></td>
+<td>Yes. It&#39;s downloaded again the next time you remove voices.</td>
+</tr>
+<tr>
+<td><code>downloads</code></td>
+<td>Only for projects you&#39;ve finished. Projects that use a deleted video can&#39;t play or export it.</td>
+</tr>
+<tr>
+<td><code>voice-cache</code></td>
+<td>Only for projects you&#39;ve finished. Projects lose their spoken lines.</td>
+</tr>
+<tr>
+<td><code>cache/separated</code></td>
+<td>Only for projects you&#39;ve finished. Projects that removed the original voices lose that sound.</td>
+</tr>
+<tr>
+<td><code>voices</code>, <code>recordings</code></td>
+<td>No. These are your cloned voices. Delete a voice from the <strong>Voices</strong> page instead.</td>
+</tr>
+<tr>
+<td><code>stories</code></td>
+<td>Delete stories from the <strong>Story</strong> page instead.</td>
+</tr>
+<tr>
+<td><code>projects</code>, <code>batch.json</code></td>
+<td>No. These are your series&#39; projects and the Batch list.</td>
+</tr>
+</tbody></table></div>
+<p>Finished videos in <code>Exports</code> are yours to keep or delete as you like.</p>
+23:["$","main",null,{"className":"min-w-0","children":[["$","div",null,{"role":"note","className":"mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border border-warning/40 bg-warning/10 px-4 py-3 text-[13px]","children":[["$","$L2a",null,{"ref":"$undefined","icon":{"name":"triangle-exclamation-point","size":24,"node":[["path",{"d":"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3","key":"wmoenq"}],["path",{"d":"M12 9v4","key":"juzpu7"}],["path",{"d":"M12 17h.01","key":"p32p05"}]],"aliases":["alert-triangle","triangle-alert"]},"className":"size-4 shrink-0 text-warning"}],["$","span",null,{"children":"You're reading the docs for Kroma 0.10. The latest version is 0.12.x."}],["$","$L20",null,{"href":"/docs/0.12/projects-and-files/","className":"font-medium underline underline-offset-2","children":["Go to the latest docs"," →"]}]]}],[["$","p",null,{"className":"text-[12.5px] font-medium tracking-[0.08em] text-brand uppercase","children":"Reference"}],["$","h1",null,{"className":"mt-2 text-[clamp(28px,4vw,40px)] font-semibold","children":"Projects and files"}],["$","div",null,{"className":"docs-prose mt-6","dangerouslySetInnerHTML":{"__html":"$2b"}}]],"$L2c"]}]
+24:["$","aside",null,{"className":"hidden xl:sticky xl:top-[84px] xl:block xl:self-start","children":[["$","p",null,{"className":"text-xs tracking-wider text-muted-foreground uppercase","children":"On this page"}],["$","$L2d",null,{"items":[{"depth":2,"id":"the-project-file","text":"The project file"},{"depth":2,"id":"saving","text":"Saving"},{"depth":2,"id":"autosave-and-recovery","text":"Autosave and recovery"},{"depth":2,"id":"several-windows","text":"Several windows"},{"depth":2,"id":"only-one-kroma-at-a-time","text":"Only one Kroma at a time"},{"depth":2,"id":"where-files-live","text":"Where files live"},{"depth":3,"id":"the-settings-folder","text":"The settings folder"},{"depth":3,"id":"the-kroma-studio-library-folder","text":"The Kroma Studio library folder"},{"depth":2,"id":"your-keys-on-disk","text":"Your keys on disk"},{"depth":2,"id":"your-work-in-google-drive","text":"Your work in Google Drive"},{"depth":3,"id":"google-drive-is-the-default","text":"Google Drive is the default"},{"depth":3,"id":"moving-your-work","text":"Moving your work"},{"depth":3,"id":"files-from-outside-the-library","text":"Files from outside the library"},{"depth":3,"id":"opening-your-work-on-another-computer","text":"Opening your work on another computer"},{"depth":3,"id":"when-the-cloud-folder-is-missing","text":"When the cloud folder is missing"},{"depth":2,"id":"moving-a-project-to-another-computer","text":"Moving a project to another computer"},{"depth":2,"id":"clearing-space","text":"Clearing space"}]}]]}]
+2e:I[23051,["$3","$4","$5","$6","$7","$1f"],"CodeCopy"]
+26:["$","div","Voices",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Voices"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","characters-and-voices",{"children":["$","$L20",null,{"href":"/docs/0.10/characters-and-voices/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Characters & voices"}]}],["$","li","voice-library",{"children":["$","$L20",null,{"href":"/docs/0.10/voice-library/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Voice library"}]}],["$","li","voice-engine",{"children":["$","$L20",null,{"href":"/docs/0.10/voice-engine/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"The voice engine"}]}],["$","li","voice-cloning",{"children":["$","$L20",null,{"href":"/docs/0.10/voice-cloning/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Voice cloning"}]}],["$","li","story",{"children":["$","$L20",null,{"href":"/docs/0.10/story/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Story studio"}]}]]}]]}]
+27:["$","div","Publishing",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Publishing"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","posting",{"children":["$","$L20",null,{"href":"/docs/0.10/posting/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Posting"}]}]]}]]}]
+28:["$","div","Reference",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Reference"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","keyboard-shortcuts",{"children":["$","$L20",null,{"href":"/docs/0.10/keyboard-shortcuts/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Keyboard shortcuts"}]}],["$","li","projects-and-files",{"children":["$","$L20",null,{"href":"/docs/0.10/projects-and-files/","aria-current":"page","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors rounded-r-md border-brand bg-brand/10 font-medium text-brand","children":"Projects and files"}]}],["$","li","settings",{"children":["$","$L20",null,{"href":"/docs/0.10/settings/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Settings"}]}],["$","li","notifications",{"children":["$","$L20",null,{"href":"/docs/0.10/notifications/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Notifications"}]}],["$","li","troubleshooting",{"children":["$","$L20",null,{"href":"/docs/0.10/troubleshooting/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Troubleshooting"}]}]]}]]}]
+29:["$","div","This version",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"This version"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","release-notes",{"children":["$","$L20",null,{"href":"/docs/0.10/release-notes/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Release notes"}]}],["$","li","upgrade",{"children":["$","$L20",null,{"href":"/docs/0.10/upgrade/","aria-current":"$undefined","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Upgrade guide"}]}]]}]]}]
+2c:[["$","$L2e",null,{"copy":"Copy","copied":"Copied"}],["$","div",null,{"className":"mt-14 grid gap-3 border-t pt-6 sm:grid-cols-2","children":[["$","$L20",null,{"href":"/docs/0.10/keyboard-shortcuts/","className":"group rounded-lg border p-4 no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center gap-1.5 text-xs text-muted-foreground","children":[["$","$L2a",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3.5"}]," ","Previous"]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"Keyboard shortcuts"}]]}],["$","$L20",null,{"href":"/docs/0.10/settings/","className":"group rounded-lg border p-4 text-right no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center justify-end gap-1.5 text-xs text-muted-foreground","children":["Next"," ",["$","$L2a",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3.5"}]]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"Settings"}]]}]]}],["$","a",null,{"href":"https://github.com/Heang-Dev/KROMA.STUDIO/edit/main/website/content/docs/0.10/en/projects-and-files.md","target":"_blank","rel":"noreferrer","className":"mt-6 inline-flex items-center gap-1.5 text-[13px] text-muted-foreground no-underline hover:text-foreground","children":[["$","$L2a",null,{"ref":"$undefined","icon":{"name":"pencil","size":24,"node":[["path",{"d":"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z","key":"1a8usu"}],["path",{"d":"m15 5 4 4","key":"1mk7zo"}]]},"className":"size-3.5"}]," ","Edit this page on GitHub"]}]]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+2f:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+18:[["$","title","0",{"children":"Projects and files · v0.10 · Docs · Kroma Studio"}],["$","meta","1",{"name":"description","content":"Download videos from YouTube, Bilibili, Douyin and 1,000+ sites, translate the subtitles to Khmer, give every character a voice, and post to YouTube, Facebook and TikTok. A free desktop app for macOS, Windows and Linux."}],["$","meta","2",{"property":"og:title","content":"Projects and files · v0.10 · Docs · Kroma Studio"}],["$","meta","3",{"property":"og:description","content":"Everything about Kroma Studio, from installing it to posting your videos."}],["$","meta","4",{"property":"og:site_name","content":"Kroma Studio"}],["$","meta","5",{"property":"og:locale","content":"en_US"}],["$","meta","6",{"property":"og:image","content":"https://heang-dev.github.io/kroma/assets/og-docs.png"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"The Kroma Studio docs"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Projects and files · v0.10 · Docs · Kroma Studio"}],["$","meta","13",{"name":"twitter:description","content":"Everything about Kroma Studio, from installing it to posting your videos."}],["$","meta","14",{"name":"twitter:image","content":"https://heang-dev.github.io/kroma/assets/og-docs.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"The Kroma Studio docs"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/kroma/assets/kroma-favicon.png"}],["$","$L2f","19",{}]]
+1c:null

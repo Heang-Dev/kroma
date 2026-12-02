@@ -1,0 +1,448 @@
+1:"$Sreact.fragment"
+2:"/kroma/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/kroma/_next/static/chunks/0-usg6geh6c_k.js"
+4:"/kroma/_next/static/chunks/1a4ohd0pkdhou.js"
+5:"/kroma/_next/static/chunks/2m9t-wks40qyw.js"
+6:"/kroma/_next/static/chunks/2enz2favowd42.js"
+7:I[19738,["$2","$3","$4","$5","$6"],"HeaderBar"]
+8:I[39756,["$2","$3","$4","$5","$6"],"default"]
+9:I[37457,["$2","$3","$4","$5","$6"],"default"]
+a:I[19738,["$2","$3","$4","$5","$6"],"FooterBar"]
+b:I[69604,["$2","$3","$4","$5","$6"],"PageViews"]
+1f:"ViewportBoundary"
+20:I[97367,["$2","$3","$4","$5","$6"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$2","$3","$4","$5","$6"],"$21"]
+23:"$Sreact.suspense"
+:HL["/kroma/_next/static/chunks/3y6mpahfd4kln.css","style"]
+d:X
+14:X
+14:C
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto w-[min(1280px,100%-32px)] grid grid-cols-1 gap-6 pt-6 pb-10 lg:gap-10 lg:pt-10 lg:grid-cols-[230px_1fr] xl:grid-cols-[230px_1fr_200px]","children":[["$","aside",null,{"className":"lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-100px)] lg:self-start lg:overflow-y-auto lg:pr-2","children":["$L18","$L19","$L1a"]}],"$L1b","$L1c"]}],null,"$L1d"]}],"p":"$@1e","v":null,"s":"$d"}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"style-and-objects","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@16","v":"$14","s":"$d"},"c":"$Q17"}]]
+12:[["children",{"s":{"n":"version","t":"d","k":"0.7","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@13","v":"$14","s":"$d"},"c":"$Q15"}]]
+10:[["children",{"s":"docs","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/kroma/_next/static/chunks/0wtvpw928qwfy.js","async":true}]],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@11","v":null,"s":"$d"},"c":"$Q12"}]]
+e:[["children",{"s":"km","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@f","v":null,"s":"$d"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kroma/_next/static/chunks/3y6mpahfd4kln.css","precedence":"next"}],["$","script","script-0",{"src":"/kroma/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/kroma/_next/static/chunks/0-usg6geh6c_k.js","async":true}],["$","script","script-2",{"src":"/kroma/_next/static/chunks/1a4ohd0pkdhou.js","async":true}],["$","script","script-3",{"src":"/kroma/_next/static/chunks/2m9t-wks40qyw.js","async":true}],["$","script","script-4",{"src":"/kroma/_next/static/chunks/2enz2favowd42.js","async":true}]],["$","html",null,{"lang":"en","className":"z61v7q_variable -suo1a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(a){try{let b=document.documentElement,c=location.pathname.slice(a.length)||\"/\",d=\"/km\"===c||c.startsWith(\"/km/\");b.lang=d?\"km\":\"en\";let e=localStorage.getItem(\"kroma-theme\");b.classList.toggle(\"dark\",e?\"dark\"===e:matchMedia(\"(prefers-color-scheme: dark)\").matches);let f=localStorage.getItem(\"kroma-lang\"),g=!1;try{let b=new URL(document.referrer);g=b.origin===location.origin&&(b.pathname+\"/\").startsWith(a+\"/\")}catch{}if(!f||g)return;let h=location.search+location.hash;\"km\"!==f||d?\"en\"===f&&d&&location.replace(a+(c.slice(3)||\"/\")+h):location.replace(a+\"/km\"+(\"/\"===c?\"/\":c)+h)}catch{}})(\"/kroma\")"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.hostname===\"heang-dev.github.io\"){var s=document.createElement(\"script\");s.async=true;s.src=\"https://gc.zgo.at/count.js\";s.setAttribute(\"data-goatcounter\",\"https://kromastudio.goatcounter.com/count\");document.head.appendChild(s)}"}}]]}],["$","body",null,{"className":"flex min-h-svh flex-col","children":[["$","$L7",null,{"stars":2}],["$","div",null,{"className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$La",null,{"latest":{"version":"0.12.14","date":"2026-12-02T10:10:19Z"}}],["$","$Lb",null,{}]]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"រចនាប័ទ្ម និងវត្ថុ · v0.7 · ឯកសារណែនាំ · Kroma Studio"}],["$","meta","1",{"name":"description","content":"Download videos from YouTube, Bilibili, Douyin and 1,000+ sites, translate the subtitles to Khmer, give every character a voice, and post to YouTube, Facebook and TikTok. A free desktop app for macOS, Windows and Linux."}],["$","meta","2",{"property":"og:title","content":"រចនាប័ទ្ម និងវត្ថុ · v0.7 · ឯកសារណែនាំ · Kroma Studio"}],["$","meta","3",{"property":"og:description","content":"គ្រប់យ៉ាងអំពី Kroma Studio ចាប់ពីការដំឡើង រហូតដល់ការបង្ហោះវីដេអូរបស់អ្នក។"}],["$","meta","4",{"property":"og:site_name","content":"Kroma Studio"}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],"$L33"]}],"p":"$@34","v":null,"s":"$d"}},"a":"$@35","u":"$@36","b":"fH2w7pVKowytASYtlkaHZ"}
+37:"/kroma/_next/static/chunks/0wtvpw928qwfy.js"
+38:I[22016,["$2","$3","$4","$5","$6","$37"],""]
+39:I[32016,["$2","$3","$4","$5","$6","$37"],"VersionPicker"]
+3a:I[45613,["$2","$3","$4","$5","$6","$37"],"DocsNavToggle"]
+3f:I[5014,["$2","$3","$4","$5","$6","$37"],"default"]
+42:I[51896,["$2","$3","$4","$5","$6","$37"],"DocsToc"]
+43:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+45:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+18:["$","$L38",null,{"href":"/km/docs/0.7/","className":"mb-3 block text-xs tracking-wider text-muted-foreground uppercase no-underline hover:text-foreground","children":"ឯកសារណែនាំ"}]
+19:["$","$L39",null,{"versions":[{"version":"0.12","label":"0.12.x","released":"2026-12-01"},{"version":"0.11","label":"0.11.x","released":"2026-12-01"},{"version":"0.10","label":"0.10.x","released":"2026-12-01"},{"version":"0.9","label":"0.9.x","released":"2026-12-01"},{"version":"0.8","label":"0.8.x","released":"2026-11-30"},{"version":"0.7","label":"0.7.x","released":"2026-11-30"},{"version":"0.6","label":"0.6.x","released":"2026-11-30"},{"version":"0.5","label":"0.5.x","released":"2026-11-30"},{"version":"0.4","label":"0.4.x","released":"2026-11-30"},{"version":"0.3","label":"0.3.x","released":"2026-11-28"},{"version":"0.2","label":"0.2.x","released":"2026-11-28"},{"version":"0.1","label":"0.1.x","released":"2026-11-27"}],"current":"0.7","slug":"style-and-objects","slugsByVersion":{"0.12":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.11":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.10":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.9":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.8":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.7":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.6":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.5":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.4":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.3":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.2":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.1":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","characters-and-voices","voice-library","voice-engine","voice-cloning","posting","keyboard-shortcuts","projects-and-files","settings","troubleshooting","release-notes","upgrade"]},"lang":"km","latestLabel":"ថ្មីបំផុត"}]
+1a:["$","$L3a",null,{"current":"រចនាប័ទ្ម និងវត្ថុ","label":"ឯកសារណែនាំ","children":["$","nav",null,{"aria-label":"ឯកសារណែនាំ","className":"mt-5 grid gap-5","children":[["$","div","ចាប់ផ្តើម",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ចាប់ផ្តើម"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","installation",{"children":["$","$L38",null,{"href":"/km/docs/0.7/installation/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការដំឡើង"}]}],["$","li","configuration",{"children":["$","$L38",null,{"href":"/km/docs/0.7/configuration/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"បន្ថែម key របស់អ្នក"}]}],["$","li","updates",{"children":["$","$L38",null,{"href":"/km/docs/0.7/updates/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការធ្វើបច្ចុប្បន្នភាព"}]}],["$","li","the-editor",{"children":["$","$L38",null,{"href":"/km/docs/0.7/the-editor/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"កម្មវិធីកែ"}]}]]}]]}],["$","div","ការធ្វើវីដេអូ",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ការធ្វើវីដេអូ"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","first-video",{"children":["$","$L38",null,{"href":"/km/docs/0.7/first-video/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"វីដេអូដំបូងរបស់អ្នក"}]}],["$","li","downloading",{"children":["$","$L38",null,{"href":"/km/docs/0.7/downloading/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការទាញយកវីដេអូ"}]}],["$","li","subtitles",{"children":["$","$L38",null,{"href":"/km/docs/0.7/subtitles/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"អក្សររត់"}]}],["$","li","translation",{"children":["$","$L38",null,{"href":"/km/docs/0.7/translation/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការបកប្រែ"}]}],["$","li","style-and-objects",{"children":["$","$L38",null,{"href":"/km/docs/0.7/style-and-objects/","aria-current":"page","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors rounded-r-md border-brand bg-brand/10 font-medium text-brand","children":"រចនាប័ទ្ម និងវត្ថុ"}]}],["$","li","export",{"children":["$","$L38",null,{"href":"/km/docs/0.7/export/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"នាំចេញ"}]}],["$","li","batch",{"children":["$","$L38",null,{"href":"/km/docs/0.7/batch/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Batch"}]}]]}]]}],"$L3b","$L3c","$L3d","$L3e"]}]}]
+40:T8601,<p>ទំព័រនេះពន្យល់ពីរូបរាងវីដេអូរបស់អ្នក៖ រាងរបស់វា រូបរាង និងចលនានៃអក្សររត់ និងអ្វីៗដែលអ្នកដាក់ពីលើរូបភាព ដូចជាការធ្វើឱ្យអក្សររត់ចាស់ព្រិល ឬឡូហ្គោរបស់អ្នក។ ការមើលជាមុននៅកណ្តាល តែងតែបង្ហាញដូចវីដេអូនាំចេញពិតៗ ព្រោះទាំងពីរត្រូវបានគូរតាមរបៀបដូចគ្នា។</p>
+<h2 id="រចនាប័ទ្មអក្សររត់"><a class="anchor" href="#រចនាប័ទ្មអក្សររត់" aria-hidden="true">#</a>រចនាប័ទ្មអក្សររត់</h2><p>បើក <strong>Style</strong>។ ផ្នែក <strong>Subtitle style</strong> មកមុនគេ ដោយមានអ្វីដែលគេប្តូរញឹកញាប់បំផុតនៅខាងលើ៖</p>
+<ol>
+<li><strong>Size</strong>, <strong>Position</strong> និង <strong>Bilingual</strong></li>
+<li>រូបរាង <strong>Preset</strong>, <strong>Animation</strong> (មានការមើលជាមុនផ្ទាល់) និង <strong>Font</strong></li>
+<li><strong>Fine-tune the look</strong> ដែលបត់ទុក៖ គែម ស្រមោល និងពណ៌</li>
+<li><strong>Save as my style</strong></li>
+</ol>
+<p><strong>Format</strong> និង <strong>Whole series</strong> មកបន្ទាប់ពីវា។</p>
+<h3 id="ទំហំ-ទីតាំង-និងពីរភាសា"><a class="anchor" href="#ទំហំ-ទីតាំង-និងពីរភាសា" aria-hidden="true">#</a>ទំហំ ទីតាំង និងពីរភាសា</h3><div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ការកំណត់</th>
+<th>ធ្វើអ្វី</th>
+<th>លំនាំដើម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Size</strong></td>
+<td>ទំហំអក្សរ ពី 2.5% ដល់ 10% នៃជ្រុងខ្លីរបស់ស៊ុម</td>
+<td>5.2%</td>
+</tr>
+<tr>
+<td><strong>Position</strong></td>
+<td>អក្សររត់នៅទាបប៉ុណ្ណាលើអេក្រង់ ពី 20% ដល់ 98% (បាតអក្សរនៅត្រង់នេះ)</td>
+<td>90%</td>
+</tr>
+<tr>
+<td><strong>Bilingual</strong></td>
+<td>បង្ហាញឃ្លាដើម (ឧទាហរណ៍ភាសាចិន) ពីលើការបកប្រែ តូចជាង និងពណ៌លឿងស្រាល</td>
+<td>បិទ</td>
+</tr>
+</tbody></table></div>
+<h3 id="រូបរាងស្រាប់"><a class="anchor" href="#រូបរាងស្រាប់" aria-hidden="true">#</a>រូបរាងស្រាប់</h3><p><strong>Preset</strong> បង្ហាញរូបរាងរៀបចំស្រាប់ ជាប្រអប់តូចៗ ដែលនីមួយៗគូរដូចវីដេអូនាំចេញរបស់អ្នកពិតៗ។ ចុចលើមួយដើម្បីប្រើវា។</p>
+<p>ដំបូងមានប្រអប់ប្រាំមួយ៖ មួយដែលអ្នកកំពុងប្រើ បន្ទាប់មករូបរាងពេញនិយម (<strong>Classic</strong>, <strong>Yellow</strong>, <strong>TikTok</strong>, <strong>Minimal</strong>, <strong>Soft shadow</strong>…)។ <strong>More styles (33)</strong> បើកទាំង 33 ជាបួនក្រុម។ <strong>Fewer styles</strong> បត់វាវិញ។</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ក្រុម</th>
+<th>Preset</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Outlined</strong></td>
+<td><strong>Classic</strong> (អក្សរសមានគែមខ្មៅ), <strong>Yellow</strong>, <strong>TikTok</strong>, <strong>Minimal</strong>, <strong>Soft shadow</strong>, <strong>Cinema</strong>, <strong>Neon</strong>, <strong>Pink pop</strong>, <strong>Lime</strong>, <strong>Orange</strong></td>
+</tr>
+<tr>
+<td><strong>Glow</strong></td>
+<td><strong>Gold glow</strong>, <strong>Fire</strong>, <strong>Ice</strong>, <strong>Magic</strong></td>
+</tr>
+<tr>
+<td><strong>Khmer fonts</strong></td>
+<td><strong>Koulen</strong>, <strong>Poster</strong>, <strong>Moul gold</strong>, <strong>Moul red</strong>, <strong>Comic</strong>, <strong>Battambang</strong>, <strong>Serif</strong>, <strong>Rounded</strong>, <strong>Handwritten</strong>, <strong>Karaoke</strong></td>
+</tr>
+<tr>
+<td><strong>On a box</strong></td>
+<td><strong>Dark box</strong>, <strong>Light box</strong>, <strong>White box</strong>, <strong>Highlight</strong>, <strong>Violet box</strong>, <strong>Red box</strong>, <strong>News</strong>, <strong>Blue box</strong>, <strong>Green box</strong></td>
+</tr>
+</tbody></table></div>
+<p>Preset កំណត់រូបរាងទាំងមូល៖ ពណ៌ គែម ប្រអប់ ស្រមោល និងពុម្ពអក្សរ។ <strong>Size</strong>, <strong>Position</strong>, <strong>Animation</strong> និង <strong>Bilingual</strong> របស់អ្នកនៅដដែល។ អ្នកអាចប្តូរអ្វីក៏បានក្រោយពេលជ្រើស។ បើអ្នកប្តូរអ្វីដែល preset បានកំណត់ នឹងគ្មាន preset ណាបង្ហាញថាត្រូវបានជ្រើសទេ។</p>
+<p>រូបរាងដែលអ្នករក្សាទុកខ្លួនឯង បង្ហាញនៅពីលើ preset ក្នុង <strong>My styles</strong> (មើល <a href="#រចនាប័ទ្មរបស់ខ្ញុំ">រចនាប័ទ្មរបស់ខ្ញុំ</a>)។</p>
+<h3 id="ចលនា"><a class="anchor" href="#ចលនា" aria-hidden="true">#</a>ចលនា</h3><p><strong>Animation</strong> កំណត់របៀបដែលឃ្លានីមួយៗលេចឡើង ឬរបៀបដែលពាក្យដើរតាមសំឡេង។ នៅក្រោមម៉ឺនុយ ឃ្លាគំរូមួយចាក់ចលនាដែលបានជ្រើសម្តងហើយម្តងទៀត ដោយគូរដូចវីដេអូពិតៗ ដូច្នេះអ្នកឃើញថា <strong>Karaoke</strong> ឬ <strong>Pop</strong> មើលទៅយ៉ាងណា មុនពេលអ្នករក្សាវា។ ឃ្លាគំរូជាភាសាខ្មែរ ពេលអក្សររត់ជាភាសាខ្មែរ។</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Animation</th>
+<th>អ្វីដែលអ្នកឃើញ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>None</strong> (លំនាំដើម)</td>
+<td>ឃ្លានីមួយៗលេចមកភ្លាម</td>
+</tr>
+<tr>
+<td><strong>Fade in</strong></td>
+<td>ឃ្លានីមួយៗលេចមកបន្តិចម្តងៗ</td>
+</tr>
+<tr>
+<td><strong>Pop</strong></td>
+<td>ឃ្លានីមួយៗលោតចូលមក លោតបន្តិច</td>
+</tr>
+<tr>
+<td><strong>Slide up</strong></td>
+<td>ឃ្លានីមួយៗរអិលឡើងមកកន្លែងរបស់វា</td>
+</tr>
+<tr>
+<td><strong>Spoken word</strong></td>
+<td>ពាក្យដែលកំពុងនិយាយភ្លឺឡើង (បែប TikTok)។ ជ្រើសពណ៌វាក្នុង <strong>Spoken word colour</strong> (លំនាំដើមពណ៌លឿង)។</td>
+</tr>
+<tr>
+<td><strong>Karaoke</strong></td>
+<td>ពាក្យពេញដោយពណ៌តាមពេលដែលគេនិយាយ ហើយនៅពេញដដែល ដូច្នេះពណ៌រត់ឆ្លងកាត់ឃ្លាទាំងមូល។ ពណ៌នោះក៏ជា <strong>Spoken word colour</strong> ដែរ។</td>
+</tr>
+<tr>
+<td><strong>Word by word</strong></td>
+<td>ពាក្យលេចមកម្តងមួយៗ តាមពេលដែលគេនិយាយ</td>
+</tr>
+</tbody></table></div>
+<p>ឃ្លាលេចចូលក្នុងរយៈពេលប្រហែលមួយភាគបួនវិនាទី។</p>
+<p><strong>Spoken word</strong>, <strong>Karaoke</strong> និង <strong>Word by word</strong> ដើរតាមសំឡេង៖</p>
+<ul>
+<li><strong>ពេលឃ្លាមានសំឡេងបញ្ចូល</strong> ពាក្យដើរតាមសំឡេងនោះផ្ទាល់៖ ពេលសំឡេងរបស់ឃ្លាចាប់ផ្តើម (វាអាចចាប់ផ្តើមក្រោយអក្សររត់បន្តិច) ល្បឿនដែលវាចាក់ និងពេលវាចប់។ មុនសំឡេងចាប់ផ្តើម គ្មានពាក្យណាភ្លឺទេ (ជាមួយ <strong>Word by word</strong> មិនទាន់មានអ្វីលេចឡើងទេ)។ ពេលសំឡេងចប់ ឃ្លាទាំងមូលភ្លឺ ទោះអក្សររត់នៅលើអេក្រង់យូរជាងនោះក៏ដោយ។ (ពេល<a href="/kroma/km/docs/0.7/characters-and-voices/#អក្សររត់តាមសំឡេង">អក្សររត់តាមសំឡេង</a>បើក ដែលជាលំនាំដើម ឃ្លាដែលមានសំឡេងបង្ហាញតែពេលសំឡេងរបស់វាកំពុងចាក់ប៉ុណ្ណោះ។)</li>
+<li><strong>ពេលគ្មានសំឡេងបញ្ចូល</strong> ពាក្យចែកគ្នានូវពេលដែលឃ្លានៅលើអេក្រង់។</li>
+</ul>
+<p>Kroma មិនដឹងពេលវេលាពិតប្រាកដនៃពាក្យនីមួយៗទេ ដូច្នេះពាក្យនីមួយៗទទួលបានចំណែកពេលតាមប្រវែងរបស់វា។ វិធីនេះដើរតាមការនិយាយធម្មជាតិបានល្អគ្រប់គ្រាន់សម្រាប់អក្សររត់។</p>
+<p>ការមើលជាមុន និងវីដេអូនាំចេញ មានចលនាដូចគ្នាទាំងស្រុង។</p>
+<h3 id="ពុម្ពអក្សរ"><a class="anchor" href="#ពុម្ពអក្សរ" aria-hidden="true">#</a>ពុម្ពអក្សរ</h3><p><strong>Font</strong> កំណត់រាងអក្សរ។ ក្នុងបញ្ជីរបស់វា ឈ្មោះពុម្ពអក្សរនីមួយៗ សរសេរដោយពុម្ពអក្សរនោះផ្ទាល់ ជាមួយគំរូអក្សរខ្មែរ (សួស្តី) ដូច្នេះអ្នកឃើញរាងអក្សរមុនពេលជ្រើស។ ពុម្ពអក្សរប្រាំបីមកជាមួយ Kroma ដូច្នេះអក្សរខ្មែរតែងតែត្រឹមត្រូវ ទោះលើកុំព្យូទ័រដែលគ្មានពុម្ពអក្សរទាំងនេះក៏ដោយ៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ពុម្ពអក្សរ</th>
+<th>រូបរាង</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Kantumruy Pro</strong> (លំនាំដើម)</td>
+<td>ច្បាស់ និងទំនើប</td>
+</tr>
+<tr>
+<td><strong>Koulen</strong></td>
+<td>អក្សរដិតបែបផ្ទាំងរូបភាព</td>
+</tr>
+<tr>
+<td><strong>Bayon</strong></td>
+<td>ធ្ងន់ និងខ្លាំង</td>
+</tr>
+<tr>
+<td><strong>Moul</strong></td>
+<td>អក្សរចំណងជើងបែបប្រពៃណី</td>
+</tr>
+<tr>
+<td><strong>Battambang</strong></td>
+<td>សាមញ្ញ និងងាយអាន</td>
+</tr>
+<tr>
+<td><strong>Hanuman</strong></td>
+<td>មានជើង ដូចអក្សរសៀវភៅ</td>
+</tr>
+<tr>
+<td><strong>Dangrek</strong></td>
+<td>មូល និងរួសរាយ</td>
+</tr>
+<tr>
+<td><strong>Fasthand</strong></td>
+<td>អក្សរដៃ</td>
+</tr>
+</tbody></table></div>
+<h3 id="កែរូបរាងលម្អិត"><a class="anchor" href="#កែរូបរាងលម្អិត" aria-hidden="true">#</a>កែរូបរាងលម្អិត</h3><p><strong>Fine-tune the look</strong> (<em>Outline, shadow, colours</em>) បត់ទុកនៅក្រោមពុម្ពអក្សរ។ ចុចវាដើម្បីបើក៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ការកំណត់</th>
+<th>ធ្វើអ្វី</th>
+<th>លំនាំដើម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Outline</strong></td>
+<td>កម្រាស់គែមជុំវិញអក្សរនីមួយៗ ពី <strong>Off</strong> ដល់ 25</td>
+<td>12</td>
+</tr>
+<tr>
+<td><strong>Shadow</strong></td>
+<td>ស្រមោលស្រាលនៅក្រោមអក្សរ ពី <strong>Off</strong> ដល់ 50</td>
+<td>បិទ</td>
+</tr>
+<tr>
+<td><strong>Shadow colour</strong></td>
+<td>បង្ហាញពេលមានស្រមោល។ ពណ៌ងងឹតធ្វើជាស្រមោល ពណ៌ភ្លឺធ្វើជាពន្លឺភ្លឺចែងចាំង (glow)</td>
+<td>ខ្មៅ</td>
+</tr>
+<tr>
+<td><strong>Text colour</strong></td>
+<td>ពណ៌អក្សរ</td>
+<td>ស</td>
+</tr>
+<tr>
+<td><strong>Outline colour</strong></td>
+<td>ពណ៌គែម</td>
+<td>ខ្មៅ</td>
+</tr>
+<tr>
+<td><strong>Bold</strong></td>
+<td>អក្សរដិត</td>
+<td>បើក</td>
+</tr>
+<tr>
+<td><strong>Dark box behind the text</strong></td>
+<td>ប្រអប់ងងឹតជ្រុងមូលនៅក្រោយឃ្លានីមួយៗ ងាយអានលើរូបភាពច្របូកច្របល់</td>
+<td>បិទ</td>
+</tr>
+</tbody></table></div>
+<p>សម្រាប់ពណ៌ ចុចលើប្រអប់ពណ៌ ដើម្បីបើកឧបករណ៍ជ្រើសពណ៌។</p>
+<p>ឃ្លាវែងចុះជាពីរបន្ទាត់ ដោយបំបែកតែនៅចន្លោះពាក្យប៉ុណ្ណោះ។ ពេលបន្ទាត់ទីពីរខ្លីពេក Kroma ធ្វើឱ្យបន្ទាត់ទាំងពីរស្មើគ្នា។</p>
+<p>រចនាប័ទ្មត្រូវបានរក្សាទុកជាមួយគម្រោង។ ពេលអ្នកប្តូរវា ជំហាន <strong>Style</strong> ក្នុងរបារស្ថានភាពប្រែជាពណ៌បៃតង។ គម្រោងដែលធ្វើមុន 0.1.13 រក្សារូបរាងដដែលទាំងស្រុង។</p>
+<h3 id="រចនាប័ទ្មរបស់ខ្ញុំ"><a class="anchor" href="#រចនាប័ទ្មរបស់ខ្ញុំ" aria-hidden="true">#</a>រចនាប័ទ្មរបស់ខ្ញុំ</h3><p>រកឃើញរូបរាងដែលអ្នកចូលចិត្តហើយ? រក្សាទុកវាសម្រាប់គ្រប់គម្រោង៖</p>
+<ol>
+<li>នៅខាងក្រោមនៃ <strong>Subtitle style</strong> ចុច <strong>Save as my style</strong>។</li>
+<li>ដាក់ឈ្មោះ (រហូតដល់ 40 តួអក្សរ) ហើយរក្សាទុក។</li>
+</ol>
+<p>វារក្សារូបរាងទាំងមូល៖ ពុម្ពអក្សរ ពណ៌ គែម ស្រមោល ទំហំ ទីតាំង និងចលនា។ វាបង្ហាញមុនគេនៅក្រោម <strong>Preset</strong> ក្នុង <strong>My styles</strong> ក្នុងគ្រប់គម្រោង និងក្នុងជំហាន <strong>Subtitle style</strong> របស់ <a href="/kroma/km/docs/0.7/batch/">Batch</a>។ ពេលជ្រើសវា គម្រោងរក្សាការកំណត់ <strong>Bilingual</strong> របស់ខ្លួន។</p>
+<p>ពេលរូបរាងបច្ចុប្បន្នត្រូវបានរក្សាទុករួចហើយ ជួរនោះប្រាប់ថា <em>This look is saved as &quot;…&quot;</em>។ ដើម្បីលុបវា ដាក់កណ្តុរលើប្រអប់របស់វា ហើយចុចប៊ូតុងលុប។ គម្រោងដែលប្រើវារក្សារូបរាងរបស់ខ្លួនដដែល។</p>
+<p>My styles ត្រូវបានរក្សាទុកក្នុង <code>my-styles.json</code> នៅថតការកំណត់របស់ Kroma។</p>
+<h2 id="ទម្រង់"><a class="anchor" href="#ទម្រង់" aria-hidden="true">#</a>ទម្រង់</h2><p>នៅក្រោម <strong>Subtitle style</strong> ផ្នែក <strong>Format</strong> កំណត់រាងនៃវីដេអូដែលរួចរាល់ (<em>Where the video is going. Export the same project in each format.</em>)៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ទម្រង់</th>
+<th>សម្រាប់</th>
+<th>ទំហំនាំចេញ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>16:9</strong></td>
+<td>YouTube, Facebook</td>
+<td>1920 × 1080</td>
+</tr>
+<tr>
+<td><strong>9:16</strong></td>
+<td>TikTok, Reels</td>
+<td>1080 × 1920</td>
+</tr>
+<tr>
+<td><strong>1:1</strong></td>
+<td>Feed</td>
+<td>1080 × 1080</td>
+</tr>
+</tbody></table></div>
+<p>គម្រោងថ្មីចាប់ផ្តើមជា <strong>16:9</strong>។ បើវីដេអូដំបូងរបស់អ្នកជាវីដេអូបញ្ឈរ Kroma ប្តូរទៅ <strong>9:16</strong> ដោយខ្លួនឯង។ ប៊ូតុង <strong>Export</strong> នៅខាងស្តាំខាងលើបង្ហាញទម្រង់បច្ចុប្បន្ន ដូចជា <strong>Export 9:16</strong>។</p>
+<p>អ្នកអាចនាំចេញគម្រោងដដែលក្នុងទម្រង់នីមួយៗ៖ ប្តូរទម្រង់ នាំចេញ ប្តូរម្តងទៀត ហើយនាំចេញម្តងទៀត។</p>
+<h3 id="ពេលវីដេអូមិនត្រូវទំហំ"><a class="anchor" href="#ពេលវីដេអូមិនត្រូវទំហំ" aria-hidden="true">#</a>ពេលវីដេអូមិនត្រូវទំហំ</h3><p>វីដេអូទទឹងក្នុងទម្រង់បញ្ឈរ (ឬផ្ទុយមកវិញ) ទុកកន្លែងទំនេរ។ <strong>When it doesn&#39;t fit</strong> សម្រេចថាអ្វីបំពេញកន្លែងនោះ៖</p>
+<ul>
+<li><strong>Blur</strong>៖ ច្បាប់ចម្លងវីដេអូដែលព្រិល និងងងឹតបន្តិច បំពេញកន្លែងនៅខាងក្រោយ។ នេះជារូបរាងទូទៅសម្រាប់វីដេអូទទឹងក្នុងការបង្ហោះបញ្ឈរ។ វាជាលំនាំដើម។</li>
+<li><strong>Bars</strong>៖ គែមខ្មៅ។</li>
+<li><strong>Crop</strong>៖ វីដេអូត្រូវបានពង្រីកឱ្យពេញស៊ុម ហើយគែមត្រូវបានកាត់ចេញ។</li>
+</ul>
+<h2 id="រឿងភាគទាំងមូល"><a class="anchor" href="#រឿងភាគទាំងមូល" aria-hidden="true">#</a>រឿងភាគទាំងមូល</h2><p>បានរចនាភាគមួយតាមចិត្តហើយឬ? ផ្តល់រូបរាងដដែលនេះ ទៅគ្រប់ភាគផ្សេងទៀតនៃរឿងភាគ ក្នុងពេលតែមួយ។ <strong>Whole series</strong> នៅខាងក្រោមបំផុតនៃ <strong>Style</strong>៖</p>
+<ol>
+<li>រក្សាទុកគម្រោងជាមុនសិន ក្នុងថតរបស់រឿងភាគ។ ភាគផ្សេងទៀត គឺគម្រោងដែលនៅក្បែរវា (<a href="/kroma/km/docs/0.7/downloading/#download-center">Download Center</a> ដាក់ភាគនៃបញ្ជីចាក់មួយ ក្នុងថតតែមួយ)។</li>
+<li>ចុច <strong>Use this look for other episodes…</strong>។ បញ្ជីបង្ហាញគ្រប់គម្រោងផ្សេងទៀតក្នុងថត តាមលំដាប់ភាគ ហើយគូសធីកទាំងអស់។ <strong>Has this look</strong> សម្គាល់ភាគដែលមានរូបរាងនេះរួចហើយ ចំណែក <strong>Can&#39;t read</strong> សម្គាល់ឯកសារដែលមិនមែនជាគម្រោង Kroma ហើយវាមិនត្រូវបានប៉ះពាល់ទេ។</li>
+<li>ដោះធីកភាគណាដែលអ្នកចង់ទុកដដែល (<strong>Find an episode</strong>, <strong>Select all</strong> និង <strong>Select none</strong> ជួយបាន) រួចចុច <strong>Give 5 episodes this look</strong>។</li>
+</ol>
+<p>Kroma សរសេររូបរាងចូលក្នុងឯកសារនៃភាគនីមួយៗ ហើយប្រាប់ថា <strong>Gave 5 episodes this look</strong>។ ឯកសារណាដែលមិនអាចប្តូរបាន ត្រូវបានរំលង ហើយមានឈ្មោះនៅក្នុងសារជូនដំណឹង។ គម្រោងដែលកំពុងបើក មិនត្រូវបានប៉ះពាល់ទេ។</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ចម្លងទៅភាគនីមួយៗ</th>
+<th>ភាគនីមួយៗរក្សាទុក</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>រចនាប័ទ្មអក្សររត់៖ រូបរាងស្រាប់ ពុម្ពអក្សរ ពណ៌ ទំហំ ទីតាំង ចលនា <strong>Bilingual</strong></td>
+<td>អក្សររត់ និងការបកប្រែរបស់ខ្លួន</td>
+</tr>
+<tr>
+<td>ឡូហ្គោ អត្ថបទ និងប្រអប់ព្រិល ដែលបង្ហាញ <strong>Whole video</strong> ដូចជាប្រអប់ពី <strong>Hide original subtitles</strong></td>
+<td>វត្ថុដែលបង្ហាញតែមួយផ្នែកនៃវីដេអូ</td>
+</tr>
+<tr>
+<td>ការរចនាគម្រប</td>
+<td>លេខភាគ ពេល និងចំណងជើងនៃគម្រប</td>
+</tr>
+<tr>
+<td><strong>Format</strong> និង <strong>When it doesn&#39;t fit</strong></td>
+<td>វីដេអូ និង timeline របស់ខ្លួន</td>
+</tr>
+<tr>
+<td>ភាសា <strong>Translate to</strong></td>
+<td>តួអង្គ និងអ្នកនិយាយឃ្លានីមួយៗ</td>
+</tr>
+<tr>
+<td>ការកំណត់ការដាក់សំឡេង៖ សំឡេងលំនាំដើម ល្បឿន ការបើក ឬបិទការដាក់សំឡេង <strong>Remove the original voices</strong>, <strong>Quality</strong> និងកម្រិតសំឡេង</td>
+<td>ឃ្លាសំឡេងរបស់ខ្លួន និងសំឡេងដែលដកសំឡេងនិយាយចេញរួច</td>
+</tr>
+</tbody></table></div>
+<p>វាចម្លងរូបរាងដូចដែលវាមានឥឡូវនេះ ទោះរក្សាទុកហើយ ឬនៅ។ ដើម្បីធ្វើដូចគ្នានេះជាផ្នែកមួយនៃ batch សូមប្រើជំហាន <strong>Copy the look from…</strong> ក្នុង <a href="/kroma/km/docs/0.7/batch/#ជ្រើសជំហាន">Batch</a>។</p>
+<h2 id="លាក់អក្សររត់ដើម"><a class="anchor" href="#លាក់អក្សររត់ដើម" aria-hidden="true">#</a>លាក់អក្សររត់ដើម</h2><p>វីដេអូជាច្រើន ជាពិសេសរឿងភាគចិន មានអក្សររត់ដិតជាប់ក្នុងរូបភាព។ អក្សររត់ថ្មីរបស់អ្នកនឹងនៅពីលើវា ហើយពិបាកអាន។ Kroma អាចរកវា ហើយធ្វើឱ្យវាព្រិលជូនអ្នក៖</p>
+<ol>
+<li>បើក <strong>Objects</strong>។</li>
+<li>ចុច <strong>Hide original subtitles</strong>។ វាបង្ហាញ <strong>Looking for burned-in subtitles…</strong> ពេលកំពុងរក។</li>
+</ol>
+<p>Kroma មើលរូបភាពប្រហែល 30 ពេញវីដេអូ ដើម្បីរកបន្ទះនៅផ្នែកខាងក្រោមនៃរូបភាព ដែលអក្សរលេចមកម្តងហើយម្តងទៀត រួចដាក់ប្រអប់ព្រិលមួយត្រូវពីលើវាពិតប្រាកដ សម្រាប់វីដេអូទាំងមូល។ ប្រអប់ដើរតាមរូបភាព ដូច្នេះវានៅត្រូវកន្លែង មិនថាវីដេអូប្រើ <strong>Blur</strong>, <strong>Bars</strong> ឬ <strong>Crop</strong> ទេ។</p>
+<ul>
+<li><strong>រកឃើញ</strong>៖ <em>Covered the burned-in subtitles</em>។ ប្រអប់ត្រូវបានជ្រើស ដូច្នេះអ្នកអាចកែបន្ថែមបាន៖ អូសវា អូសជ្រុងរបស់វា ឬប្តូរ <strong>Blur</strong> (ចាប់ផ្តើមនៅ 30)។</li>
+<li><strong>រកមិនឃើញ</strong>៖ <em>No burned-in subtitles found</em>។ Kroma នៅតែដាក់ប្រអប់មួយនៅកន្លែងដែលអក្សររត់តែងតែនៅ ដើម្បីឱ្យអ្នកផ្លាស់ទីវា ឬលុបវាចោល។</li>
+</ul>
+<p>ចុចម្តងទៀតជំនួសប្រអប់ដែលវាបានដាក់ពីមុន។ វាធ្វើការលើវីដេអូទីមួយនៅលើ timeline។</p>
+<p>ដើម្បីធ្វើបែបនេះសម្រាប់រឿងភាគទាំងមូល បើក <strong>Hide original subtitles</strong> ក្នុង <a href="/kroma/km/docs/0.7/batch/">Batch</a>។ គម្របដែល Kroma ធ្វើ ក៏រក្សាអក្សររត់ដែលលាក់ឱ្យនៅព្រិលដែរ។</p>
+<h2 id="វត្ថុ"><a class="anchor" href="#វត្ថុ" aria-hidden="true">#</a>វត្ថុ</h2><p><strong>Objects</strong> អនុញ្ញាតឱ្យអ្នកដាក់អ្វីៗពីលើវីដេអូ។ អក្សររត់របស់អ្នកតែងតែនៅពីលើវា។</p>
+<p>នៅក្រោម <strong>Add to the video</strong>៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ប៊ូតុង</th>
+<th>អ្វីដែលអ្នកទទួលបាន</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Hide original subtitles</strong></td>
+<td>រកអក្សររត់ដិតជាប់ ហើយធ្វើឱ្យវាព្រិល (មើលខាងលើ)</td>
+</tr>
+<tr>
+<td><strong>Blur area</strong></td>
+<td>ប្រអប់ព្រិលនៅកណ្តាលរូបភាព ដើម្បីលាក់ watermark មុខមនុស្ស ឬស្លាកលេខ</td>
+</tr>
+<tr>
+<td><strong>Image</strong></td>
+<td>ឡូហ្គោរបស់អ្នក ឬរបស់អ្នកឧបត្ថម្ភ ពីឯកសារ <code>.png</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.webp</code> ឬ <code>.gif</code>។ វាចាប់ផ្តើមនៅជ្រុងខាងស្តាំខាងលើ។</td>
+</tr>
+<tr>
+<td><strong>Text</strong></td>
+<td>អក្សរខ្លីមួយបន្ទាត់ ដូចជាការអំពាវនាវ។ វាចាប់ផ្តើមនៅខាងឆ្វេងខាងលើ ដោយសរសេរថា &quot;Sponsored by …&quot;។</td>
+</tr>
+</tbody></table></div>
+<p>ប៊ូតុងទាំងនេះប្រើមិនបាន រហូតដល់មានវីដេអូនៅលើ timeline។</p>
+<h3 id="ផ្លាស់ទី-និងប្តូរទំហំ"><a class="anchor" href="#ផ្លាស់ទី-និងប្តូរទំហំ" aria-hidden="true">#</a>ផ្លាស់ទី និងប្តូរទំហំ</h3><p>នៅលើការមើលជាមុន៖</p>
+<ul>
+<li>ចុចលើវត្ថុមួយ ដើម្បីជ្រើសវា។ វាមានគែមដាច់ៗពណ៌ស។</li>
+<li>អូសវា ដើម្បីផ្លាស់ទី។</li>
+<li>អូសចំណុចមូលនៅជ្រុងខាងស្តាំខាងក្រោម ដើម្បីប្តូរទំហំ។</li>
+</ul>
+<p>រូបភាពរក្សារាងរបស់វា ពេលអ្នកប្តូរទំហំ។ សម្រាប់អក្សរ ការធ្វើឱ្យប្រអប់ខ្ពស់ជាង ធ្វើឱ្យអក្សរធំជាង ចំណែកទទឹងធ្វើតាមអក្សរ។</p>
+<h3 id="ការកំណត់វត្ថុ"><a class="anchor" href="#ការកំណត់វត្ថុ" aria-hidden="true">#</a>ការកំណត់វត្ថុ</h3><p>ពេលវត្ថុមួយត្រូវបានជ្រើស ការកំណត់របស់វាបង្ហាញនៅខាងក្រោមផ្ទាំង <strong>Objects</strong>៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ការកំណត់</th>
+<th>សម្រាប់</th>
+<th>ធ្វើអ្វី</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Blur</strong></td>
+<td>ប្រអប់ព្រិល</td>
+<td>កម្រិតព្រិល ពី 2 ដល់ 40</td>
+</tr>
+<tr>
+<td><strong>Opacity</strong></td>
+<td>រូបភាព និងអក្សរ</td>
+<td>កម្រិតថ្លា ពី 10% ដល់ 100%</td>
+</tr>
+<tr>
+<td><strong>Text</strong></td>
+<td>អក្សរ</td>
+<td>ពាក្យដែលត្រូវបង្ហាញ</td>
+</tr>
+<tr>
+<td><strong>Colours</strong></td>
+<td>អក្សរ</td>
+<td>ប្រអប់ពណ៌ពីរ៖ ពណ៌អក្សរ បន្ទាប់មកពណ៌ផ្ទៃខាងក្រោយ</td>
+</tr>
+<tr>
+<td><strong>Background</strong></td>
+<td>អក្សរ</td>
+<td>ប្រអប់ជ្រុងមូលនៅក្រោយអក្សរ។ ពេលបិទ អក្សរមានគែមងងឹតស្តើងជំនួសវិញ។</td>
+</tr>
+<tr>
+<td><strong>Bold</strong></td>
+<td>អក្សរ</td>
+<td>អក្សរដិត</td>
+</tr>
+<tr>
+<td><strong>Whole video</strong></td>
+<td>ទាំងអស់</td>
+<td>បើក៖ បង្ហាញពេញវីដេអូ</td>
+</tr>
+</tbody></table></div>
+<h3 id="បង្ហាញវត្ថុតែមួយផ្នែកនៃវីដេអូ"><a class="anchor" href="#បង្ហាញវត្ថុតែមួយផ្នែកនៃវីដេអូ" aria-hidden="true">#</a>បង្ហាញវត្ថុតែមួយផ្នែកនៃវីដេអូ</h3><p>វត្ថុនីមួយៗចាប់ផ្តើមដោយបង្ហាញពេញវីដេអូ។ ដើម្បីបង្ហាញវាតែមួយរយៈ៖</p>
+<ol>
+<li>ជ្រើសវត្ថុនោះ។</li>
+<li>បិទ <strong>Whole video</strong>។ ឥឡូវវាចាប់ផ្តើមត្រង់ក្បាលចាក់ ហើយនៅរហូតដល់ចប់។ កុងតាក់បង្ហាញពេលវេលា ដូចជា <em>Shown 00:10 → end</em>។</li>
+<li>ផ្លាស់ក្បាលចាក់ ហើយចុច <strong>Start here</strong> ឬ <strong>End here</strong> នៅក្រោម <strong>Timing</strong>។</li>
+</ol>
+<h3 id="បញ្ជីវត្ថុ"><a class="anchor" href="#បញ្ជីវត្ថុ" aria-hidden="true">#</a>បញ្ជីវត្ថុ</h3><p><strong>On the video</strong> រាយវត្ថុទាំងអស់ដែលអ្នកបានបន្ថែម។ ចុចលើឈ្មោះ ដើម្បីជ្រើសវា។ ប្រើប៊ូតុងភ្នែក ដើម្បី <strong>Hide</strong> (លាក់) ឬ <strong>Show</strong> (បង្ហាញ) វត្ថុមួយ (វត្ថុដែលលាក់មិនត្រូវបាននាំចេញទេ) និងធុងសំរាម ដើម្បី <strong>Delete</strong> វា។ អ្នកក៏អាចជ្រើសវត្ថុ ហើយចុច <code>Delete</code> ដែរ។</p>
+1b:["$","main",null,{"className":"min-w-0","children":[["$","div",null,{"role":"note","className":"mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border border-warning/40 bg-warning/10 px-4 py-3 text-[13px]","children":[["$","$L3f",null,{"icon":{"name":"triangle-exclamation-point","size":24,"node":[["path",{"d":"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3","key":"wmoenq"}],["path",{"d":"M12 9v4","key":"juzpu7"}],["path",{"d":"M12 17h.01","key":"p32p05"}]],"aliases":["alert-triangle","triangle-alert"]},"className":"size-4 shrink-0 text-warning"}],["$","span",null,{"children":"អ្នកកំពុងអានឯកសារណែនាំសម្រាប់ Kroma 0.7។ កំណែថ្មីបំផុតគឺ 0.12.x។"}],["$","$L38",null,{"href":"/km/docs/0.12/style-and-objects/","className":"font-medium underline underline-offset-2","children":["ទៅកាន់ឯកសារណែនាំថ្មីបំផុត"," →"]}]]}],[["$","p",null,{"className":"text-[12.5px] font-medium tracking-[0.08em] text-brand uppercase","children":"ការធ្វើវីដេអូ"}],["$","h1",null,{"className":"mt-2 text-[clamp(28px,4vw,40px)] font-semibold","children":"រចនាប័ទ្ម និងវត្ថុ"}],["$","div",null,{"className":"docs-prose mt-6","dangerouslySetInnerHTML":{"__html":"$40"}}]],"$L41"]}]
+1c:["$","aside",null,{"className":"hidden xl:sticky xl:top-[84px] xl:block xl:self-start","children":[["$","p",null,{"className":"text-xs tracking-wider text-muted-foreground uppercase","children":"នៅលើទំព័រនេះ"}],["$","$L42",null,{"items":[{"depth":2,"id":"រចនាប័ទ្មអក្សររត់","text":"រចនាប័ទ្មអក្សររត់"},{"depth":3,"id":"ទំហំ-ទីតាំង-និងពីរភាសា","text":"ទំហំ ទីតាំង និងពីរភាសា"},{"depth":3,"id":"រូបរាងស្រាប់","text":"រូបរាងស្រាប់"},{"depth":3,"id":"ចលនា","text":"ចលនា"},{"depth":3,"id":"ពុម្ពអក្សរ","text":"ពុម្ពអក្សរ"},{"depth":3,"id":"កែរូបរាងលម្អិត","text":"កែរូបរាងលម្អិត"},{"depth":3,"id":"រចនាប័ទ្មរបស់ខ្ញុំ","text":"រចនាប័ទ្មរបស់ខ្ញុំ"},{"depth":2,"id":"ទម្រង់","text":"ទម្រង់"},{"depth":3,"id":"ពេលវីដេអូមិនត្រូវទំហំ","text":"ពេលវីដេអូមិនត្រូវទំហំ"},{"depth":2,"id":"រឿងភាគទាំងមូល","text":"រឿងភាគទាំងមូល"},{"depth":2,"id":"លាក់អក្សររត់ដើម","text":"លាក់អក្សររត់ដើម"},{"depth":2,"id":"វត្ថុ","text":"វត្ថុ"},{"depth":3,"id":"ផ្លាស់ទី-និងប្តូរទំហំ","text":"ផ្លាស់ទី និងប្តូរទំហំ"},{"depth":3,"id":"ការកំណត់វត្ថុ","text":"ការកំណត់វត្ថុ"},{"depth":3,"id":"បង្ហាញវត្ថុតែមួយផ្នែកនៃវីដេអូ","text":"បង្ហាញវត្ថុតែមួយផ្នែកនៃវីដេអូ"},{"depth":3,"id":"បញ្ជីវត្ថុ","text":"បញ្ជីវត្ថុ"}]}]]}]
+1d:["$","$L43",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@44"}]}]
+24:["$","meta","5",{"property":"og:locale","content":"km_KH"}]
+25:["$","meta","6",{"property":"og:image","content":"https://heang-dev.github.io/kroma/assets/og-docs-km.png"}]
+26:["$","meta","7",{"property":"og:image:width","content":"1200"}]
+27:["$","meta","8",{"property":"og:image:height","content":"630"}]
+28:["$","meta","9",{"property":"og:image:alt","content":"ឯកសារណែនាំ Kroma Studio"}]
+29:["$","meta","10",{"property":"og:type","content":"website"}]
+2a:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
+2b:["$","meta","12",{"name":"twitter:title","content":"រចនាប័ទ្ម និងវត្ថុ · v0.7 · ឯកសារណែនាំ · Kroma Studio"}]
+2c:["$","meta","13",{"name":"twitter:description","content":"គ្រប់យ៉ាងអំពី Kroma Studio ចាប់ពីការដំឡើង រហូតដល់ការបង្ហោះវីដេអូរបស់អ្នក។"}]
+2d:["$","meta","14",{"name":"twitter:image","content":"https://heang-dev.github.io/kroma/assets/og-docs-km.png"}]
+2e:["$","meta","15",{"name":"twitter:image:alt","content":"ឯកសារណែនាំ Kroma Studio"}]
+2f:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+30:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+31:["$","link","18",{"rel":"icon","href":"/kroma/assets/kroma-favicon.png"}]
+32:["$","$L45","19",{}]
+33:["$","meta",null,{"name":"next-size-adjust","content":""}]
+46:I[23051,["$2","$3","$4","$5","$6","$37"],"CodeCopy"]
+d:300
+3b:["$","div","សំឡេង",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"សំឡេង"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","characters-and-voices",{"children":["$","$L38",null,{"href":"/km/docs/0.7/characters-and-voices/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"តួអង្គ និងសំឡេង"}]}],["$","li","voice-library",{"children":["$","$L38",null,{"href":"/km/docs/0.7/voice-library/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"បណ្ណាល័យសំឡេង"}]}],["$","li","voice-engine",{"children":["$","$L38",null,{"href":"/km/docs/0.7/voice-engine/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ម៉ាស៊ីនសំឡេង"}]}],["$","li","voice-cloning",{"children":["$","$L38",null,{"href":"/km/docs/0.7/voice-cloning/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការចម្លងសំឡេង"}]}],["$","li","story",{"children":["$","$L38",null,{"href":"/km/docs/0.7/story/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ស្ទូឌីយោរឿង"}]}]]}]]}]
+3c:["$","div","ការបង្ហោះ",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ការបង្ហោះ"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","posting",{"children":["$","$L38",null,{"href":"/km/docs/0.7/posting/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការបង្ហោះ"}]}]]}]]}]
+3d:["$","div","ឯកសារយោង",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ឯកសារយោង"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","keyboard-shortcuts",{"children":["$","$L38",null,{"href":"/km/docs/0.7/keyboard-shortcuts/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ផ្លូវកាត់ក្តារចុច"}]}],["$","li","projects-and-files",{"children":["$","$L38",null,{"href":"/km/docs/0.7/projects-and-files/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"គម្រោង និងឯកសារ"}]}],["$","li","settings",{"children":["$","$L38",null,{"href":"/km/docs/0.7/settings/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការកំណត់"}]}],["$","li","notifications",{"children":["$","$L38",null,{"href":"/km/docs/0.7/notifications/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការជូនដំណឹង"}]}],["$","li","troubleshooting",{"children":["$","$L38",null,{"href":"/km/docs/0.7/troubleshooting/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ដោះស្រាយបញ្ហា"}]}]]}]]}]
+3e:["$","div","កំណែនេះ",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"កំណែនេះ"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","release-notes",{"children":["$","$L38",null,{"href":"/km/docs/0.7/release-notes/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"កំណត់ចំណាំកំណែ"}]}],["$","li","upgrade",{"children":["$","$L38",null,{"href":"/km/docs/0.7/upgrade/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការណែនាំអំពីការដំឡើងកំណែ"}]}]]}]]}]
+41:[["$","$L46",null,{"copy":"ចម្លង","copied":"បានចម្លង"}],["$","div",null,{"className":"mt-14 grid gap-3 border-t pt-6 sm:grid-cols-2","children":[["$","$L38",null,{"href":"/km/docs/0.7/translation/","className":"group rounded-lg border p-4 no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center gap-1.5 text-xs text-muted-foreground","children":[["$","$L3f",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3.5"}]," ","មុន"]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"ការបកប្រែ"}]]}],["$","$L38",null,{"href":"/km/docs/0.7/export/","className":"group rounded-lg border p-4 text-right no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center justify-end gap-1.5 text-xs text-muted-foreground","children":["បន្ទាប់"," ",["$","$L3f",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3.5"}]]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"នាំចេញ"}]]}]]}],["$","a",null,{"href":"https://github.com/Heang-Dev/KROMA.STUDIO/edit/main/website/content/docs/0.7/km/style-and-objects.md","target":"_blank","rel":"noreferrer","className":"mt-6 inline-flex items-center gap-1.5 text-[13px] text-muted-foreground no-underline hover:text-foreground","children":[["$","$L3f",null,{"icon":{"name":"pencil","size":24,"node":[["path",{"d":"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z","key":"1a8usu"}],["path",{"d":"m15 5 4 4","key":"1mk7zo"}]]},"className":"size-3.5"}]," ","កែទំព័រនេះនៅលើ GitHub"]}]]
+44:null
+36:true
+d:C
+35:0
+16:"$undefined"
+13:"$undefined"
+11:"$undefined"
+f:"$undefined"
+c:"$undefined"
+34:"$undefined"
+1e:"$undefined"

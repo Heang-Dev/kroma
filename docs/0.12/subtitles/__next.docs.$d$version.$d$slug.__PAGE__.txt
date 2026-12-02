@@ -1,0 +1,339 @@
+1:"$Sreact.fragment"
+2:"/kroma/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/kroma/_next/static/chunks/0-usg6geh6c_k.js"
+4:"/kroma/_next/static/chunks/1a4ohd0pkdhou.js"
+5:"/kroma/_next/static/chunks/2m9t-wks40qyw.js"
+6:"/kroma/_next/static/chunks/2enz2favowd42.js"
+7:I[19738,["$2","$3","$4","$5","$6"],"HeaderBar"]
+8:I[39756,["$2","$3","$4","$5","$6"],"default"]
+9:I[37457,["$2","$3","$4","$5","$6"],"default"]
+a:I[19738,["$2","$3","$4","$5","$6"],"FooterBar"]
+b:I[69604,["$2","$3","$4","$5","$6"],"PageViews"]
+16:"/kroma/_next/static/chunks/0wtvpw928qwfy.js"
+17:I[22016,["$2","$3","$4","$5","$6","$16"],""]
+1e:"ViewportBoundary"
+1f:I[97367,["$2","$3","$4","$5","$6"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$2","$3","$4","$5","$6"],"$20"]
+22:"$Sreact.suspense"
+:HL["/kroma/_next/static/chunks/3y6mpahfd4kln.css","style"]
+d:X
+12:X
+12:C
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto w-[min(1280px,100%-32px)] grid grid-cols-1 gap-6 pt-6 pb-10 lg:gap-10 lg:pt-10 lg:grid-cols-[230px_1fr] xl:grid-cols-[230px_1fr_200px]","children":[["$","aside",null,{"className":"lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-100px)] lg:self-start lg:overflow-y-auto lg:pr-2","children":[["$","$L17",null,{"href":"/docs/0.12/","className":"mb-3 block text-xs tracking-wider text-muted-foreground uppercase no-underline hover:text-foreground","children":"Documentation"}],"$L18","$L19"]}],"$L1a","$L1b"]}],null,"$L1c"]}],"p":"$@1d","v":null,"s":"$d"}}]]
+13:[["children",{"s":{"n":"slug","t":"d","k":"subtitles","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@14","v":"$12","s":"$d"},"c":"$Q15"}]]
+10:[["children",{"s":{"n":"version","t":"d","k":"0.12","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@11","v":"$12","s":"$d"},"c":"$Q13"}]]
+e:[["children",{"s":"docs","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/kroma/_next/static/chunks/0wtvpw928qwfy.js","async":true}]],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@f","v":null,"s":"$d"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kroma/_next/static/chunks/3y6mpahfd4kln.css","precedence":"next"}],["$","script","script-0",{"src":"/kroma/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/kroma/_next/static/chunks/0-usg6geh6c_k.js","async":true}],["$","script","script-2",{"src":"/kroma/_next/static/chunks/1a4ohd0pkdhou.js","async":true}],["$","script","script-3",{"src":"/kroma/_next/static/chunks/2m9t-wks40qyw.js","async":true}],["$","script","script-4",{"src":"/kroma/_next/static/chunks/2enz2favowd42.js","async":true}]],["$","html",null,{"lang":"en","className":"z61v7q_variable -suo1a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(a){try{let b=document.documentElement,c=location.pathname.slice(a.length)||\"/\",d=\"/km\"===c||c.startsWith(\"/km/\");b.lang=d?\"km\":\"en\";let e=localStorage.getItem(\"kroma-theme\");b.classList.toggle(\"dark\",e?\"dark\"===e:matchMedia(\"(prefers-color-scheme: dark)\").matches);let f=localStorage.getItem(\"kroma-lang\"),g=!1;try{let b=new URL(document.referrer);g=b.origin===location.origin&&(b.pathname+\"/\").startsWith(a+\"/\")}catch{}if(!f||g)return;let h=location.search+location.hash;\"km\"!==f||d?\"en\"===f&&d&&location.replace(a+(c.slice(3)||\"/\")+h):location.replace(a+\"/km\"+(\"/\"===c?\"/\":c)+h)}catch{}})(\"/kroma\")"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.hostname===\"heang-dev.github.io\"){var s=document.createElement(\"script\");s.async=true;s.src=\"https://gc.zgo.at/count.js\";s.setAttribute(\"data-goatcounter\",\"https://kromastudio.goatcounter.com/count\");document.head.appendChild(s)}"}}]]}],["$","body",null,{"className":"flex min-h-svh flex-col","children":[["$","$L7",null,{"stars":2}],["$","div",null,{"className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$La",null,{"latest":{"version":"0.12.14","date":"2026-12-02T10:10:19Z"}}],["$","$Lb",null,{}]]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Subtitles · v0.12 · Docs · Kroma Studio"}],["$","meta","1",{"name":"description","content":"Download videos from YouTube, Bilibili, Douyin and 1,000+ sites, translate the subtitles to Khmer, give every character a voice, and post to YouTube, Facebook and TikTok. A free desktop app for macOS, Windows and Linux."}],["$","meta","2",{"property":"og:title","content":"Subtitles · v0.12 · Docs · Kroma Studio"}],["$","meta","3",{"property":"og:description","content":"Everything about Kroma Studio, from installing it to posting your videos."}],["$","meta","4",{"property":"og:site_name","content":"Kroma Studio"}],"$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],"$L32"]}],"p":"$@33","v":null,"s":"$d"}},"a":"$@34","u":"$@35","b":"fH2w7pVKowytASYtlkaHZ"}
+36:I[32016,["$2","$3","$4","$5","$6","$16"],"VersionPicker"]
+37:I[45613,["$2","$3","$4","$5","$6","$16"],"DocsNavToggle"]
+3e:I[51896,["$2","$3","$4","$5","$6","$16"],"DocsToc"]
+3f:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+41:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+18:["$","$L36",null,{"versions":[{"version":"0.12","label":"0.12.x","released":"2026-12-01"},{"version":"0.11","label":"0.11.x","released":"2026-12-01"},{"version":"0.10","label":"0.10.x","released":"2026-12-01"},{"version":"0.9","label":"0.9.x","released":"2026-12-01"},{"version":"0.8","label":"0.8.x","released":"2026-11-30"},{"version":"0.7","label":"0.7.x","released":"2026-11-30"},{"version":"0.6","label":"0.6.x","released":"2026-11-30"},{"version":"0.5","label":"0.5.x","released":"2026-11-30"},{"version":"0.4","label":"0.4.x","released":"2026-11-30"},{"version":"0.3","label":"0.3.x","released":"2026-11-28"},{"version":"0.2","label":"0.2.x","released":"2026-11-28"},{"version":"0.1","label":"0.1.x","released":"2026-11-27"}],"current":"0.12","slug":"subtitles","slugsByVersion":{"0.12":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.11":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.10":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.9":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.8":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.7":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.6":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.5":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.4":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.3":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.2":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.1":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","characters-and-voices","voice-library","voice-engine","voice-cloning","posting","keyboard-shortcuts","projects-and-files","settings","troubleshooting","release-notes","upgrade"]},"lang":"en","latestLabel":"latest"}]
+19:["$","$L37",null,{"current":"Subtitles","label":"Documentation","children":["$","nav",null,{"aria-label":"Documentation","className":"mt-5 grid gap-5","children":[["$","div","Getting started",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Getting started"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","installation",{"children":["$","$L17",null,{"href":"/docs/0.12/installation/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Installation"}]}],["$","li","configuration",{"children":["$","$L17",null,{"href":"/docs/0.12/configuration/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Add your keys"}]}],["$","li","updates",{"children":["$","$L17",null,{"href":"/docs/0.12/updates/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Updates"}]}],["$","li","the-editor",{"children":["$","$L17",null,{"href":"/docs/0.12/the-editor/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"The editor"}]}]]}]]}],["$","div","Making videos",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Making videos"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","first-video",{"children":["$","$L17",null,{"href":"/docs/0.12/first-video/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Your first video"}]}],["$","li","downloading",{"children":["$","$L17",null,{"href":"/docs/0.12/downloading/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Downloading videos"}]}],["$","li","subtitles",{"children":["$","$L17",null,{"href":"/docs/0.12/subtitles/","aria-current":"page","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors rounded-r-md border-brand bg-brand/10 font-medium text-brand","children":"Subtitles"}]}],["$","li","translation",{"children":["$","$L17",null,{"href":"/docs/0.12/translation/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Translation"}]}],["$","li","style-and-objects",{"children":["$","$L17",null,{"href":"/docs/0.12/style-and-objects/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Style & objects"}]}],["$","li","export",{"children":["$","$L17",null,{"href":"/docs/0.12/export/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Export"}]}],["$","li","batch",{"children":["$","$L17",null,{"href":"/docs/0.12/batch/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Batch"}]}]]}]]}],["$","div","Voices",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Voices"}],"$L38"]}],"$L39","$L3a","$L3b"]}]}]
+3c:T76b8,<p>Before Kroma can translate, it needs the original lines: what&#39;s said, and when. This page covers getting those lines, fixing them in the <strong>Subtitles</strong> list, and timing them on the timeline.</p>
+<h2 id="where-the-lines-come-from"><a class="anchor" href="#where-the-lines-come-from" aria-hidden="true">#</a>Where the lines come from</h2><p>Kroma has two ways to get the original lines.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Way</th>
+<th>When it&#39;s used</th>
+<th>Good to know</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>The site&#39;s subtitles</strong></td>
+<td>The video was downloaded with the site&#39;s own subtitles (Chinese first, then English, then any language the site has)</td>
+<td>Instant, and usually exact. No key needed.</td>
+</tr>
+<tr>
+<td><strong>Speech to text</strong></td>
+<td>Every other time</td>
+<td>Listens to the video. In the cloud with a key (see <a href="/kroma/docs/0.12/configuration/">Add your keys</a>), or on this computer with no key (see <a href="#on-this-computer">On this computer</a>).</td>
+</tr>
+</tbody></table></div>
+<p>When you press <strong>Make Khmer subtitles</strong> in <strong>Translate</strong>, Kroma picks for you: the site&#39;s subtitles if the video has them, speech-to-text if not. It gets <strong>every</strong> line of the video first, and only then translates, so every line gets translated.</p>
+<p>A site&#39;s subtitles can skip parts (Bilibili&#39;s automatic ones, for example). When they leave more than half a minute of the video without lines (and at least 5% of it), and speech-to-text is ready (a key, or uv for <strong>On this computer</strong>), Kroma also listens to those stretches before translating, and says so: <em>The site&#39;s subtitles skipped some speech: 4 more lines were found.</em></p>
+<p>To run just one part, use the <strong>Step by step</strong> section of <strong>Translate</strong>:</p>
+<ul>
+<li><strong>Use the site&#39;s subtitles</strong>: shows only when the video has the site&#39;s subtitles.</li>
+<li><strong>Speech to text</strong>: listens to the video, even when site subtitles exist.</li>
+</ul>
+<p>Either one <strong>replaces</strong> the lines of that video. If you already have lines there, Kroma asks first (<em>Get the subtitles again?</em>), because that would replace any you fixed by hand. Undo (⌘Z / Ctrl+Z) brings them back. When it&#39;s done you&#39;ll see a message like <strong>312 subtitle lines ready.</strong> If nothing was heard, it says <strong>No speech was found.</strong></p>
+<h2 id="speech-to-text"><a class="anchor" href="#speech-to-text" aria-hidden="true">#</a>Speech to text</h2><h3 id="spoken-language"><a class="anchor" href="#spoken-language" aria-hidden="true">#</a>Spoken language</h3><p>In <strong>Translate</strong>, set <strong>Spoken language</strong> before you start: <strong>Chinese (Mandarin)</strong> (the default), <strong>Cantonese</strong>, <strong>English</strong>, <strong>Korean</strong>, <strong>Japanese</strong>, <strong>Thai</strong>, <strong>Vietnamese</strong>, or <strong>Detect automatically</strong>. Choosing the right one gives better results than letting it guess.</p>
+<h3 id="services"><a class="anchor" href="#services" aria-hidden="true">#</a>Services</h3><p>Choose the service in <strong>Settings → Speech to Text</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Cost</th>
+<th>Speed</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>On this computer</strong></td>
+<td>Free, no key, nothing sent online. Needs uv.</td>
+<td>Slower, especially on older computers. See <a href="#on-this-computer">On this computer</a>.</td>
+</tr>
+<tr>
+<td><strong>Gemini</strong> (default)</td>
+<td>Uses your Gemini key from <strong>Settings → Translation</strong>, nothing else to set up</td>
+<td>Very accurate, with punctuation. About a minute for every 2 minutes of speech.</td>
+</tr>
+<tr>
+<td><strong>Groq</strong></td>
+<td>Free key</td>
+<td>The fastest: Whisper large-v3, a whole movie in about a minute.</td>
+</tr>
+<tr>
+<td><strong>OpenAI</strong></td>
+<td>Paid</td>
+<td>Whisper.</td>
+</tr>
+</tbody></table></div>
+<p>There&#39;s also a custom option under <strong>Advanced</strong> for any OpenAI-compatible service (an <strong>Endpoint</strong> and a <strong>Model</strong>).</p>
+<h3 id="on-this-computer"><a class="anchor" href="#on-this-computer" aria-hidden="true">#</a>On this computer</h3><p><strong>On this computer</strong> runs Whisper on your own computer: no key, nothing sent online, free. Pick a <strong>Model</strong> in <strong>Settings → Speech to Text</strong>: <strong>Fast · 150 MB</strong>, <strong>Good · 500 MB</strong> (the default) or <strong>Best · 1.5 GB</strong>. Bigger is more accurate, and slower.</p>
+<ul>
+<li>The first time, it downloads the tool and the model once: <em>Getting speech-to-text ready (first time only: a download of about 500 MB)</em>. Then you&#39;ll see <code>Transcribing on this computer · 2:10 of 12:40</code>.</li>
+<li>It skips music and silence itself, so it makes up fewer lines there.</li>
+<li>It needs the free tool <strong>uv</strong>, the same one that removes voices (see <a href="/kroma/docs/0.12/installation/#optional-uv-for-removing-voices-and-speech-to-text">Installation</a>).</li>
+<li><strong>You don&#39;t have to choose it.</strong> When the service you chose has no key yet and uv is installed, Kroma uses this computer by itself. So the <strong>Speech to text</strong> button works with no key too.</li>
+</ul>
+<h3 id="how-it-works"><a class="anchor" href="#how-it-works" aria-hidden="true">#</a>How it works</h3><p>In the cloud, Kroma cuts the sound into pieces (2 minutes each for Gemini, 10 minutes for Whisper) and sends several at once. You&#39;ll see <code>Transcribing with Gemini · 3/12 parts</code>. How many go at once is <strong>Parallel requests</strong> in <strong>Settings → Translation</strong> (2, 4, 6 or 8; 4 by default). Lower it if a service says you&#39;re sending too much.</p>
+<p>Kroma also tidies the result:</p>
+<ul>
+<li>Long lines are split at their punctuation, so each line is one readable sentence (no more than about 7 seconds).</li>
+<li>Lines that speech-to-text often invents over music or silence in Chinese videos (like &quot;thanks for watching&quot;) are dropped.</li>
+<li>A line is only dropped as &quot;not speech&quot; when speech-to-text is both fairly sure it isn&#39;t speech and unsure of the words. Real dialogue under background music (cartoons, dramas with a score) is kept.</li>
+<li>A line repeated by mistake is removed.</li>
+</ul>
+<p>If Gemini&#39;s main model is busy or its free daily limit is used up, Kroma uses the lighter <strong>Flash-Lite</strong> model for those parts. You&#39;ll see <strong>lines ready, lower accuracy</strong>. For full accuracy on long videos, add a free Groq key.</p>
+<h3 id="listening-again-to-the-gaps"><a class="anchor" href="#listening-again-to-the-gaps" aria-hidden="true">#</a>Listening again to the gaps</h3><p>Speech-to-text can still miss speech, mostly under loud music. So after the first pass, Kroma looks for every stretch of <strong>5 seconds or more</strong> with no lines, listens to each again in short pieces (at most a minute each, where it catches the most), and adds what it hears there. You&#39;ll see <code>Listening again to 6 quiet stretches · 2/6</code>. New lines only go into the gaps, never over a line that was already there. If this second listen fails, the first pass is kept, and you can fill the gaps later.</p>
+<h3 id="find-missed-lines"><a class="anchor" href="#find-missed-lines" aria-hidden="true">#</a>Find missed lines</h3><p>For a project you already have, open the timeline&#39;s <strong>⋯</strong> menu and choose <strong>Find missed lines (6 stretches without lines)</strong> (it says how many). It listens only to the stretches without lines in the first video, adds the lines it finds (<em>Found 4 missed lines</em>), and translates them straight away. Your other lines aren&#39;t touched. When there&#39;s nothing to find, it says <em>No missed speech in the 6 stretches without lines.</em> The item only shows when there are such stretches; the <a href="#the-overview-bar">Overview</a> bar shows where they are.</p>
+<h3 id="lines-that-stay-on-too-long"><a class="anchor" href="#lines-that-stay-on-too-long" aria-hidden="true">#</a>Lines that stay on too long</h3><p>Speech-to-text sometimes stretches a short line&#39;s end over the music or silence after it, so a few words stay on screen for 20 seconds or more. Kroma treats a line as too long when it lasts <strong>more than 7 seconds</strong> and <strong>more than three times the time its words take to say, plus a second</strong>. It reckons that time from the original line: about 4.5 characters a second for Chinese, about 10 letters a second for other languages.</p>
+<p>To fix them, open the timeline&#39;s <strong>⋯</strong> menu and choose <strong>Fit 3 too-long lines to their speech</strong> (or <strong>Fit 1 too-long line to its speech</strong>). It shows next to <strong>Find missed lines</strong>, only when there are such lines. The export check offers the same fix as <strong>Fit them to the speech</strong> (see <a href="/kroma/docs/0.12/export/#the-check-before-export">The check before export</a>).</p>
+<p>Kroma listens to each of those lines again (<code>Listening to 3 lines again · 1/3</code>) and moves its end to where its speech stops, a moment after the last words. A line only ever gets shorter: its start and text stay as they are, and if nothing is heard, the end is set from the length of its words. You&#39;ll see <em>Fitted 3 lines to their speech.</em>; <strong>Undo</strong> (<code>⌘Z</code> / <code>Ctrl+Z</code>) puts the old timing back.</p>
+<p>This uses the <a href="#services">speech-to-text service</a> chosen in <strong>Settings → Speech to Text</strong>: your Gemini key when <strong>Gemini</strong> is chosen, otherwise that service&#39;s key (a free Groq key, for example), or this computer when that service has no key and uv is installed. It only works on lines from the first video on the timeline.</p>
+<h2 id="the-subtitles-list"><a class="anchor" href="#the-subtitles-list" aria-hidden="true">#</a>The Subtitles list</h2><p>The <strong>Subtitles</strong> panel on the right lists every line. Its header shows the count, like <strong>312 lines · 298 in Khmer</strong>.</p>
+<p>Each line shows:</p>
+<ul>
+<li><strong>The time</strong>, like <code>00:12.40 → 00:15.00</code>. Click it to jump the video to that line.</li>
+<li><strong>The original line</strong>, in grey. You can select and copy it.</li>
+<li><strong>The translation</strong>, below it. Click and type to change it. An empty one says <strong>Not translated yet</strong>.</li>
+<li><strong>Who says it</strong>, a coloured dot with a name, once the video has characters (see below).</li>
+<li><strong>The emotion</strong> the voice-over says it with, a small chip next to the time. See <a href="/kroma/docs/0.12/characters-and-voices/#emotion-for-each-line">Emotion for each line</a>.</li>
+<li><strong>How much it&#39;s sped up</strong>, for a voiced line that runs faster than normal, like <strong>1.41×</strong>: amber when it may sound rushed, red at the limit. See <a href="/kroma/docs/0.12/characters-and-voices/#how-fast-each-line-runs">How fast each line runs</a>.</li>
+<li><strong>Quick actions</strong>, floating over the line&#39;s top right corner (see below).</li>
+</ul>
+<p>The time, the length and the speaker sit on one line, so the list stays tidy in a narrow panel.</p>
+<p>While the video plays, the list glides smoothly along with it, like a teleprompter, instead of jumping a line at a time: the line being said stays in the middle, highlighted, and the other lines dim. Point at a dimmed line to read it. Scroll the list yourself and it waits a moment (about 2.5 seconds) before following again. Clicking a line on the timeline scrolls to it here too, and clicking a line&#39;s time here moves the timeline to it.</p>
+<p>While a translation runs, the Khmer lines appear in the list batch by batch as they&#39;re translated. See <a href="/kroma/docs/0.12/translation/#translate-the-video">Translation</a>.</p>
+<h3 id="quick-actions-on-each-line"><a class="anchor" href="#quick-actions-on-each-line" aria-hidden="true">#</a>Quick actions on each line</h3><p>Each line has three small buttons that float over its top right corner. They show when you point at the line, and stay on the selected line:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Re-translate this line</strong></td>
+<td>Translates just this line again, with your translator, notes and glossary. Shown when the line has an original.</td>
+</tr>
+<tr>
+<td><strong>Copy the translation</strong></td>
+<td>Copies the translated line. Before it&#39;s translated, the button is <strong>Copy the original</strong> and copies the original line. A tick shows it worked.</td>
+</tr>
+<tr>
+<td><strong>Delete line</strong></td>
+<td>Removes the line. <strong>Undo</strong> brings it back.</td>
+</tr>
+</tbody></table></div>
+<p>A re-translated line gets the same check as a full translation: if it comes back mixed with another script, it&#39;s fixed (see <a href="/kroma/docs/0.12/translation/#the-wrong-script-check">The wrong-script check</a>).</p>
+<h3 id="lines-mixed-with-another-script"><a class="anchor" href="#lines-mixed-with-another-script" aria-hidden="true">#</a>Lines mixed with another script</h3><p>A translated line with letters of another language in it (Chinese left in, Thai inside Khmer) shows an orange <strong>Mixed script</strong> chip under its time, <em>Letters of another language are mixed in.</em>, with <strong>Fix</strong>. <strong>Fix</strong> re-translates that line.</p>
+<p>When there are some, a bar at the top of the list counts them, for example <strong>3 lines are mixed with another script</strong>, with <strong>Fix all</strong> to re-translate them all at once. Projects translated before 0.5.2 can be cleaned up in one click this way.</p>
+<h3 id="buttons-at-the-top"><a class="anchor" href="#buttons-at-the-top" aria-hidden="true">#</a>Buttons at the top</h3><div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Import an .srt file</strong></td>
+<td>Loads lines from an <code>.srt</code> or <code>.vtt</code> file. This <strong>replaces all</strong> the lines (Kroma asks first when you have some). If the file is in Khmer, the lines go in as translations; otherwise as original lines.</td>
+</tr>
+<tr>
+<td><strong>Find and replace</strong></td>
+<td>Changes a word in every translated line at once. See <a href="/kroma/docs/0.12/translation/#find-and-replace">Translation</a>.</td>
+</tr>
+<tr>
+<td><strong>Add a line at the playhead</strong></td>
+<td>Adds an empty 2-second line where the playhead is. Type the text into it.</td>
+</tr>
+</tbody></table></div>
+<h3 id="find-in-subtitles"><a class="anchor" href="#find-in-subtitles" aria-hidden="true">#</a>Find in subtitles</h3><p>The <strong>Find in subtitles</strong> box above the list hides every line that doesn&#39;t contain your words. It searches both the original and the translation. Clear the box to see everything again.</p>
+<h3 id="speaker-colours"><a class="anchor" href="#speaker-colours" aria-hidden="true">#</a>Speaker colours</h3><p>After you find the characters in <strong>Voice</strong> (see <a href="/kroma/docs/0.12/characters-and-voices/">Characters &amp; voices</a>), each line shows who says it, with that character&#39;s colour. Click the name to choose another character, <strong>Default voice</strong>, or <strong>New character…</strong>.</p>
+<h3 id="undo"><a class="anchor" href="#undo" aria-hidden="true">#</a>Undo</h3><p>Made a mistake? Press <strong>Undo</strong> at the top (<code>⌘Z</code>), and <strong>Redo</strong> (<code>⇧⌘Z</code>) to bring it back. Only real changes count: clicking into a line or the title without changing anything adds no undo step, and doesn&#39;t clear <strong>Redo</strong>.</p>
+<h2 id="the-timeline"><a class="anchor" href="#the-timeline" aria-hidden="true">#</a>The timeline</h2><p>The timeline at the bottom has, from the top: the <a href="#the-overview-bar">Overview</a> bar, the <a href="#the-time-ruler">time ruler</a>, and these tracks:</p>
+<ul>
+<li><strong>Subtitles</strong>: one block per line, with the Khmer on top and the original line under it, and the speaker&#39;s colour along its left edge. Lines that overlap go on rows of their own, so none hides another (the track then says, for example, <strong>Subtitles (3 rows)</strong>). Hover a block to read its whole text, its times and its speaker.</li>
+<li><strong>Voice</strong> (while the voice-over is on): when each line&#39;s voice really plays. See <a href="#what-s-missing">What&#39;s missing</a>.</li>
+<li><strong>Video</strong>: your clips, with small pictures and the sound&#39;s waveform. Your intro, sponsors and outro show here as locked marks, since they&#39;re only added when you export: see <a href="/kroma/docs/0.12/the-editor/#your-intro-sponsors-and-outro-on-the-timeline">Your intro, sponsors and outro on the timeline</a>.</li>
+</ul>
+<h3 id="what-s-missing"><a class="anchor" href="#what-s-missing" aria-hidden="true">#</a>What&#39;s missing</h3><ul>
+<li>A line that isn&#39;t translated yet is dashed, says <strong>Not translated yet</strong>, and has a yellow dot.</li>
+<li>A translated line mixed with another script (see <a href="#lines-mixed-with-another-script">Lines mixed with another script</a>) has an orange dot.</li>
+<li>A translated line with no up-to-date voice-over has a red dot, and a red striped <strong>No voice-over yet</strong> block in the <strong>Voice</strong> track.</li>
+<li>The toolbar counts them, for example <strong>3 to fix</strong>; point at it to read what they are (<em>1 not translated · 1 mixed with another script · 1 without a voice-over</em>). Click it, or its arrows (<strong>Previous line to fix</strong>, <strong>Next line to fix</strong>), to jump from one to the next. When nothing&#39;s left it says <strong>Every line is ready</strong>.</li>
+<li>In the <strong>Voice</strong> track, each green block is one voice line, from when it starts to when it ends. A sped-up line shows its speed (for example <strong>1.3×</strong>). A line that runs past the start of the next one is red (<strong>runs late</strong>). Click a block to go to its line.</li>
+</ul>
+<h3 id="seeing-every-line-in-full"><a class="anchor" href="#seeing-every-line-in-full" aria-hidden="true">#</a>Seeing every line in full</h3><p><strong>Expand: show every line in full</strong> (next to the <strong>⋯</strong> menu) makes the rows taller so each block shows two lines of Khmer, the original, its start time, length and speaker. It also zooms in until a typical line is wide enough to read. Press it again (<strong>Collapse the timeline</strong>) to go back to the size and zoom you had.</p>
+<h3 id="the-overview-bar"><a class="anchor" href="#the-overview-bar" aria-hidden="true">#</a>The Overview bar</h3><p>The <strong>Overview</strong> bar, above the ruler, shows the whole video at once, whatever the zoom:</p>
+<ul>
+<li>where the subtitles are (and so where the gaps are),</li>
+<li>a marker for every line that needs work: yellow (not translated), orange (mixed with another script), red (no voice-over),</li>
+<li>the playhead,</li>
+<li>a box for the part of the timeline on screen.</li>
+</ul>
+<p>Drag the box to scroll the timeline, or click anywhere on the bar to jump there.</p>
+<h3 id="the-time-ruler"><a class="anchor" href="#the-time-ruler" aria-hidden="true">#</a>The time ruler</h3><p>The ruler has labelled marks with smaller marks between them, spaced for the zoom: tenths of a second when you&#39;re zoomed in, minutes or hours for long videos. Point at the ruler or a track to see the exact time under the pointer, with a guide line down through the tracks.</p>
+<h3 id="moving-around"><a class="anchor" href="#moving-around" aria-hidden="true">#</a>Moving around</h3><ul>
+<li>Click the time ruler to move the playhead there, or drag the playhead&#39;s handle.</li>
+<li>Press <strong>Space</strong> to play or pause.</li>
+<li>Press <code>←</code> or <code>→</code> to step one frame, or hold <strong>Shift</strong> for 5 seconds.</li>
+<li>Press <strong>Home</strong> or <strong>End</strong> to go to the start or the end.</li>
+<li>Press <strong>↑</strong> or <strong>↓</strong> to go to the previous or next subtitle line. The playhead goes to the line&#39;s start and the line is selected.</li>
+<li>Click the time under the preview and type a time, like <code>12:30</code>, <code>1:02:03</code> or <code>90</code> (seconds), then press Enter to go there. <strong>Esc</strong> cancels.</li>
+<li>The mouse wheel scrolls along the timeline; <strong>Shift</strong> + wheel scrolls through the rows. A trackpad&#39;s sideways swipe scrolls along too.</li>
+</ul>
+<p>While the video plays, the timeline glides along with it: the playhead moves right until it&#39;s about a third of the way across, then stays there while the lines slide past, so you can always see what&#39;s coming next (it no longer jumps a screen at a time). When the playhead jumps somewhere out of view, for example when you click a line in the <strong>Subtitles</strong> list, the timeline follows it there too, so the playhead is always in view.</p>
+<h3 id="zoom"><a class="anchor" href="#zoom" aria-hidden="true">#</a>Zoom</h3><p>Use <strong>Zoom out</strong>, the zoom slider and <strong>Zoom in</strong> at the top right of the timeline. <strong>Fit the whole video</strong> shows everything at once. You can also pinch on a trackpad, or hold <code>⌘</code> and scroll, to zoom around the pointer.</p>
+<p>The timeline keeps its zoom and position when you go to another page and come back. A new project opens zoomed so its lines can be read.</p>
+<h3 id="timing-a-line"><a class="anchor" href="#timing-a-line" aria-hidden="true">#</a>Timing a line</h3><p>Click a subtitle block to select it. The bar above says <em>Subtitle selected · drag to move, edges to retime, double-click to type</em>.</p>
+<ul>
+<li>Drag the middle of a block to move the line earlier or later.</li>
+<li>Drag its left or right edge to change when it starts or ends. A line is never shorter than 0.2 seconds.</li>
+<li>While you drag, the line&#39;s start, end and length show above it. Its edges snap to the other lines&#39; edges and to the playhead. Turn that off in the <strong>⋯</strong> menu (<strong>Snap to other lines and the playhead</strong>).</li>
+</ul>
+<p>With the voice-over on, the preview and the export show a voiced line while its voice plays, not exactly at the times set here. See <a href="/kroma/docs/0.12/characters-and-voices/#subtitles-follow-the-voice">Subtitles follow the voice</a>.</p>
+<h3 id="editing-a-line-on-the-timeline"><a class="anchor" href="#editing-a-line-on-the-timeline" aria-hidden="true">#</a>Editing a line on the timeline</h3><ul>
+<li><strong>Double-click</strong> a block to type its Khmer right there. The original line shows above the box. <strong>Enter</strong> saves, <strong>Shift+Enter</strong> starts a new line, <strong>Esc</strong> cancels.</li>
+<li><strong>Add subtitle</strong> puts a new, empty 2-second line at the playhead (shorter if the next line or the end of the video comes first) and opens it for typing.</li>
+<li><strong>Right-click</strong> a block for:<ul>
+<li><strong>Edit the text</strong></li>
+<li><strong>Split at the playhead</strong>: cuts the line in two where the playhead is. The text stays with the first half.</li>
+<li><strong>Merge with the next line</strong>: one line from this one&#39;s start to the next one&#39;s end, their texts joined.</li>
+<li><strong>Duplicate</strong>: a copy right after it.</li>
+<li><strong>Delete</strong></li>
+</ul>
+</li>
+<li><code>S</code> splits the selected line when the playhead is on it, and the video otherwise.</li>
+</ul>
+<h3 id="the-menu"><a class="anchor" href="#the-menu" aria-hidden="true">#</a>The ⋯ menu</h3><p><strong>More timeline options</strong> has these parts:</p>
+<ul>
+<li><p><strong>Show</strong>: <strong>The original line under the Khmer</strong>, <strong>The voice-over track</strong>, and <strong>Snap to other lines and the playhead</strong>. Kroma remembers these on this computer.</p>
+</li>
+<li><p><strong>Selected line</strong>: the same actions as the right-click menu.</p>
+</li>
+<li><p><strong>Fix</strong> (only when there&#39;s something to fix):</p>
+<ul>
+<li><strong>Find missed lines (6 stretches without lines)</strong> listens again to the stretches with no lines and translates what it finds. See <a href="#find-missed-lines">Find missed lines</a>.</li>
+<li><strong>Fit 3 too-long lines to their speech</strong> listens again to the lines that stay on screen far longer than their words and ends each where its speech stops. See <a href="#lines-that-stay-on-too-long">Lines that stay on too long</a>.</li>
+<li><strong>Re-translate 3 mixed lines</strong> translates again just the lines mixed with another script, without translating everything again.</li>
+</ul>
+</li>
+<li><p><strong>Clear</strong>:</p>
+<ul>
+<li><strong>Clear the Khmer text…</strong> empties the translation of every line and keeps the original lines.</li>
+<li><strong>Remove all voice-overs…</strong> removes every voice recording. Make them again in <strong>Voices</strong>.</li>
+<li><strong>Delete all subtitles…</strong> deletes every line and its voice-over.</li>
+<li><strong>Clear the timeline…</strong> removes the video clips and every subtitle line. Your files stay in <strong>Media</strong>.</li>
+</ul>
+<p>Each one asks first, and <strong>Undo</strong> (<code>⌘Z</code>) brings everything back.</p>
+</li>
+</ul>
+<h3 id="cutting-the-video"><a class="anchor" href="#cutting-the-video" aria-hidden="true">#</a>Cutting the video</h3><p>Click a clip to select it (<em>Video clip selected · drag to reorder, edges to trim</em>).</p>
+<ul>
+<li><strong>Split at the playhead</strong> (the scissors, or press <code>S</code>) cuts the clip in two where the playhead is (or the selected subtitle line, when the playhead is on it).</li>
+<li><strong>Delete the selection</strong> (the bin, or <code>Delete</code>) removes the selected clip, subtitle line or object.</li>
+<li>Drag a clip to change its place. A line shows where it will land.</li>
+<li>Drag a clip&#39;s edges to trim its start or end.</li>
+</ul>
+<p>The subtitles follow the video. When you cut out a part, the lines in that part go and the lines after it move up to stay in sync.</p>
+<h3 id="clip-speed"><a class="anchor" href="#clip-speed" aria-hidden="true">#</a>Clip speed</h3><p>With a clip selected, the timeline&#39;s toolbar shows its speed, like <strong>1×</strong>. Click it to choose <strong>0.5×</strong>, <strong>0.75×</strong>, <strong>1×</strong> (normal), <strong>1.1×</strong>, <strong>1.25×</strong>, <strong>1.5×</strong> or <strong>2×</strong>. The clip plays that fast in the preview and in the export, picture and sound. A clip that isn&#39;t at 1× shows its speed in the accent colour.</p>
+<p>The clip&#39;s subtitle lines stretch or shrink with it, so each line stays with what&#39;s said, and everything after the clip moves by how much it got longer or shorter. Speech-to-text and finding characters follow the speed too. <strong>Undo</strong> puts it back.</p>
+<p>This isn&#39;t the player&#39;s <strong>Playback speed</strong>, which is only for watching: see <a href="/kroma/docs/0.12/the-editor/#the-preview">The preview</a>.</p>
+<h3 id="reframe"><a class="anchor" href="#reframe" aria-hidden="true">#</a>Reframe</h3><p>With a clip selected, <strong>Reframe</strong> (next to the speed) zooms into part of the picture and chooses which part stays (<em>A wide video cropped to a tall format keeps the part you pick.</em>):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Zoom</strong></td>
+<td>100% (the whole picture) to 300%.</td>
+</tr>
+<tr>
+<td><strong>Left ↔ right</strong></td>
+<td>Which part stays, from the left edge to the right; the <strong>middle</strong> by default.</td>
+</tr>
+<tr>
+<td><strong>Top ↕ bottom</strong></td>
+<td>The same, from the top to the bottom.</td>
+</tr>
+<tr>
+<td><strong>Reset</strong></td>
+<td>Back to the whole picture. Shows once the clip is reframed.</td>
+</tr>
+</tbody></table></div>
+<p>The preview and the export both show it. With <a href="/kroma/docs/0.12/style-and-objects/#when-it-doesn-t-fit">When it doesn&#39;t fit</a> set to <strong>Crop</strong> (a wide video in <strong>9:16</strong>, for example), <strong>Left ↔ right</strong> and <strong>Top ↕ bottom</strong> also choose which part of the picture stays in the tall format, even at 100%: say, the speaker on the left instead of the middle. A reframed clip shows <strong>Reframe</strong> in the accent colour. Each clip has its own reframing, so a split clip can be framed differently on each side.</p>
+<p>Drag the top edge of the timeline to make it taller or shorter.</p>
+<h2 id="more-than-one-clip"><a class="anchor" href="#more-than-one-clip" aria-hidden="true">#</a>More than one clip</h2><p>Speech-to-text and the site&#39;s subtitles work on the video of the <strong>first clip</strong> on the timeline. To get lines for another video:</p>
+<ol>
+<li>Drag its clip to the start of the timeline.</li>
+<li>In <strong>Translate → Step by step</strong>, press <strong>Speech to text</strong>. Only that video&#39;s lines are replaced.</li>
+<li>Press <strong>Only missing</strong>, so the lines you already fixed keep your changes.</li>
+</ol>
+<p><strong>Make Khmer subtitles</strong> and <strong>Translate all</strong> translate every line again, which replaces any hand fixes.</p>
+<h2 id="saving-subtitle-files"><a class="anchor" href="#saving-subtitle-files" aria-hidden="true">#</a>Saving subtitle files</h2><p>To save the lines as <code>.srt</code> files (for YouTube&#39;s subtitle upload, or to keep a copy), open <strong>Post</strong> and use <strong>Subtitle files</strong>: <strong>Khmer .srt</strong> or <strong>Original .srt</strong>. They go into your export folder. See <a href="/kroma/docs/0.12/posting/">Posting</a>.</p>
+1a:["$","main",null,{"className":"min-w-0","children":[false,[["$","p",null,{"className":"text-[12.5px] font-medium tracking-[0.08em] text-brand uppercase","children":"Making videos"}],["$","h1",null,{"className":"mt-2 text-[clamp(28px,4vw,40px)] font-semibold","children":"Subtitles"}],["$","div",null,{"className":"docs-prose mt-6","dangerouslySetInnerHTML":{"__html":"$3c"}}]],"$L3d"]}]
+1b:["$","aside",null,{"className":"hidden xl:sticky xl:top-[84px] xl:block xl:self-start","children":[["$","p",null,{"className":"text-xs tracking-wider text-muted-foreground uppercase","children":"On this page"}],["$","$L3e",null,{"items":[{"depth":2,"id":"where-the-lines-come-from","text":"Where the lines come from"},{"depth":2,"id":"speech-to-text","text":"Speech to text"},{"depth":3,"id":"spoken-language","text":"Spoken language"},{"depth":3,"id":"services","text":"Services"},{"depth":3,"id":"on-this-computer","text":"On this computer"},{"depth":3,"id":"how-it-works","text":"How it works"},{"depth":3,"id":"listening-again-to-the-gaps","text":"Listening again to the gaps"},{"depth":3,"id":"find-missed-lines","text":"Find missed lines"},{"depth":3,"id":"lines-that-stay-on-too-long","text":"Lines that stay on too long"},{"depth":2,"id":"the-subtitles-list","text":"The Subtitles list"},{"depth":3,"id":"quick-actions-on-each-line","text":"Quick actions on each line"},{"depth":3,"id":"lines-mixed-with-another-script","text":"Lines mixed with another script"},{"depth":3,"id":"buttons-at-the-top","text":"Buttons at the top"},{"depth":3,"id":"find-in-subtitles","text":"Find in subtitles"},{"depth":3,"id":"speaker-colours","text":"Speaker colours"},{"depth":3,"id":"undo","text":"Undo"},{"depth":2,"id":"the-timeline","text":"The timeline"},{"depth":3,"id":"what-s-missing","text":"What's missing"},{"depth":3,"id":"seeing-every-line-in-full","text":"Seeing every line in full"},{"depth":3,"id":"the-overview-bar","text":"The Overview bar"},{"depth":3,"id":"the-time-ruler","text":"The time ruler"},{"depth":3,"id":"moving-around","text":"Moving around"},{"depth":3,"id":"zoom","text":"Zoom"},{"depth":3,"id":"timing-a-line","text":"Timing a line"},{"depth":3,"id":"editing-a-line-on-the-timeline","text":"Editing a line on the timeline"},{"depth":3,"id":"the-menu","text":"The ⋯ menu"},{"depth":3,"id":"cutting-the-video","text":"Cutting the video"},{"depth":3,"id":"clip-speed","text":"Clip speed"},{"depth":3,"id":"reframe","text":"Reframe"},{"depth":2,"id":"more-than-one-clip","text":"More than one clip"},{"depth":2,"id":"saving-subtitle-files","text":"Saving subtitle files"}]}]]}]
+1c:["$","$L3f",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
+23:["$","meta","5",{"property":"og:locale","content":"en_US"}]
+24:["$","meta","6",{"property":"og:image","content":"https://heang-dev.github.io/kroma/assets/og-docs.png"}]
+25:["$","meta","7",{"property":"og:image:width","content":"1200"}]
+26:["$","meta","8",{"property":"og:image:height","content":"630"}]
+27:["$","meta","9",{"property":"og:image:alt","content":"The Kroma Studio docs"}]
+28:["$","meta","10",{"property":"og:type","content":"website"}]
+29:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","12",{"name":"twitter:title","content":"Subtitles · v0.12 · Docs · Kroma Studio"}]
+2b:["$","meta","13",{"name":"twitter:description","content":"Everything about Kroma Studio, from installing it to posting your videos."}]
+2c:["$","meta","14",{"name":"twitter:image","content":"https://heang-dev.github.io/kroma/assets/og-docs.png"}]
+2d:["$","meta","15",{"name":"twitter:image:alt","content":"The Kroma Studio docs"}]
+2e:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","18",{"rel":"icon","href":"/kroma/assets/kroma-favicon.png"}]
+31:["$","$L41","19",{}]
+32:["$","meta",null,{"name":"next-size-adjust","content":""}]
+42:I[23051,["$2","$3","$4","$5","$6","$16"],"CodeCopy"]
+43:I[5014,["$2","$3","$4","$5","$6","$16"],"default"]
+d:300
+38:["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","characters-and-voices",{"children":["$","$L17",null,{"href":"/docs/0.12/characters-and-voices/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Characters & voices"}]}],["$","li","voice-library",{"children":["$","$L17",null,{"href":"/docs/0.12/voice-library/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Voice library"}]}],["$","li","voice-engine",{"children":["$","$L17",null,{"href":"/docs/0.12/voice-engine/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"The voice engine"}]}],["$","li","voice-cloning",{"children":["$","$L17",null,{"href":"/docs/0.12/voice-cloning/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Voice cloning"}]}],["$","li","story",{"children":["$","$L17",null,{"href":"/docs/0.12/story/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Story studio"}]}]]}]
+39:["$","div","Publishing",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Publishing"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","posting",{"children":["$","$L17",null,{"href":"/docs/0.12/posting/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Posting"}]}]]}]]}]
+3a:["$","div","Reference",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"Reference"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","keyboard-shortcuts",{"children":["$","$L17",null,{"href":"/docs/0.12/keyboard-shortcuts/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Keyboard shortcuts"}]}],["$","li","projects-and-files",{"children":["$","$L17",null,{"href":"/docs/0.12/projects-and-files/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Projects and files"}]}],["$","li","settings",{"children":["$","$L17",null,{"href":"/docs/0.12/settings/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Settings"}]}],["$","li","notifications",{"children":["$","$L17",null,{"href":"/docs/0.12/notifications/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Notifications"}]}],["$","li","troubleshooting",{"children":["$","$L17",null,{"href":"/docs/0.12/troubleshooting/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Troubleshooting"}]}]]}]]}]
+3b:["$","div","This version",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"This version"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","release-notes",{"children":["$","$L17",null,{"href":"/docs/0.12/release-notes/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Release notes"}]}],["$","li","upgrade",{"children":["$","$L17",null,{"href":"/docs/0.12/upgrade/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Upgrade guide"}]}]]}]]}]
+3d:[["$","$L42",null,{"copy":"Copy","copied":"Copied"}],["$","div",null,{"className":"mt-14 grid gap-3 border-t pt-6 sm:grid-cols-2","children":[["$","$L17",null,{"href":"/docs/0.12/downloading/","className":"group rounded-lg border p-4 no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center gap-1.5 text-xs text-muted-foreground","children":[["$","$L43",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3.5"}]," ","Previous"]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"Downloading videos"}]]}],["$","$L17",null,{"href":"/docs/0.12/translation/","className":"group rounded-lg border p-4 text-right no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center justify-end gap-1.5 text-xs text-muted-foreground","children":["Next"," ",["$","$L43",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3.5"}]]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"Translation"}]]}]]}],["$","a",null,{"href":"https://github.com/Heang-Dev/KROMA.STUDIO/edit/main/website/content/docs/0.12/en/subtitles.md","target":"_blank","rel":"noreferrer","className":"mt-6 inline-flex items-center gap-1.5 text-[13px] text-muted-foreground no-underline hover:text-foreground","children":[["$","$L43",null,{"icon":{"name":"pencil","size":24,"node":[["path",{"d":"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z","key":"1a8usu"}],["path",{"d":"m15 5 4 4","key":"1mk7zo"}]]},"className":"size-3.5"}]," ","Edit this page on GitHub"]}]]
+40:null
+35:true
+d:C
+34:0
+14:"$undefined"
+11:"$undefined"
+f:"$undefined"
+c:"$undefined"
+33:"$undefined"
+1d:"$undefined"

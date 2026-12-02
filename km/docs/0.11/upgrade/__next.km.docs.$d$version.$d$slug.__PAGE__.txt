@@ -1,0 +1,646 @@
+1:"$Sreact.fragment"
+2:"/kroma/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/kroma/_next/static/chunks/0-usg6geh6c_k.js"
+4:"/kroma/_next/static/chunks/1a4ohd0pkdhou.js"
+5:"/kroma/_next/static/chunks/2m9t-wks40qyw.js"
+6:"/kroma/_next/static/chunks/2enz2favowd42.js"
+7:I[19738,["$2","$3","$4","$5","$6"],"HeaderBar"]
+8:I[39756,["$2","$3","$4","$5","$6"],"default"]
+9:I[37457,["$2","$3","$4","$5","$6"],"default"]
+a:I[19738,["$2","$3","$4","$5","$6"],"FooterBar"]
+b:I[69604,["$2","$3","$4","$5","$6"],"PageViews"]
+1f:"ViewportBoundary"
+20:I[97367,["$2","$3","$4","$5","$6"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$2","$3","$4","$5","$6"],"$21"]
+23:"$Sreact.suspense"
+:HL["/kroma/_next/static/chunks/3y6mpahfd4kln.css","style"]
+d:X
+14:X
+14:C
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto w-[min(1280px,100%-32px)] grid grid-cols-1 gap-6 pt-6 pb-10 lg:gap-10 lg:pt-10 lg:grid-cols-[230px_1fr] xl:grid-cols-[230px_1fr_200px]","children":[["$","aside",null,{"className":"lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-100px)] lg:self-start lg:overflow-y-auto lg:pr-2","children":["$L18","$L19","$L1a"]}],"$L1b","$L1c"]}],null,"$L1d"]}],"p":"$@1e","v":null,"s":"$d"}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"upgrade","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@16","v":"$14","s":"$d"},"c":"$Q17"}]]
+12:[["children",{"s":{"n":"version","t":"d","k":"0.11","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@13","v":"$14","s":"$d"},"c":"$Q15"}]]
+10:[["children",{"s":"docs","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/kroma/_next/static/chunks/0wtvpw928qwfy.js","async":true}]],["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@11","v":null,"s":"$d"},"c":"$Q12"}]]
+e:[["children",{"s":"km","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@f","v":null,"s":"$d"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kroma/_next/static/chunks/3y6mpahfd4kln.css","precedence":"next"}],["$","script","script-0",{"src":"/kroma/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/kroma/_next/static/chunks/0-usg6geh6c_k.js","async":true}],["$","script","script-2",{"src":"/kroma/_next/static/chunks/1a4ohd0pkdhou.js","async":true}],["$","script","script-3",{"src":"/kroma/_next/static/chunks/2m9t-wks40qyw.js","async":true}],["$","script","script-4",{"src":"/kroma/_next/static/chunks/2enz2favowd42.js","async":true}]],["$","html",null,{"lang":"en","className":"z61v7q_variable -suo1a_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(a){try{let b=document.documentElement,c=location.pathname.slice(a.length)||\"/\",d=\"/km\"===c||c.startsWith(\"/km/\");b.lang=d?\"km\":\"en\";let e=localStorage.getItem(\"kroma-theme\");b.classList.toggle(\"dark\",e?\"dark\"===e:matchMedia(\"(prefers-color-scheme: dark)\").matches);let f=localStorage.getItem(\"kroma-lang\"),g=!1;try{let b=new URL(document.referrer);g=b.origin===location.origin&&(b.pathname+\"/\").startsWith(a+\"/\")}catch{}if(!f||g)return;let h=location.search+location.hash;\"km\"!==f||d?\"en\"===f&&d&&location.replace(a+(c.slice(3)||\"/\")+h):location.replace(a+\"/km\"+(\"/\"===c?\"/\":c)+h)}catch{}})(\"/kroma\")"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.hostname===\"heang-dev.github.io\"){var s=document.createElement(\"script\");s.async=true;s.src=\"https://gc.zgo.at/count.js\";s.setAttribute(\"data-goatcounter\",\"https://kromastudio.goatcounter.com/count\");document.head.appendChild(s)}"}}]]}],["$","body",null,{"className":"flex min-h-svh flex-col","children":[["$","$L7",null,{"stars":2}],["$","div",null,{"className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$La",null,{"latest":{"version":"0.12.14","date":"2026-12-02T10:10:19Z"}}],["$","$Lb",null,{}]]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ការណែនាំអំពីការដំឡើងកំណែ · v0.11 · ឯកសារណែនាំ · Kroma Studio"}],["$","meta","1",{"name":"description","content":"Download videos from YouTube, Bilibili, Douyin and 1,000+ sites, translate the subtitles to Khmer, give every character a voice, and post to YouTube, Facebook and TikTok. A free desktop app for macOS, Windows and Linux."}],["$","meta","2",{"property":"og:title","content":"ការណែនាំអំពីការដំឡើងកំណែ · v0.11 · ឯកសារណែនាំ · Kroma Studio"}],["$","meta","3",{"property":"og:description","content":"គ្រប់យ៉ាងអំពី Kroma Studio ចាប់ពីការដំឡើង រហូតដល់ការបង្ហោះវីដេអូរបស់អ្នក។"}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],"$L34"]}],"p":"$@35","v":null,"s":"$d"}},"a":"$@36","u":"$@37","b":"fH2w7pVKowytASYtlkaHZ"}
+38:"/kroma/_next/static/chunks/0wtvpw928qwfy.js"
+39:I[22016,["$2","$3","$4","$5","$6","$38"],""]
+3a:I[32016,["$2","$3","$4","$5","$6","$38"],"VersionPicker"]
+3b:I[45613,["$2","$3","$4","$5","$6","$38"],"DocsNavToggle"]
+40:I[5014,["$2","$3","$4","$5","$6","$38"],"default"]
+43:I[51896,["$2","$3","$4","$5","$6","$38"],"DocsToc"]
+44:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+46:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+18:["$","$L39",null,{"href":"/km/docs/0.11/","className":"mb-3 block text-xs tracking-wider text-muted-foreground uppercase no-underline hover:text-foreground","children":"ឯកសារណែនាំ"}]
+19:["$","$L3a",null,{"versions":[{"version":"0.12","label":"0.12.x","released":"2026-12-01"},{"version":"0.11","label":"0.11.x","released":"2026-12-01"},{"version":"0.10","label":"0.10.x","released":"2026-12-01"},{"version":"0.9","label":"0.9.x","released":"2026-12-01"},{"version":"0.8","label":"0.8.x","released":"2026-11-30"},{"version":"0.7","label":"0.7.x","released":"2026-11-30"},{"version":"0.6","label":"0.6.x","released":"2026-11-30"},{"version":"0.5","label":"0.5.x","released":"2026-11-30"},{"version":"0.4","label":"0.4.x","released":"2026-11-30"},{"version":"0.3","label":"0.3.x","released":"2026-11-28"},{"version":"0.2","label":"0.2.x","released":"2026-11-28"},{"version":"0.1","label":"0.1.x","released":"2026-11-27"}],"current":"0.11","slug":"upgrade","slugsByVersion":{"0.12":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.11":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.10":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.9":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.8":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.7":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.6":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.5":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.4":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.3":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.2":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","batch","characters-and-voices","voice-library","voice-engine","voice-cloning","story","posting","keyboard-shortcuts","projects-and-files","settings","notifications","troubleshooting","release-notes","upgrade"],"0.1":["installation","configuration","updates","the-editor","first-video","downloading","subtitles","translation","style-and-objects","export","characters-and-voices","voice-library","voice-engine","voice-cloning","posting","keyboard-shortcuts","projects-and-files","settings","troubleshooting","release-notes","upgrade"]},"lang":"km","latestLabel":"ថ្មីបំផុត"}]
+1a:["$","$L3b",null,{"current":"ការណែនាំអំពីការដំឡើងកំណែ","label":"ឯកសារណែនាំ","children":["$","nav",null,{"aria-label":"ឯកសារណែនាំ","className":"mt-5 grid gap-5","children":[["$","div","ចាប់ផ្តើម",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ចាប់ផ្តើម"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","installation",{"children":["$","$L39",null,{"href":"/km/docs/0.11/installation/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការដំឡើង"}]}],["$","li","configuration",{"children":["$","$L39",null,{"href":"/km/docs/0.11/configuration/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"បន្ថែម key របស់អ្នក"}]}],["$","li","updates",{"children":["$","$L39",null,{"href":"/km/docs/0.11/updates/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការធ្វើបច្ចុប្បន្នភាព"}]}],["$","li","the-editor",{"children":["$","$L39",null,{"href":"/km/docs/0.11/the-editor/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"កម្មវិធីកែ"}]}]]}]]}],["$","div","ការធ្វើវីដេអូ",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ការធ្វើវីដេអូ"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","first-video",{"children":["$","$L39",null,{"href":"/km/docs/0.11/first-video/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"វីដេអូដំបូងរបស់អ្នក"}]}],["$","li","downloading",{"children":["$","$L39",null,{"href":"/km/docs/0.11/downloading/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការទាញយកវីដេអូ"}]}],["$","li","subtitles",{"children":["$","$L39",null,{"href":"/km/docs/0.11/subtitles/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"អក្សររត់"}]}],["$","li","translation",{"children":["$","$L39",null,{"href":"/km/docs/0.11/translation/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការបកប្រែ"}]}],["$","li","style-and-objects",{"children":["$","$L39",null,{"href":"/km/docs/0.11/style-and-objects/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"រចនាប័ទ្ម និងវត្ថុ"}]}],["$","li","export",{"children":["$","$L39",null,{"href":"/km/docs/0.11/export/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"នាំចេញ"}]}],["$","li","batch",{"children":["$","$L39",null,{"href":"/km/docs/0.11/batch/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"Batch"}]}]]}]]}],"$L3c","$L3d","$L3e","$L3f"]}]}]
+41:T11c25,<p>របៀបផ្លាស់ពី 0.10 ទៅ 0.11 (ឬពីស៊េរីចាស់ជាងនេះ) អ្វីដែលផ្លាស់ប្តូរ អ្វីដែលនៅដដែល និងរបៀបត្រឡប់ទៅកំណែចាស់វិញ។</p>
+<h2 id="ពី-0-10-ទៅ-0-11-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-10-ទៅ-0-11-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.10 ទៅ 0.11៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.11 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ key សំឡេង រចនាប័ទ្ម សទ្ទានុក្រម channel preset, Brand និងបណ្ណាល័យរបស់អ្នក នៅដដែលទាំងអស់ ហើយគម្រោងមើលទៅ និងស្តាប់ទៅដូចមុនបេះបិទ។</p>
+<p>មានរឿងខ្លះដែលដំណើរការខុសពីមុនបន្តិច៖</p>
+<ul>
+<li><strong>គម្រោងបង្ហាញថាមិនទាន់នាំចេញម្តង។</strong> ឥឡូវនេះ Kroma ស្គាល់ការនាំចេញតាមឈ្មោះឯកសាររបស់វា ជំនួសឱ្យផ្លូវពេញ ដូច្នេះគម្រោងដែលបើកនៅលើកុំព្យូទ័រផ្សេង ពីបណ្ណាល័យក្នុងពពក នៅតែត្រូវគ្នានឹងការនាំចេញរបស់វា។ លើកដំបូង គម្រោងដែលអ្នកបាននាំចេញពីមុន បង្ហាញជំហាន <strong>Export</strong> ថាមិនទាន់រួច ហើយ <strong>Post</strong> នាំចេញវាម្តងទៀត។ បន្ទាប់ពីនោះ វាត្រូវគ្នា នៅលើកុំព្យូទ័រណាក៏ដោយ។</li>
+<li><strong>Make voice-over ស្វែងរកតួអង្គជាមុនសិន។</strong> ក្នុងវីដេអូដែលមិនទាន់មានតួអង្គ ឥឡូវនេះវាស្វែងរកថាអ្នកណានិយាយឃ្លានីមួយៗ មុនពេលដាក់សំឡេង ដូច្នេះតួអង្គនីមួយៗទទួលបានសំឡេងផ្ទាល់ខ្លួន។ វាបើកតាមលំនាំដើម។ ដោះធីក <strong>Find the characters first</strong> នៅក្រោមប៊ូតុង ដើម្បីឱ្យសំឡេងតែមួយអានគ្រប់ឃ្លា ដូចមុន។ វីដេអូដែលមានតួអង្គរួចហើយ មិនផ្លាស់ប្តូរទេ។</li>
+<li><strong>ការផ្លាស់ការងាររបស់អ្នក រក្សាច្បាប់ចម្លងថ្មីជាងនៃឯកសារនីមួយៗ។</strong> ពេលកន្លែងថ្មីមានបណ្ណាល័យ Kroma រួចហើយ ឯកសារនៅទីនោះត្រូវបានរក្សាទុក ពេលវាថ្មីស្មើ ឬថ្មីជាងរបស់អ្នក ហើយច្បាប់ចម្លងដែលចាស់ជាងត្រូវបានជំនួស (ក្នុង 0.10 គ្មានអ្វីនៅទីនោះត្រូវបានជំនួសទេ)។ Kroma បើកឡើងវិញដោយខ្លួនឯង ភ្លាមៗបន្ទាប់ពីការផ្លាស់។</li>
+<li><strong>Translate the title again</strong> ឥឡូវនេះតែងតែបង្កើតចំណងជើងថ្មី ហើយសម្រាប់វីដេអូផ្ទាល់របស់គម្រោង ចំណងជើងគម្រោងប្តូរតាមដែរ។</li>
+<li>ជាមួយបណ្ណាល័យក្នុងពពក <strong>Import files…</strong> និង <strong>Import a folder…</strong> របស់ Download Center ចម្លងវីដេអូចូលបណ្ណាល័យ ហើយ <strong>Settings → Folders</strong> ព្រមាន ពេលថតទាញយកនៅក្រៅវា។</li>
+</ul>
+<p>អ្វីដែលថ្មីក្នុង 0.11៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.11</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Preview with the intro, sponsors and outro (as exported)</strong>៖ ផ្នែកបើក និងអ្នកឧបត្ថម្ភមុនវីដេអូរបស់អ្នក អ្នកឧបត្ថម្ភនៅកណ្តាល និងផ្នែកដែលនៅសល់បន្ទាប់ពីវា ជាមួយប៊ូតុង <strong>Skip</strong></td>
+<td>របារចាក់ នៅក្រោមផ្ទាំងមើលជាមុន</td>
+<td><a href="/kroma/km/docs/0.11/the-editor/#មើលជាមុនជាមួយ-brand">មើលជាមុនជាមួយ Brand</a></td>
+</tr>
+<tr>
+<td><strong>Find the characters first</strong>៖ <strong>Make voice-over</strong> ស្វែងរកតួអង្គ ពេលមិនទាន់មាន ដូច្នេះតួអង្គនីមួយៗទទួលបានសំឡេងផ្ទាល់ខ្លួន</td>
+<td><strong>Voice</strong> នៅក្រោម <strong>Make voice-over</strong></td>
+<td><a href="/kroma/km/docs/0.11/characters-and-voices/#ស្វែងរកតួអង្គជាមុនសិន">ស្វែងរកតួអង្គជាមុនសិន</a></td>
+</tr>
+<tr>
+<td>ការផ្លាស់ការងាររបស់អ្នក រក្សាច្បាប់ចម្លងថ្មីជាងនៃឯកសារនីមួយៗ សម្គាល់កន្លែងដែល <strong>already has a Kroma library</strong> ហើយបើក Kroma ឡើងវិញដោយខ្លួនឯង</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/km/docs/0.11/projects-and-files/#ការផ្លាស់ការងាររបស់អ្នក">ការផ្លាស់ការងាររបស់អ្នក</a></td>
+</tr>
+<tr>
+<td>ការព្រមាន ពេលថតទាញយកនៅក្រៅបណ្ណាល័យក្នុងពពក</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/km/docs/0.11/settings/#ថតនាំចេញ-និងថតទាញយក">ថតនាំចេញ និងថតទាញយក</a></td>
+</tr>
+<tr>
+<td>ការនាំចេញដែលឈប់ ដោយប្រាប់ឈ្មោះវីដេអូ Brand ដែលត្រូវបានផ្លាស់ទី ឬលុប</td>
+<td><strong>Export</strong></td>
+<td><a href="/kroma/km/docs/0.11/troubleshooting/#ការនាំចេញបរាជ័យ">ការនាំចេញបរាជ័យ</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="ពី-0-9-ទៅ-0-10-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-9-ទៅ-0-10-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.9 ទៅ 0.10៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.10 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ key សំឡេង រចនាប័ទ្ម សទ្ទានុក្រម channel preset និងបណ្ណាល័យរបស់អ្នក នៅដដែលទាំងអស់ ហើយគម្រោងមើលទៅ និងស្តាប់ទៅដូចមុនបេះបិទ៖ គ្មានអ្វីត្រូវបានបន្ថែមទៅវីដេអូទេ រហូតដល់អ្នកបន្ថែមផ្នែកបើក អ្នកឧបត្ថម្ភ ឬផ្នែកបិទដោយខ្លួនឯង។</p>
+<p>មានរឿងខ្លះដែលដំណើរការខុសពីមុនបន្តិច៖</p>
+<ul>
+<li><strong>Media</strong> មានផ្នែកថ្មីមួយ <strong>Your downloads</strong> ដែលរាយវីដេអូដែលអ្នកបានទាញយកពីមុន ហើយមិននៅក្នុងគម្រោងដែលកំពុងបើក។ គម្រោងថ្មីលែងធ្វើឱ្យវាបាត់ពីការមើលឃើញទៀតហើយ។</li>
+<li>វីដេអូនីមួយៗក្នុង <strong>Media</strong> មានម៉ឺនុយ <strong>⋯</strong> នៅក្បែរ <strong>+</strong> របស់វា។</li>
+<li>រូបរាង និង channel preset ដែលរក្សាទុកក្នុង 0.10 យកផ្នែកបើក អ្នកឧបត្ថម្ភ និងផ្នែកបិទទៅជាមួយ។ រូបរាង ឬ preset ដែលរក្សាទុកមុន 0.10 គ្មានវាទេ ដូច្នេះការផ្តល់វាទៅវីដេអូមួយ ទុកផ្នែកបើក អ្នកឧបត្ថម្ភ និងផ្នែកបិទរបស់វីដេអូនោះដដែល។</li>
+<li>ពេលវីដេអូមួយមានផ្នែកបើក អ្នកឧបត្ថម្ភ ឬផ្នែកបិទ ឯកសារនាំចេញរបស់វាវែងជាង timeline របស់វា។ <strong>Style → Brand</strong> បង្ហាញ <strong>Exported length</strong>។</li>
+</ul>
+<p>អ្វីដែលថ្មីក្នុង 0.10៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.10</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Brand</strong>៖ ផ្នែកបើក និងផ្នែកបិទរបស់អ្នកលើគ្រប់វីដេអូ ដែលនីមួយៗជាវីដេអូរបស់អ្នក ឬកាតចំណងជើងដែល Kroma គូរ (ឡូហ្គោ ឈ្មោះឆានែល ចំណងជើងនៃភាគ)</td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#brand">Brand</a></td>
+</tr>
+<tr>
+<td>អ្នកឧបត្ថម្ភ៖ ឃ្លីបអ្នកឧបត្ថម្ភច្រើនប៉ុន្មានក៏បាន <strong>After the intro</strong>, <strong>In the middle</strong> (ផ្លាស់ទៅចន្លោះរវាងឃ្លាពីរ ដូច្នេះគ្មានឃ្លាណាត្រូវកាត់) ឬ <strong>Before the outro</strong></td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#អ្នកឧបត្ថម្ភ">អ្នកឧបត្ថម្ភ</a></td>
+</tr>
+<tr>
+<td>ការមើលជាមុនផ្ទាល់នៃផ្នែកនីមួយៗ ការកាត់ (<strong>Starts at</strong>, <strong>Ends at</strong>) និង <strong>Volume</strong> សម្រាប់វីដេអូ ព្រមទាំងបន្ទាត់ទីពីរ ពុម្ពអក្សរ ពណ៌អក្សរ រូបភាពផ្ទៃខាងក្រោយ និងទំហំឡូហ្គោ សម្រាប់កាតចំណងជើង</td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#កែផ្នែកមួយ">កែផ្នែកមួយ</a>, <a href="/kroma/km/docs/0.11/style-and-objects/#កាតចំណងជើង">កាតចំណងជើង</a></td>
+</tr>
+<tr>
+<td><strong>Fade in and out</strong> ជុំវិញគ្រប់ផ្នែក និង <strong>Add them to this video</strong> ដើម្បីទុកវាចេញពីវីដេអូមួយ</td>
+<td><strong>Style → Brand</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#បើក-ឬបិទ-និងការរសាត់">បើក ឬបិទ និងការរសាត់</a></td>
+</tr>
+<tr>
+<td>សញ្ញាសម្គាល់ដែលចាក់សោលើ timeline នៅកន្លែងដែលផ្នែកបើក អ្នកឧបត្ថម្ភ និងផ្នែកបិទនឹងទៅ</td>
+<td>បន្ទាត់ <strong>Video</strong></td>
+<td><a href="/kroma/km/docs/0.11/the-editor/#ផ្នែកបើក-អ្នកឧបត្ថម្ភ-និងផ្នែកបិទលើ-timeline">ផ្នែកបើក អ្នកឧបត្ថម្ភ និងផ្នែកបិទលើ timeline</a></td>
+</tr>
+<tr>
+<td>ផ្នែកបើក អ្នកឧបត្ថម្ភ និងផ្នែកបិទ ទៅជាមួយរូបរាង ក្នុង channel preset និងក្នុង Batch</td>
+<td><strong>Style → Whole series</strong>, <strong>Channel presets</strong>; <strong>Batch</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#brand-និងរូបរាង">Brand និងរូបរាង</a></td>
+</tr>
+<tr>
+<td><strong>Your downloads</strong>៖ គ្រប់វីដេអូដែលអ្នកបានទាញយកពីមុន ពីថ្មីបំផុតទៅចាស់ ជាមួយ <strong>Add</strong></td>
+<td><strong>Media</strong></td>
+<td><a href="/kroma/km/docs/0.11/downloading/#your-downloads">Your downloads</a></td>
+</tr>
+<tr>
+<td>ម៉ឺនុយ <strong>⋯</strong> លើវីដេអូនីមួយៗ៖ <strong>Show in folder</strong>, <strong>Open the video&#39;s page</strong>, <strong>Copy the link</strong>, <strong>Translate the title again</strong>, <strong>Remove from project</strong></td>
+<td><strong>Media</strong></td>
+<td><a href="/kroma/km/docs/0.11/downloading/#ម៉ឺនុយសម្រាប់វីដេអូនីមួយៗ">ម៉ឺនុយសម្រាប់វីដេអូនីមួយៗ</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="ពី-0-8-ទៅ-0-9-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-8-ទៅ-0-9-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.8 ទៅ 0.9៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.9 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ key សំឡេង រចនាប័ទ្ម សទ្ទានុក្រម និង channel preset របស់អ្នក នៅដដែលទាំងអស់។ <strong>បណ្ណាល័យរបស់អ្នកនៅកន្លែងដដែល</strong> (<code>Movies/Kroma Studio</code> លើ Mac និង <code>Videos/Kroma Studio</code> លើ Windows និង Linux) រហូតដល់អ្នកផ្លាស់វាដោយខ្លួនឯង៖ គ្មានអ្វីត្រូវបានផ្លាស់ទីជំនួសអ្នកទេ។</p>
+<p>មានរឿងខ្លះដែលដំណើរការខុសពីមុនបន្តិច៖</p>
+<ul>
+<li>បើកម្មវិធីរបស់ពពកណាមួយ (Google Drive, OneDrive, iCloud Drive ឬ Dropbox) មាននៅលើកុំព្យូទ័ររបស់អ្នក Kroma សួរតែម្តង ប៉ុន្មានវិនាទីក្រោយពេលវាបើក៖ <strong>Keep your work on Google Drive?</strong> (ឬពពកដែលវារកឃើញ)។ <strong>Set up</strong> បើក <strong>Settings → Folders</strong>។ បើអ្នកមិនអើពើ វាមិនសួរម្តងទៀតទេ។</li>
+<li><strong>Settings → Folders</strong> មានក្រុមថ្មីមួយ <strong>Where Kroma keeps your work</strong> ជំនួសជួរ <strong>Library folder</strong>។</li>
+<li>គម្រោងដែលអ្នករក្សាទុកឥឡូវ សរសេរឯកសារក្នុងបណ្ណាល័យជា <code>@library/…</code> ជំនួសឱ្យទីតាំងពេញរបស់វា។ គម្រោងដែលរក្សាទុកដោយ 0.8 នៅតែបើកដូចមុន។ សូមរក្សាទុកវាម្តងក្នុង 0.9 មុនពេលអ្នកបើកវានៅលើកុំព្យូទ័រផ្សេង។</li>
+<li>ខណៈបណ្ណាល័យនៅក្នុងពពក ឬថតផ្សេង វីដេអូ និងរូបភាពដែលអ្នកបន្ថែមពីកន្លែងផ្សេង ត្រូវបានចម្លងចូលថត <code>media</code> របស់បណ្ណាល័យ។</li>
+</ul>
+<p>អ្វីដែលថ្មីក្នុង 0.9៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.9</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Where Kroma keeps your work</strong>៖ បណ្ណាល័យនៅក្នុង <strong>Google Drive</strong> (លំនាំដើម), <strong>OneDrive</strong>, <strong>iCloud Drive</strong>, <strong>Dropbox</strong>, <strong>This computer</strong> ឬ <strong>Another folder</strong></td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/km/docs/0.11/settings/#where-kroma-keeps-your-work">Where Kroma keeps your work</a></td>
+</tr>
+<tr>
+<td><strong>Move here…</strong>៖ ចម្លងបណ្ណាល័យរបស់អ្នកទៅកន្លែងថ្មី រួច <strong>Restart now</strong>។ ថតចាស់ត្រូវបានរក្សាទុក</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/km/docs/0.11/projects-and-files/#ការផ្លាស់ការងាររបស់អ្នក">ការផ្លាស់ការងាររបស់អ្នក</a></td>
+</tr>
+<tr>
+<td>គម្រោងដដែលនៅលើគ្រប់កុំព្យូទ័រដែលធ្វើសមកាលកម្មបណ្ណាល័យ ទោះ Mac ឬ Windows</td>
+<td>កម្មវិធីពពករបស់អ្នក</td>
+<td><a href="/kroma/km/docs/0.11/projects-and-files/#បើកការងាររបស់អ្នកនៅលើកុំព្យូទ័រផ្សេង">បើកការងាររបស់អ្នកនៅលើកុំព្យូទ័រផ្សេង</a></td>
+</tr>
+<tr>
+<td>ការដំឡើងថ្មីដែលមាន Google Drive for desktop ទុកការងារនៅក្នុង <code>My Drive/Kroma Studio</code> តាំងពីដំបូង</td>
+<td>ការបើកលើកដំបូង</td>
+<td><a href="/kroma/km/docs/0.11/projects-and-files/#google-drive-ជាលំនាំដើម">Google Drive ជាលំនាំដើម</a></td>
+</tr>
+<tr>
+<td>ការព្រមាន ពេលថតពពកបាត់ ហើយបណ្ណាល័យនៅលើកុំព្យូទ័រនេះត្រូវបានប្រើបណ្តោះអាសន្ន</td>
+<td><strong>Settings → Folders</strong></td>
+<td><a href="/kroma/km/docs/0.11/troubleshooting/#គម្រោងរបស់ខ្ញុំបាត់">គម្រោងរបស់ខ្ញុំបាត់</a></td>
+</tr>
+<tr>
+<td>ពី 0.8.1៖ Facebook Page ទាំងអស់បង្ហាញម្តងទៀត (<strong>Choose a Page</strong>)។ លែងបង្ហាញ &quot;Not posted&quot; ពេលវេទិកានៅកំពុងដំណើរការ។ សំណួរមុនបង្ហោះវីដេអូ YouTube ដែលវែងជាង ១៥ នាទី (<strong>YouTube long videos are on</strong>)</td>
+<td><strong>Settings → Posting</strong>; <strong>Post</strong></td>
+<td><a href="/kroma/km/docs/0.11/posting/#វីដេអូ-youtube-វែង">វីដេអូ YouTube វែង</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="ពី-0-7-ទៅ-0-8-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-7-ទៅ-0-8-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.7 ទៅ 0.8៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.8 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ key សំឡេង រចនាប័ទ្ម និងសទ្ទានុក្រមរបស់អ្នក នៅដដែលទាំងអស់ ហើយគម្រោងមានរូបរាង និងសំឡេងដូចមុនបេះបិទ។ គ្មានអ្វីផ្លាស់ទីលំនៅ ឬប្តូរឈ្មោះទេ ហើយអ្នកមិនទាន់មាន channel preset ណាមួយទេ រហូតដល់អ្នករក្សាទុកមួយ។</p>
+<p>មានរឿងខ្លះដែលដំណើរការខុសពីមុនបន្តិច៖</p>
+<ul>
+<li>របារចាក់នៅក្រោមការមើលជាមុន មានប៊ូតុងច្រើនជាងមុន ហើយ <strong>R</strong>, <strong>L</strong> និង <strong>M</strong> ឥឡូវជាផ្លូវកាត់ក្នុងកម្មវិធីកែ (ចាក់ឃ្លាម្តងទៀត ចាក់ឃ្លាម្តងហើយម្តងទៀត បិទសំឡេង)។</li>
+<li>ពេលវីដេអូកំពុងចាក់ បញ្ជី <strong>Subtitles</strong> រំកិលយ៉ាងរលូនតាមវា ហើយធ្វើឱ្យឃ្លាដែលមិនកំពុងនិយាយស្រអាប់។ បើអ្នករំកិលវាដោយខ្លួនឯង វារង់ចាំបន្តិច មុនពេលតាមម្តងទៀត។</li>
+<li>ចំណងជើងវីដេអូជាភាសាផ្សេង ត្រូវបានបកប្រែជាភាសាខ្មែរដោយខ្លួនឯង។ បិទវាក្នុង <strong>Settings → Downloads → Translate video titles</strong>។</li>
+</ul>
+<p>អ្វីដែលថ្មីតាំងពី 0.7.0៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.8</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Channel presets</strong>៖ រូបរាងរបស់ឆានែលមួយ និងជំហានរបស់ Batch រក្សាទុកក្រោមឈ្មោះមួយ ប្រើបានដោយចុចតែម្តង</td>
+<td><strong>Style → Channel presets</strong> និង <strong>Batch → Channel preset</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#channel-presets">Channel presets</a>, <a href="/kroma/km/docs/0.11/batch/#channel-preset">Channel preset ក្នុង Batch</a></td>
+</tr>
+<tr>
+<td>រូបភាពនៃរូបរាង មុនពេលអ្នកចម្លងវា</td>
+<td><strong>Use this look for other episodes…</strong> និង <strong>Copy the look from…</strong> របស់ Batch</td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#រឿងភាគទាំងមូល">រឿងភាគទាំងមូល</a></td>
+</tr>
+<tr>
+<td>▶ ក្នុងម៉ឺនុយអារម្មណ៍ ដើម្បីស្តាប់ឃ្លាមួយតាមអារម្មណ៍មួយ មុនពេលជ្រើសវា</td>
+<td>បន្ទះអារម្មណ៍របស់ឃ្លាក្នុងបញ្ជី <strong>Subtitles</strong></td>
+<td><a href="/kroma/km/docs/0.11/characters-and-voices/#អារម្មណ៍សម្រាប់ឃ្លានីមួយៗ">អារម្មណ៍សម្រាប់ឃ្លានីមួយៗ</a></td>
+</tr>
+<tr>
+<td><strong>Go to the start</strong>, <strong>Previous line</strong> / <strong>Next line</strong>, <strong>Replay this line</strong> (<strong>R</strong>), <strong>Repeat this line</strong> (<strong>L</strong>), <strong>Playback speed</strong>, <strong>Mute</strong> (<strong>M</strong>)</td>
+<td>របារចាក់នៅក្រោមការមើលជាមុន</td>
+<td><a href="/kroma/km/docs/0.11/the-editor/#ផ្ទាំងមើលជាមុន">ផ្ទាំងមើលជាមុន</a>, <a href="/kroma/km/docs/0.11/keyboard-shortcuts/#ការចាក់">ផ្លូវកាត់គ្រាប់ចុច</a></td>
+</tr>
+<tr>
+<td>ការងារនៅពីក្រោយក្នុងរបារស្ថានភាព៖ អ្វីដែលកំពុងដំណើរការ នៅគ្រប់ទំព័រ ជាមួយវឌ្ឍនភាព ការបោះបង់ និង <strong>Finished recently</strong></td>
+<td>របារស្ថានភាព</td>
+<td><a href="/kroma/km/docs/0.11/the-editor/#ការងារនៅពីក្រោយ">ការងារនៅពីក្រោយ</a></td>
+</tr>
+<tr>
+<td><strong>Undo</strong> ក្រោយពេលប្តូរទម្រង់</td>
+<td><strong>Style → Format</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#ទម្រង់">ទម្រង់</a></td>
+</tr>
+<tr>
+<td>បញ្ជី <strong>Subtitles</strong> រំកិលយ៉ាងរលូនតាមវីដេអូ រំលេចឃ្លាដែលកំពុងនិយាយ ហើយមានសកម្មភាពរហ័សអណ្តែត</td>
+<td>បញ្ជី <strong>Subtitles</strong></td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#បញ្ជីអក្សររត់">បញ្ជីអក្សររត់</a></td>
+</tr>
+<tr>
+<td>ចំណងជើងវីដេអូជាភាសាខ្មែរ និង <strong>Translate</strong> សម្រាប់ចំណងជើងគម្រប</td>
+<td>Download Center, <strong>Media</strong>, <strong>Post → Cover</strong> និង <strong>Settings → Downloads</strong></td>
+<td><a href="/kroma/km/docs/0.11/downloading/#ចំណងជើងជាភាសាខ្មែរ">ចំណងជើងជាភាសាខ្មែរ</a></td>
+</tr>
+<tr>
+<td><strong>Or drag to choose the frame</strong> សម្រាប់គម្រប និង <strong>Hide original subtitles</strong> ពីគម្រប</td>
+<td><strong>Post → Cover</strong></td>
+<td><a href="/kroma/km/docs/0.11/posting/#គម្របភាគ">គម្របភាគ</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="ពី-0-6-ទៅ-0-7-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-6-ទៅ-0-7-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.6 ទៅ 0.7៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.7 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ key សំឡេង រចនាប័ទ្ម និងសទ្ទានុក្រមរបស់អ្នក នៅដដែលទាំងអស់ ហើយគម្រោងមានរូបរាង និងសំឡេងដូចមុនបេះបិទ។ គ្មានអ្វីផ្លាស់ទីលំនៅ ឬប្តូរឈ្មោះទេ។</p>
+<p>មានរឿងខ្លះដែលដំណើរការខុសពីមុនបន្តិច៖</p>
+<ul>
+<li><strong>Export</strong> ឥឡូវអាចបើក <strong>Before you export</strong> មុនពេលចាប់ផ្តើម ពេលនៅមានអ្វីដែលអាចល្អជាងនេះ។ <strong>Export anyway</strong> តែងតែបន្តនាំចេញ។</li>
+<li>ពេលមាន Gemini key <strong>Find characters</strong> ស្តាប់សំឡេង ដូច្នេះការចុច <strong>Find again</strong> លើគម្រោងចាស់ អាចផ្តល់តួអង្គខុសពីមុន (ហើយត្រឹមត្រូវជាង)។ ឃ្លាដែលអ្នកជ្រើសអ្នកនិយាយដោយដៃ នៅដដែល។</li>
+<li>ពេលការដាក់សំឡេងបើក <strong>Subtitles follow the voice</strong> ក៏បើកដែរ ដូច្នេះឃ្លាដែលមានសំឡេង ឥឡូវបង្ហាញពេលសំឡេងរបស់វាកំពុងចាក់ ទាំងក្នុងការមើលជាមុន និងការនាំចេញ។ បិទវាក្នុង <strong>Voice → Mix</strong> ដើម្បីរក្សាពេលវេលាចាស់។</li>
+</ul>
+<p>អ្វីដែលថ្មីក្នុង 0.7៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.7</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Before you export</strong>៖ អ្វីដែលនៅត្រូវកែ នីមួយៗមានប៊ូតុងកែរបស់វា និង <strong>Export anyway</strong></td>
+<td><strong>Export</strong></td>
+<td><a href="/kroma/km/docs/0.11/export/#ការពិនិត្យមុនពេលនាំចេញ">ការពិនិត្យមុនពេលនាំចេញ</a></td>
+</tr>
+<tr>
+<td><strong>Fit … too-long lines to their speech</strong> សម្រាប់ឃ្លាដែលនៅលើអេក្រង់យូរពេកណាស់</td>
+<td>ម៉ឺនុយ <strong>⋯</strong> របស់ timeline និងការពិនិត្យមុនពេលនាំចេញ</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#ឃ្លាដែលនៅលើអេក្រង់យូរពេក">ឃ្លាដែលនៅលើអេក្រង់យូរពេក</a></td>
+</tr>
+<tr>
+<td><strong>Find characters</strong> ស្តាប់សំឡេង (ពេលមាន Gemini key)</td>
+<td><strong>Voice → Characters</strong></td>
+<td><a href="/kroma/km/docs/0.11/characters-and-voices/#ស្តាប់-ឬអាន">ស្តាប់ ឬអាន</a></td>
+</tr>
+<tr>
+<td><strong>Subtitles follow the voice</strong>៖ ឃ្លាដែលមានសំឡេង បង្ហាញពេលសំឡេងរបស់វាកំពុងចាក់ (បើកជាលំនាំដើម)</td>
+<td><strong>Voice → Mix</strong></td>
+<td><a href="/kroma/km/docs/0.11/characters-and-voices/#អក្សររត់តាមសំឡេង">អក្សររត់តាមសំឡេង</a></td>
+</tr>
+<tr>
+<td>timeline រំកិលយ៉ាងរលូនតាម playhead ពេលចាក់</td>
+<td>timeline</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#ផ្លាស់ទីលើ-timeline">ផ្លាស់ទីលើ timeline</a></td>
+</tr>
+<tr>
+<td><strong>Try again automatically</strong> ក្រោយការបរាជ័យបណ្តោះអាសន្ន (<strong>Twice</strong> ជាលំនាំដើម)</td>
+<td><strong>Settings → Notifications</strong></td>
+<td><a href="/kroma/km/docs/0.11/notifications/#ព្យាយាមម្តងទៀតដោយស្វ័យប្រវត្តិ">ព្យាយាមម្តងទៀតដោយស្វ័យប្រវត្តិ</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="ពី-0-5-ទៅ-0-6-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-5-ទៅ-0-6-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.5 ទៅ 0.6៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.6 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ key សំឡេង រចនាប័ទ្ម និងសទ្ទានុក្រមរបស់អ្នក នៅដដែលទាំងអស់ ហើយគម្រោងមានរូបរាង និងសំឡេងដូចមុនបេះបិទ។ មិនចាំបាច់ធ្វើអ្វីដោយដៃទេ។</p>
+<p>ផ្ទាំងពីរត្រូវបានរៀបចំខុសពីមុន ដូច្នេះរបស់ខ្លះនៅកន្លែងថ្មី៖</p>
+<ul>
+<li><strong>ផ្ទាំង Voice។</strong> ការដាក់សំឡេងបើក និងបិទ ដោយ <strong>កុងតាក់នៅក្នុងក្បាលផ្ទាំង</strong> (ពីមុនជា <strong>Use the voice-over</strong> ក្នុង <strong>Mix</strong>)។ ជម្រើស <strong>Voice type</strong> (Instant / Designed / Cloned) និងបញ្ជីសំឡេងវែង ឥឡូវក្លាយជាប្រអប់ជ្រើស <strong>Voice</strong> តែមួយដែលស្វែងរកបាន ជាមួយ ▶ លើគ្រប់សំឡេង។ <strong>Browse all voices →</strong> និង <strong>Clone a voice</strong> នៅក្រោមវា។ <strong>Characters</strong> មកបន្ទាប់ពីការដាក់សំឡេង <strong>Mix</strong> បង្ហាញតែពេលការដាក់សំឡេងបើក ហើយ <strong>Timing and emotion</strong> ត្រូវបានបត់ចូលក្នុង <strong>Fine-tune: timing and emotion</strong> នៅខាងក្រោមបំផុត។</li>
+<li><strong>ផ្ទាំង Style។</strong> <strong>Subtitle style</strong> មកមុនគេ ដោយចាប់ផ្តើមពី <strong>Size</strong>, <strong>Position</strong> និង <strong>Bilingual</strong> បន្ទាប់មក preset ប្រាំមួយ ជាមួយ <strong>More styles</strong> សម្រាប់ទាំង 33, <strong>Animation</strong> និង <strong>Font</strong>។ <strong>Outline</strong>, <strong>Shadow</strong> ពណ៌ <strong>Bold</strong> និង <strong>Dark box behind the text</strong> ត្រូវបានបត់ចូលក្នុង <strong>Fine-tune the look</strong>។ <strong>Format</strong> និង <strong>When it doesn&#39;t fit</strong> ផ្លាស់ទៅនៅក្រោមរចនាប័ទ្មអក្សររត់។</li>
+</ul>
+<p>ម្យ៉ាងទៀត៖ ជំហានកែក្នុងរបារស្ថានភាព និងប៊ូតុង <strong>Export</strong> បង្ហាញតែក្នុងកម្មវិធីកែប៉ុណ្ណោះ ហើយពេលវីដេអូមានអក្សររត់ហើយ ប៊ូតុងចម្បងរបស់ <strong>Translate</strong> សរសេរថា <strong>Redo Khmer subtitles…</strong>។</p>
+<p>អ្វីដែលថ្មីចាប់តាំងពី 0.5.0៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.6</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ប្រអប់ជ្រើស <strong>Voice</strong> តែមួយ ជាមួយ ▶ លើគ្រប់សំឡេង</td>
+<td><strong>Voice</strong></td>
+<td><a href="/kroma/km/docs/0.11/characters-and-voices/#ជ្រើសសំឡេង">ជ្រើសសំឡេង</a></td>
+</tr>
+<tr>
+<td><strong>Find characters</strong> ឱ្យចម្លើយដដែលរាល់ដង រក្សាឈ្មោះ និងអ្នកនិយាយដែលអ្នកជ្រើសដោយដៃ</td>
+<td><strong>Voice → Characters</strong></td>
+<td><a href="/kroma/km/docs/0.11/characters-and-voices/#ស្វែងរកតួអង្គដោយស្វ័យប្រវត្តិ">ស្វែងរកតួអង្គដោយស្វ័យប្រវត្តិ</a></td>
+</tr>
+<tr>
+<td>ការមើលជាមុនផ្ទាល់នៃចលនា ពុម្ពអក្សរបង្ហាញដោយរាងអក្សររបស់វា <strong>Fine-tune the look</strong></td>
+<td><strong>Style</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#រចនាប័ទ្មអក្សររត់">រចនាប័ទ្មអក្សររត់</a></td>
+</tr>
+<tr>
+<td>ស្លាកសម្រាប់លោតទៅក្រុមសំឡេង កាតតូចជាងមុន</td>
+<td>ទំព័រ <strong>Voices</strong></td>
+<td><a href="/kroma/km/docs/0.11/voice-library/#preset-voices">បណ្ណាល័យសំឡេង</a></td>
+</tr>
+<tr>
+<td>សកម្មភាពរហ័សលើឃ្លានីមួយៗ៖ <strong>Re-translate this line</strong>, <strong>Copy the translation</strong>, <strong>Delete line</strong></td>
+<td>បញ្ជី <strong>Subtitles</strong></td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#សកម្មភាពរហ័សលើឃ្លានីមួយៗ">សកម្មភាពរហ័សលើឃ្លានីមួយៗ</a></td>
+</tr>
+<tr>
+<td>ឃ្លា <strong>Mixed script</strong> ត្រូវបានសម្គាល់ ជាមួយ <strong>Fix</strong> និង <strong>Fix all</strong> ការកែដោយស្វ័យប្រវត្តិពេលបកប្រែ</td>
+<td>បញ្ជី <strong>Subtitles</strong> និង timeline</td>
+<td><a href="/kroma/km/docs/0.11/translation/#ការពិនិត្យអក្សរខុសភាសា">ការពិនិត្យអក្សរខុសភាសា</a></td>
+</tr>
+<tr>
+<td>ឃ្លាខ្មែរលេចឡើងតាមពេលវាត្រូវបានបកប្រែ</td>
+<td>timeline និងបញ្ជី <strong>Subtitles</strong></td>
+<td><a href="/kroma/km/docs/0.11/translation/#បកប្រែវីដេអូ">បកប្រែវីដេអូ</a></td>
+</tr>
+<tr>
+<td>ការស្តាប់លើកទីពីរ នូវចន្លោះដែលគ្មានឃ្លា និង <strong>Find missed lines</strong></td>
+<td>ស្វ័យប្រវត្តិ និងម៉ឺនុយ <strong>⋯</strong> របស់ timeline</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#ស្តាប់ចន្លោះទទេម្តងទៀត">ស្តាប់ចន្លោះទទេម្តងទៀត</a></td>
+</tr>
+<tr>
+<td>របារ <strong>Overview</strong> និងបន្ទាត់វាស់ពេលវេលាច្បាស់ជាងមុន</td>
+<td>នៅពីលើ timeline</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#របារ-overview">របារ Overview</a></td>
+</tr>
+<tr>
+<td><strong>Home</strong>, <strong>End</strong>, <strong>↑</strong> / <strong>↓</strong> ការវាយពេលវេលា ការរំកិលដោយកង់កណ្តុរ</td>
+<td>timeline និងការមើលជាមុន</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#ផ្លាស់ទីលើ-timeline">ផ្លាស់ទីលើ timeline</a></td>
+</tr>
+<tr>
+<td><strong>Pick the latest [10] videos</strong> របស់ឆានែល</td>
+<td><strong>Downloads</strong></td>
+<td><a href="/kroma/km/docs/0.11/downloading/#ជ្រើសវីដេអូថ្មីៗបំផុត">ជ្រើសវីដេអូថ្មីៗបំផុត</a></td>
+</tr>
+<tr>
+<td><strong>Then process them in Batch</strong> ពេលទាញយករួច</td>
+<td><strong>Downloads → Options</strong></td>
+<td><a href="/kroma/km/docs/0.11/downloading/#ដំណើរការពេលទាញយករួច">ដំណើរការពេលទាញយករួច</a></td>
+</tr>
+<tr>
+<td>Batch រង់ចាំការងាររបស់អ្នកដែលកំពុងដំណើរការ</td>
+<td><strong>Batch</strong></td>
+<td><a href="/kroma/km/docs/0.11/batch/#ដំណើរការ">ដំណើរការ</a></td>
+</tr>
+<tr>
+<td>ប្រអប់ធ្វើបច្ចុប្បន្នភាពស្អាតជាងមុន <strong>Getting Kroma … ready…</strong></td>
+<td>ខាងក្រោមស្តាំ</td>
+<td><a href="/kroma/km/docs/0.11/updates/#របៀបដែលវាដំណើរការ">ការធ្វើបច្ចុប្បន្នភាព</a></td>
+</tr>
+<tr>
+<td>key នៅលើ Mac មិនដែលត្រូវបានលុប ដោយសារ <code>settings.json</code> បាត់ ឬខូចទេ</td>
+<td>ស្វ័យប្រវត្តិ</td>
+<td><a href="/kroma/km/docs/0.11/configuration/#របៀបដែល-key-របស់អ្នកត្រូវបានការពារ">របៀបដែល key របស់អ្នកត្រូវបានការពារ</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="ពី-0-4-ទៅ-0-5-ចុចតែម្តងលើ-mac"><a class="anchor" href="#ពី-0-4-ទៅ-0-5-ចុចតែម្តងលើ-mac" aria-hidden="true">#</a>ពី 0.4 ទៅ 0.5៖ ចុចតែម្តងលើ Mac</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.5 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ សំឡេង រចនាប័ទ្ម និងសទ្ទានុក្រមរបស់អ្នក នៅដដែលទាំងអស់ ហើយគម្រោងមានរូបរាង និងសំឡេងដូចមុនបេះបិទ។</p>
+<p><strong>នៅលើ Mac key API របស់អ្នកផ្លាស់ទៅ keychain។</strong> លើកដំបូងដែល 0.5 ចាប់ផ្តើម វាផ្លាស់ key ដែលបានរក្សាទុកចេញពី <code>settings.json</code> ទៅក្នុង login keychain របស់អ្នក (ធាតុ <strong>Kroma Studio Keys</strong>)។ macOS សួរជាលើកចុងក្រោយថា តើ Kroma Studio អាចប្រើ &quot;Kroma Studio Safe Storage&quot; បានទេ៖ ជ្រើស <strong>Always Allow</strong>។ ក្រោយមក ការធ្វើបច្ចុប្បន្នភាពលែងសួរទៀតហើយ។ បើអ្នកជ្រើស <strong>Deny</strong> គ្មានអ្វីបាត់ទេ៖ key នៅកន្លែងដើមរបស់វា ហើយ <strong>Settings</strong> ប្រាប់ថា <em>A key is saved, but this version of Kroma can&#39;t read it from the keychain</em> រហូតដល់អ្នកអនុញ្ញាត ឬបិទភ្ជាប់ key ម្តងទៀត។ Windows និង Linux មិនផ្លាស់ប្តូរទេ។ មើល <a href="/kroma/km/docs/0.11/configuration/#របៀបដែល-key-របស់អ្នកត្រូវបានការពារ">របៀបដែល key របស់អ្នកត្រូវបានការពារ</a>។</p>
+<p>គ្មានអ្វីត្រូវបានផ្លាស់ទី ឬប្តូរឈ្មោះទេ។ អ្វីដែលថ្មី៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.5</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>អក្សររត់ <strong>Karaoke</strong> និងចលនាពាក្យដែលដើរតាមសំឡេងបញ្ចូល</td>
+<td><strong>Style → Animation</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#ចលនា">ចលនា</a></td>
+</tr>
+<tr>
+<td>ឃ្លាជាន់គ្នានៅលើជួររៀងៗខ្លួន បទ <strong>Voice</strong> និងចំនួន <strong>to fix</strong></td>
+<td>timeline</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#តារាងពេលវេលា">តារាងពេលវេលា</a></td>
+</tr>
+<tr>
+<td>ការវាយក្នុងឃ្លា <strong>Add subtitle</strong> សកម្មភាពចុចខាងស្តាំ ការជាប់គែម</td>
+<td>timeline</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#កែឃ្លានៅលើ-timeline">កែឃ្លានៅលើ timeline</a></td>
+</tr>
+<tr>
+<td><strong>Expand: show every line in full</strong></td>
+<td>របារឧបករណ៍របស់ timeline</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#មើលឃ្លាទាំងអស់ពេញលេញ">មើលឃ្លាទាំងអស់ពេញលេញ</a></td>
+</tr>
+<tr>
+<td>ការសម្អាតការបកប្រែ សំឡេងបញ្ចូល អក្សររត់ ឬ timeline ទាំងមូល</td>
+<td>ម៉ឺនុយ <strong>⋯</strong> របស់ timeline</td>
+<td><a href="/kroma/km/docs/0.11/subtitles/#ម៉ឺនុយ">ម៉ឺនុយ ⋯</a></td>
+</tr>
+</tbody></table></div>
+<p>timeline ខ្ពស់ជាងមុនបន្តិចតាមលំនាំដើម (220 px) ហើយធំឡើងដោយខ្លួនឯង ពេលឃ្លាដែលជាន់គ្នាត្រូវការជួរច្រើនជាងមុន។ អូសគែមខាងលើរបស់វា ដើម្បីប្តូរ ដូចមុន។</p>
+<h2 id="ពី-0-3-ទៅ-0-4-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-3-ទៅ-0-4-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.3 ទៅ 0.4៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.4 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ គន្លឹះ សំឡេង រចនាប័ទ្ម និងសទ្ទានុក្រមរបស់អ្នក នៅដដែលទាំងអស់ ហើយគម្រោងមានរូបរាង និងសំឡេងដូចមុនបេះបិទ។</p>
+<p>គ្មានអ្វីត្រូវបានផ្លាស់ទី ឬប្តូរឈ្មោះទេ។ មានរឿងថ្មីបី៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ថ្មីក្នុង 0.4</th>
+<th>នៅឯណា</th>
+<th>ព័ត៌មានបន្ថែម</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Recap narration</strong>៖ អ្នកនិទានរៀបរាប់វីដេអូឡើងវិញ ត្រូវតាមរូបភាព</td>
+<td><strong>Translate → Recap narration → Write a recap…</strong></td>
+<td><a href="/kroma/km/docs/0.11/translation/#និទានសម្រាយរឿង">និទានសម្រាយរឿង</a></td>
+</tr>
+<tr>
+<td><strong>រូបរាងតែមួយសម្រាប់រឿងភាគទាំងមូល</strong></td>
+<td><strong>Style → Whole series → Use this look for other episodes…</strong> និងជំហាន <strong>Copy the look from…</strong> ក្នុង <strong>Batch</strong></td>
+<td><a href="/kroma/km/docs/0.11/style-and-objects/#រឿងភាគទាំងមូល">រឿងភាគទាំងមូល</a></td>
+</tr>
+<tr>
+<td><strong>អារម្មណ៍សម្រាប់ឃ្លានីមួយៗ</strong> ការពន្លឿនរបស់ឃ្លានីមួយៗ <strong>Fix long lines</strong> និង <strong>Find emotions</strong></td>
+<td>បន្ទះ និងលេខនៅលើឃ្លានីមួយៗក្នុង <strong>Subtitles</strong> និង <strong>Voice → Fine-tune: timing and emotion</strong></td>
+<td><a href="/kroma/km/docs/0.11/characters-and-voices/#ពេលវេលា-និងអារម្មណ៍">ពេលវេលា និងអារម្មណ៍</a></td>
+</tr>
+</tbody></table></div>
+<p>Recap narration, <strong>Fix long lines</strong> និង <strong>Find emotions</strong> ត្រូវការ key Gemini ឬ Claude ដូចការបកប្រែដែរ។ អារម្មណ៍ត្រូវបានសម្តែងដោយសំឡេង <strong>Designed</strong> និង <strong>Cloned</strong> តែប៉ុណ្ណោះ។</p>
+<p>គម្រោងដែលរក្សាទុកដោយ 0.4 អាចមានអ្វីដែល 0.3 មិនស្គាល់ ដូចជាអារម្មណ៍របស់ឃ្លា។ 0.3 នៅតែបើកវាបាន ប៉ុន្តែមិនប្រើវាទេ។</p>
+<h2 id="ពី-0-2-ទៅ-0-3-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-2-ទៅ-0-3-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.2 ទៅ 0.3៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.3 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖ ពេលកាតនៅខាងក្រោមស្តាំបង្ហាញ <strong>Restart to update</strong> សូមចុចវា។ គម្រោង ការកំណត់ គន្លឹះ សំឡេង រចនាប័ទ្ម និងសទ្ទានុក្រមរបស់អ្នក នៅដដែលទាំងអស់។</p>
+<p>រឿងថ្មីតែមួយគឺភាសា៖ 0.3 អាចប្រើជាភាសាខ្មែរបាន។ វាចាប់ផ្តើមជា <strong>Automatic</strong> ដូច្នេះបើកុំព្យូទ័ររបស់អ្នកកំណត់ជាភាសាខ្មែរ Kroma បើកជាភាសាខ្មែរក្រោយការធ្វើបច្ចុប្បន្នភាព បើមិនដូច្នោះទេ វានៅជាភាសាអង់គ្លេស។ ប្តូរវាពេលណាក៏បានក្នុង <strong>Settings → Appearance → Language</strong>។ មើល <a href="/kroma/km/docs/0.11/settings/#ភាសា">ភាសា</a>។</p>
+<h2 id="ពី-0-1-ទៅ-0-2-មិនចាំបាច់ធ្វើអ្វីទេ"><a class="anchor" href="#ពី-0-1-ទៅ-0-2-មិនចាំបាច់ធ្វើអ្វីទេ" aria-hidden="true">#</a>ពី 0.1 ទៅ 0.2៖ មិនចាំបាច់ធ្វើអ្វីទេ</h2><p>បើអ្នកមាន 0.1.1 ឬថ្មីជាងនេះ Kroma ធ្វើបច្ចុប្បន្នភាពទៅ 0.2 ដោយខ្លួនឯង ដូចការធ្វើបច្ចុប្បន្នភាពធម្មតា៖</p>
+<ol>
+<li>Kroma ពិនិត្យរកកំណែថ្មីពេលវាចាប់ផ្តើម និងរៀងរាល់ ៤ ម៉ោងម្តង។</li>
+<li>វាទាញយក 0.2 នៅពីក្រោយ។ ប្រអប់មួយនៅខាងស្តាំខាងក្រោមបង្ហាញដំណើរការ។</li>
+<li>ពេលប្រអប់នោះបង្ហាញ <strong>Restart to update</strong> ចុចវាពេលអ្នករួចរាល់។ Kroma បើកឡើងវិញជាមួយ 0.2 ហើយគម្រោងរបស់អ្នកបើកមកវិញ។</li>
+</ol>
+<p>គ្មានអ្វីត្រូវបម្លែង ហើយគ្មានអ្វីត្រូវរៀបចំម្តងទៀតទេ។ គម្រោង ការកំណត់ key សំឡេង និងរឿងរបស់អ្នក នៅដដែលទាំងអស់។ បើ <strong>Update automatically</strong> បិទ ចុច <strong>Download</strong> លើប្រអប់ ឬ <strong>Check now</strong> ក្នុង <strong>Settings → About</strong>។ ព័ត៌មានលម្អិតសម្រាប់ប្រព័ន្ធនីមួយៗ មាននៅ <a href="/kroma/km/docs/0.11/updates/">ការធ្វើបច្ចុប្បន្នភាព</a>។</p>
+<p>បើអ្នកនៅមាន <strong>0.1.0</strong> វាមិនអាចធ្វើបច្ចុប្បន្នភាពដោយខ្លួនឯងបានទេ៖ ទាញយក 0.2 ម្តងពី<a href="/kroma/km/#download">ទំព័រទាញយក</a> ហើយដំឡើងវាពីលើកំណែចាស់ ដូចក្នុង <a href="/kroma/km/docs/0.11/installation/">ការដំឡើង</a>។ លើ Mac អូសវាទៅក្នុង <strong>Applications</strong> ហើយជ្រើសជំនួសកម្មវិធីចាស់។</p>
+<h2 id="ពីររឿងដែលគួរពិនិត្យ"><a class="anchor" href="#ពីររឿងដែលគួរពិនិត្យ" aria-hidden="true">#</a>ពីររឿងដែលគួរពិនិត្យ</h2><p>ទាំងនេះមិនមែនថ្មីក្នុង 0.2 ទេ ប៉ុន្តែអ្នកដែលមកពីកំណែ 0.1 ដំបូងៗ ពេលខ្លះរំលងវា៖</p>
+<ul>
+<li><strong>API key របស់អ្នក។</strong> មុន 0.1.11 ការធ្វើបច្ចុប្បន្នភាពអាចធ្វើឱ្យ Kroma បាត់ key ដែលវាមិនអាចអានពី keychain របស់ Mac បាន។ បើប្រអប់ key ណាមួយក្នុង <strong>Settings → Translation</strong>, <strong>Speech to Text</strong> ឬ <strong>Posting</strong> នៅទទេ ឬប្រាប់ថាមាន key រក្សាទុក តែអានមិនបាន សូមបិទភ្ជាប់ key ម្តងទៀត។ ពេល Mac សួរ ជ្រើស <strong>Always Allow</strong>។ ចាប់ពី 0.1.11 key ត្រូវបានរក្សាទុកឆ្លងកាត់ការធ្វើបច្ចុប្បន្នភាព។</li>
+<li><strong>ការជូនដំណឹង។</strong> 0.2 ប្រាប់អ្នកពេលការងារវែងៗរួចរាល់ ដោយការជូនដំណឹងរបស់ប្រព័ន្ធ និងសំឡេង។ បើអ្នកមិនឃើញ បើក <strong>Settings → Notifications → Not seeing them?</strong> ហើយអនុញ្ញាត Kroma Studio ក្នុងការកំណត់របស់ប្រព័ន្ធ។ មើល <a href="/kroma/km/docs/0.11/notifications/#មិនឃើញការជូនដំណឹង">ការជូនដំណឹង</a>។</li>
+</ul>
+<h2 id="អ្វីដែលខុសគ្នាក្នុង-0-2"><a class="anchor" href="#អ្វីដែលខុសគ្នាក្នុង-0-2" aria-hidden="true">#</a>អ្វីដែលខុសគ្នាក្នុង 0.2</h2><p>គ្មានអ្វីដែលអ្នកធ្លាប់ប្រើបាត់ទៅណាទេ។ មានរបស់ខ្លះប្តូរកន្លែង ឬប្តូរឈ្មោះ៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ក្នុង 0.1</th>
+<th>ក្នុង 0.2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Objects → Cover original subtitles</strong> ប្រអប់មួយលើផ្នែកខាងក្រោមនៃរូបភាព</td>
+<td><strong>Objects → Hide original subtitles</strong> រកអក្សររត់ដិតជាប់ ហើយធ្វើឱ្យព្រិលត្រូវតែវា។ មើល <a href="/kroma/km/docs/0.11/style-and-objects/#លាក់អក្សររត់ដើម">លាក់អក្សររត់ដើម</a>។</td>
+</tr>
+<tr>
+<td>Preset បួន៖ <strong>Classic</strong>, <strong>Yellow</strong>, <strong>Box</strong>, <strong>TikTok</strong></td>
+<td>Preset 33 ក្នុងបួនក្រុម។ <strong>Box</strong> ឥឡូវហៅថា <strong>Dark box</strong>។ គម្រោងរបស់អ្នករក្សារូបរាងដដែល។</td>
+</tr>
+<tr>
+<td><strong>Translate missing</strong> ក្នុង <strong>Translate → Step by step</strong></td>
+<td><strong>Only missing</strong></td>
+</tr>
+<tr>
+<td><strong>Image / logo</strong> ក្នុង <strong>Objects</strong></td>
+<td><strong>Image</strong></td>
+</tr>
+<tr>
+<td>របារជំហាន</td>
+<td><strong>របារស្ថានភាព</strong>៖ ជំហាន និង <strong>Next</strong> ដដែល បូករួមទាំងម៉ាស៊ីនសំឡេង Batch និងការធ្វើបច្ចុប្បន្នភាព នៅលើគ្រប់ទំព័រ</td>
+</tr>
+<tr>
+<td>វីដេអូម្តងមួយពី <strong>Media</strong></td>
+<td><strong>Media</strong> នៅតែទាញយកវីដេអូមួយ ចំណែក <strong>Downloads</strong> (Download Center) ទាញយករឿងភាគទាំងមូល។ មើល <a href="/kroma/km/docs/0.11/downloading/">ការទាញយកវីដេអូ</a>។</td>
+</tr>
+<tr>
+<td>បង្ហោះឯកសារតែមួយទៅគ្រប់វេទិកា</td>
+<td>វេទិកានីមួយៗទទួលទម្រង់ផ្ទាល់ខ្លួន៖ YouTube 16:9, Facebook និង TikTok 9:16 ជាលំនាំដើម។ មើល <a href="/kroma/km/docs/0.11/posting/#ទម្រង់សម្រាប់វេទិកានីមួយៗ">ការបង្ហោះ</a>។</td>
+</tr>
+<tr>
+<td>Khmer Voice Studio ដំណើរការដាច់ដោយឡែក</td>
+<td>ម៉ាស៊ីនសំឡេងផ្ទាល់របស់ Kroma៖ <strong>Settings → Voice Engine → Install voice engine</strong>។ មើល <a href="/kroma/km/docs/0.11/voice-engine/">ម៉ាស៊ីនសំឡេង</a>។</td>
+</tr>
+</tbody></table></div>
+<p>ថ្មីក្នុងម៉ឺនុយខាងឆ្វេង៖ <strong>Story</strong>, <strong>Downloads</strong> និង <strong>Batch</strong> នៅក្រោម <strong>Voices</strong>។ ថ្មីក្នុងរបារចំណងជើង៖ កណ្តឹងការជូនដំណឹង។</p>
+<h2 id="អ្វីដែលនៅដដែល"><a class="anchor" href="#អ្វីដែលនៅដដែល" aria-hidden="true">#</a>អ្វីដែលនៅដដែល</h2><p>ការធ្វើបច្ចុប្បន្នភាពគ្រាន់តែជំនួសកម្មវិធីប៉ុណ្ណោះ។ អ្វីៗដែលអ្នកបានបង្កើតនៅដដែល ព្រោះវាស្ថិតនៅក្រៅកម្មវិធី (<a href="/kroma/km/docs/0.11/projects-and-files/#ទីតាំងឯកសារ">ទីតាំងឯកសារ</a>)៖</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>អ្វី</th>
+<th>នៅដដែល?</th>
+<th>ទីតាំង</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>គម្រោងរបស់អ្នក (ឯកសារ <code>.kroma</code>)</td>
+<td>បាទ/ចាស ជាមួយរូបរាងដូចដើមទាំងស្រុង</td>
+<td>កន្លែងណាដែលអ្នកបានរក្សាទុក</td>
+</tr>
+<tr>
+<td>គម្រោងដែលអ្នកកំពុងបើក</td>
+<td>បាទ/ចាស វាបើកមកវិញ</td>
+<td>autosave ក្នុងថតការកំណត់របស់ Kroma</td>
+</tr>
+<tr>
+<td>ការកំណត់ និង API key</td>
+<td>បាទ/ចាស</td>
+<td><code>settings.json</code> ក្នុងថតការកំណត់របស់ Kroma</td>
+</tr>
+<tr>
+<td>My styles</td>
+<td>បាទ/ចាស</td>
+<td><code>my-styles.json</code> ក្នុងថតការកំណត់របស់ Kroma</td>
+</tr>
+<tr>
+<td>ម៉ាស៊ីនសំឡេង</td>
+<td>បាទ/ចាស</td>
+<td><code>voice-engine</code> ក្នុងថតការកំណត់របស់ Kroma</td>
+</tr>
+<tr>
+<td>សំឡេងក្លូន និងគំរូសំឡេង</td>
+<td>បាទ/ចាស</td>
+<td><code>voices</code> ក្នុងថតបណ្ណាល័យ Kroma Studio</td>
+</tr>
+<tr>
+<td>រឿង ជួររង់ចាំទាញយក បញ្ជី batch</td>
+<td>បាទ/ចាស</td>
+<td><code>stories</code>, <code>downloads</code>, <code>batch.json</code> ក្នុងថតបណ្ណាល័យ</td>
+</tr>
+<tr>
+<td>បន្ទាត់សំឡេង ការទាញយក ការនាំចេញ</td>
+<td>បាទ/ចាស</td>
+<td>ថតបណ្ណាល័យ Kroma Studio</td>
+</tr>
+<tr>
+<td>ទំហំផ្ទាំង ប្រវត្តិការជូនដំណឹង</td>
+<td>បាទ/ចាស</td>
+<td>កន្លែងផ្ទុកផ្ទាល់ខ្លួនរបស់ Kroma ក្នុងថតការកំណត់</td>
+</tr>
+</tbody></table></div>
+<p>គម្រោងដែលបង្កើតក្នុងកំណែ 0.1.x ណាមួយ បើកបានក្នុង 0.2។ គម្រោងដែលរក្សាទុកដោយ 0.2 អាចប្រើអ្វីដែល 0.1 មិនស្គាល់ ដូចជាអក្សររត់មានចលនា ឬគម្រប។</p>
+<h2 id="ដំឡើងកំណែចាស់"><a class="anchor" href="#ដំឡើងកំណែចាស់" aria-hidden="true">#</a>ដំឡើងកំណែចាស់</h2><p>បើកំណែថ្មីបង្កបញ្ហាដល់អ្នក អ្នកអាចត្រឡប់ក្រោយវិញបាន៖</p>
+<ol>
+<li>បិទ <strong>Settings → About → Update automatically</strong> ដើម្បីកុំឱ្យ Kroma ធ្វើបច្ចុប្បន្នភាពម្តងទៀតភ្លាមៗ។</li>
+<li>បើក <a href="https://github.com/Heang-Dev/kroma/releases" target="_blank" rel="noreferrer">GitHub Releases</a> ហើយរកកំណែដែលអ្នកចង់បាន។</li>
+<li>នៅក្រោម <strong>Assets</strong> ទាញយកឯកសារសម្រាប់ប្រព័ន្ធរបស់អ្នក៖</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ប្រព័ន្ធ</th>
+<th>ឯកសារ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>macOS</td>
+<td><code>Kroma-Studio-&lt;version&gt;-arm64.dmg</code></td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>Kroma-Studio-Setup-&lt;version&gt;.exe</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>Kroma-Studio-&lt;version&gt;-&lt;arch&gt;.AppImage</code> ឬកញ្ចប់ <code>.deb</code></td>
+</tr>
+</tbody></table></div>
+<ol start="4">
+<li>ដំឡើងវាពីលើកំណែបច្ចុប្បន្ន ដូចក្នុង <a href="/kroma/km/docs/0.11/installation/">ការដំឡើង</a>។</li>
+</ol>
+<p>គម្រោង និងការកំណត់របស់អ្នកនៅដដែល។ គម្រោងដែលរក្សាទុកដោយកំណែថ្មីជាង អាចប្រើអ្វីដែលកំណែចាស់មិនស្គាល់ (ឧទាហរណ៍ កំណែចាស់បង្ហាញអក្សររត់ដោយគ្មានចលនា) ដូច្នេះសូមរក្សាច្បាប់ចម្លងនៃអ្វីដែលសំខាន់ មុនពេលត្រឡប់ក្រោយ។ ការត្រឡប់ពី 0.9 ទៅ 0.8 ឬចាស់ជាងនេះ ត្រូវប្រុងប្រយ័ត្នបន្ថែម៖ កំណែទាំងនោះប្រើតែ <code>Movies/Kroma Studio</code> (ឬ <code>Videos/Kroma Studio</code>) មិនមែនបណ្ណាល័យនៅក្នុងពពកទេ ហើយវាមិនអាចធ្វើតាមផ្លូវ <code>@library/…</code> ដែល 0.9 សរសេរក្នុងគម្រោងបានទេ។ សូមផ្លាស់ការងាររបស់អ្នកត្រឡប់មក <strong>This computer</strong> ក្នុង <strong>Settings → Folders</strong> ជាមុនសិន ហើយរំពឹងថាគម្រោងដែលរក្សាទុកដោយ 0.9 នឹងរកវីដេអូរបស់វាមិនឃើញក្នុងកំណែចាស់។ អានឯកសារណែនាំរបស់កំណែចាស់ ដោយប្រើម៉ឺនុយកំណែនៅខាងលើរបារចំហៀង ហើយមើលអ្វីដែលបានផ្លាស់ប្តូរក្នុង<a href="/kroma/km/docs/0.11/release-notes/">កំណត់ចំណាំកំណែ</a>។</p>
+<p>សូម<a href="/kroma/km/docs/0.11/troubleshooting/#ការរាយការណ៍បញ្ហា">រាយការណ៍បញ្ហា</a>ផងដែរ ដើម្បីឱ្យវាអាចត្រូវបានជួសជុល។</p>
+<h2 id="ផ្លាស់ទៅកុំព្យូទ័រថ្មី"><a class="anchor" href="#ផ្លាស់ទៅកុំព្យូទ័រថ្មី" aria-hidden="true">#</a>ផ្លាស់ទៅកុំព្យូទ័រថ្មី</h2><p>បើការងាររបស់អ្នកនៅក្នុងពពក (មើល <a href="/kroma/km/docs/0.11/projects-and-files/#ការងាររបស់អ្នកនៅក្នុង-google-drive">ការងាររបស់អ្នកនៅក្នុង Google Drive</a>) អ្នកមិនត្រូវការជំហានទី 4 និងទី 5 ខាងក្រោមទេ៖ ដំឡើងកម្មវិធីពពកនៅលើកុំព្យូទ័រថ្មី ចូលគណនី ហើយទុកឱ្យវាធ្វើសមកាលកម្ម។ គម្រោង សំឡេង រឿង និងបញ្ជី Batch របស់អ្នកមកជាមួយវា។</p>
+<ol>
+<li>ដំឡើង Kroma លើកុំព្យូទ័រថ្មី (<a href="/kroma/km/docs/0.11/installation/">ការដំឡើង</a>) ហើយលើ Mac ដំឡើងឧបករណ៍ម្តងទៀត (<code>brew install ffmpeg yt-dlp</code>)។</li>
+<li>បន្ថែម API key របស់អ្នកម្តងទៀតក្នុង <a href="/kroma/km/docs/0.11/settings/">Settings</a>។ key ត្រូវបានអ៊ិនគ្រីបដោយ keychain របស់កុំព្យូទ័រចាស់ ដូច្នេះមិនអាចចម្លងទៅបានទេ។</li>
+<li>ដំឡើងម៉ាស៊ីនសំឡេងម្តងទៀតក្នុង <strong>Settings → Voice Engine</strong> បើអ្នកប្រើវា។</li>
+<li>ដើម្បីរក្សាសំឡេងក្លូន ចម្លងថត <code>voices</code> ពីថតបណ្ណាល័យ Kroma Studio ចាស់ ទៅក្នុងថតថ្មី នៅកន្លែងដដែល។ ចម្លង <code>stories</code> ផងដែរសម្រាប់រឿងរបស់អ្នក និង <code>my-styles.json</code> (ក្នុងថតការកំណត់) សម្រាប់រចនាប័ទ្មរបស់អ្នក។</li>
+<li>ដើម្បីយកគម្រោងទៅ សូមធ្វើតាម <a href="/kroma/km/docs/0.11/projects-and-files/#ផ្លាស់គម្រោងទៅកុំព្យូទ័រផ្សេង">ផ្លាស់គម្រោងទៅកុំព្យូទ័រផ្សេង</a>។ ឯកសារគម្រោងគ្រាន់តែចង្អុលទៅវីដេអូ និងបន្ទាត់សំឡេងរបស់វា ដូច្នេះត្រូវចម្លងបណ្ណាល័យផងដែរ។ សម្រាប់រឿងភាគ ចម្លងថតរបស់វាក្នុង <code>projects</code> ដែលមាន <code>kroma-glossary.json</code> របស់វា។</li>
+</ol>
+<p>ការកំណត់ផ្សេងទៀតរបស់អ្នក (អ្នកបកប្រែ ថត រូបរាង ជាដើម) នៅក្នុង <code>settings.json</code>។ អ្នកអាចចម្លងឯកសារនោះទៅក្នុងថតការកំណត់របស់កុំព្យូទ័រថ្មី ពេល Kroma បិទ។ key នៅក្នុងវានឹងមិនដំណើរការទេ ដូច្នេះសូមបន្ថែមវាម្តងទៀត។</p>
+1b:["$","main",null,{"className":"min-w-0","children":[["$","div",null,{"role":"note","className":"mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border border-warning/40 bg-warning/10 px-4 py-3 text-[13px]","children":[["$","$L40",null,{"icon":{"name":"triangle-exclamation-point","size":24,"node":[["path",{"d":"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3","key":"wmoenq"}],["path",{"d":"M12 9v4","key":"juzpu7"}],["path",{"d":"M12 17h.01","key":"p32p05"}]],"aliases":["alert-triangle","triangle-alert"]},"className":"size-4 shrink-0 text-warning"}],["$","span",null,{"children":"អ្នកកំពុងអានឯកសារណែនាំសម្រាប់ Kroma 0.11។ កំណែថ្មីបំផុតគឺ 0.12.x។"}],["$","$L39",null,{"href":"/km/docs/0.12/upgrade/","className":"font-medium underline underline-offset-2","children":["ទៅកាន់ឯកសារណែនាំថ្មីបំផុត"," →"]}]]}],[["$","p",null,{"className":"text-[12.5px] font-medium tracking-[0.08em] text-brand uppercase","children":"កំណែនេះ"}],["$","h1",null,{"className":"mt-2 text-[clamp(28px,4vw,40px)] font-semibold","children":"ការណែនាំអំពីការដំឡើងកំណែ"}],["$","div",null,{"className":"docs-prose mt-6","dangerouslySetInnerHTML":{"__html":"$41"}}]],"$L42"]}]
+1c:["$","aside",null,{"className":"hidden xl:sticky xl:top-[84px] xl:block xl:self-start","children":[["$","p",null,{"className":"text-xs tracking-wider text-muted-foreground uppercase","children":"នៅលើទំព័រនេះ"}],["$","$L43",null,{"items":[{"depth":2,"id":"ពី-0-10-ទៅ-0-11-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.10 ទៅ 0.11៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-9-ទៅ-0-10-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.9 ទៅ 0.10៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-8-ទៅ-0-9-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.8 ទៅ 0.9៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-7-ទៅ-0-8-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.7 ទៅ 0.8៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-6-ទៅ-0-7-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.6 ទៅ 0.7៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-5-ទៅ-0-6-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.5 ទៅ 0.6៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-4-ទៅ-0-5-ចុចតែម្តងលើ-mac","text":"ពី 0.4 ទៅ 0.5៖ ចុចតែម្តងលើ Mac"},{"depth":2,"id":"ពី-0-3-ទៅ-0-4-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.3 ទៅ 0.4៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-2-ទៅ-0-3-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.2 ទៅ 0.3៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពី-0-1-ទៅ-0-2-មិនចាំបាច់ធ្វើអ្វីទេ","text":"ពី 0.1 ទៅ 0.2៖ មិនចាំបាច់ធ្វើអ្វីទេ"},{"depth":2,"id":"ពីររឿងដែលគួរពិនិត្យ","text":"ពីររឿងដែលគួរពិនិត្យ"},{"depth":2,"id":"អ្វីដែលខុសគ្នាក្នុង-0-2","text":"អ្វីដែលខុសគ្នាក្នុង 0.2"},{"depth":2,"id":"អ្វីដែលនៅដដែល","text":"អ្វីដែលនៅដដែល"},{"depth":2,"id":"ដំឡើងកំណែចាស់","text":"ដំឡើងកំណែចាស់"},{"depth":2,"id":"ផ្លាស់ទៅកុំព្យូទ័រថ្មី","text":"ផ្លាស់ទៅកុំព្យូទ័រថ្មី"}]}]]}]
+1d:["$","$L44",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@45"}]}]
+24:["$","meta","4",{"property":"og:site_name","content":"Kroma Studio"}]
+25:["$","meta","5",{"property":"og:locale","content":"km_KH"}]
+26:["$","meta","6",{"property":"og:image","content":"https://heang-dev.github.io/kroma/assets/og-docs-km.png"}]
+27:["$","meta","7",{"property":"og:image:width","content":"1200"}]
+28:["$","meta","8",{"property":"og:image:height","content":"630"}]
+29:["$","meta","9",{"property":"og:image:alt","content":"ឯកសារណែនាំ Kroma Studio"}]
+2a:["$","meta","10",{"property":"og:type","content":"website"}]
+2b:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
+2c:["$","meta","12",{"name":"twitter:title","content":"ការណែនាំអំពីការដំឡើងកំណែ · v0.11 · ឯកសារណែនាំ · Kroma Studio"}]
+2d:["$","meta","13",{"name":"twitter:description","content":"គ្រប់យ៉ាងអំពី Kroma Studio ចាប់ពីការដំឡើង រហូតដល់ការបង្ហោះវីដេអូរបស់អ្នក។"}]
+2e:["$","meta","14",{"name":"twitter:image","content":"https://heang-dev.github.io/kroma/assets/og-docs-km.png"}]
+2f:["$","meta","15",{"name":"twitter:image:alt","content":"ឯកសារណែនាំ Kroma Studio"}]
+30:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+31:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+32:["$","link","18",{"rel":"icon","href":"/kroma/assets/kroma-favicon.png"}]
+33:["$","$L46","19",{}]
+34:["$","meta",null,{"name":"next-size-adjust","content":""}]
+47:I[23051,["$2","$3","$4","$5","$6","$38"],"CodeCopy"]
+d:300
+3c:["$","div","សំឡេង",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"សំឡេង"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","characters-and-voices",{"children":["$","$L39",null,{"href":"/km/docs/0.11/characters-and-voices/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"តួអង្គ និងសំឡេង"}]}],["$","li","voice-library",{"children":["$","$L39",null,{"href":"/km/docs/0.11/voice-library/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"បណ្ណាល័យសំឡេង"}]}],["$","li","voice-engine",{"children":["$","$L39",null,{"href":"/km/docs/0.11/voice-engine/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ម៉ាស៊ីនសំឡេង"}]}],["$","li","voice-cloning",{"children":["$","$L39",null,{"href":"/km/docs/0.11/voice-cloning/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការចម្លងសំឡេង"}]}],["$","li","story",{"children":["$","$L39",null,{"href":"/km/docs/0.11/story/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ស្ទូឌីយោរឿង"}]}]]}]]}]
+3d:["$","div","ការបង្ហោះ",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ការបង្ហោះ"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","posting",{"children":["$","$L39",null,{"href":"/km/docs/0.11/posting/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការបង្ហោះ"}]}]]}]]}]
+3e:["$","div","ឯកសារយោង",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"ឯកសារយោង"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","keyboard-shortcuts",{"children":["$","$L39",null,{"href":"/km/docs/0.11/keyboard-shortcuts/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ផ្លូវកាត់ក្តារចុច"}]}],["$","li","projects-and-files",{"children":["$","$L39",null,{"href":"/km/docs/0.11/projects-and-files/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"គម្រោង និងឯកសារ"}]}],["$","li","settings",{"children":["$","$L39",null,{"href":"/km/docs/0.11/settings/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការកំណត់"}]}],["$","li","notifications",{"children":["$","$L39",null,{"href":"/km/docs/0.11/notifications/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ការជូនដំណឹង"}]}],["$","li","troubleshooting",{"children":["$","$L39",null,{"href":"/km/docs/0.11/troubleshooting/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"ដោះស្រាយបញ្ហា"}]}]]}]]}]
+3f:["$","div","កំណែនេះ",{"children":[["$","p",null,{"className":"mb-1.5 px-2 text-[12px] font-semibold","children":"កំណែនេះ"}],["$","ul",null,{"className":"grid list-none gap-0.5 border-l p-0","children":[["$","li","release-notes",{"children":["$","$L39",null,{"href":"/km/docs/0.11/release-notes/","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors border-transparent text-muted-foreground hover:border-muted-foreground hover:text-foreground","children":"កំណត់ចំណាំកំណែ"}]}],["$","li","upgrade",{"children":["$","$L39",null,{"href":"/km/docs/0.11/upgrade/","aria-current":"page","className":"-ml-px block border-l py-1 pl-3 text-[13px] no-underline transition-colors rounded-r-md border-brand bg-brand/10 font-medium text-brand","children":"ការណែនាំអំពីការដំឡើងកំណែ"}]}]]}]]}]
+42:[["$","$L47",null,{"copy":"ចម្លង","copied":"បានចម្លង"}],["$","div",null,{"className":"mt-14 grid gap-3 border-t pt-6 sm:grid-cols-2","children":[["$","$L39",null,{"href":"/km/docs/0.11/release-notes/","className":"group rounded-lg border p-4 no-underline hover:bg-accent/50","children":[["$","span",null,{"className":"flex items-center gap-1.5 text-xs text-muted-foreground","children":[["$","$L40",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3.5"}]," ","មុន"]}],["$","span",null,{"className":"mt-1 block text-[14px] font-medium","children":"កំណត់ចំណាំកំណែ"}]]}],"$undefined"]}],["$","a",null,{"href":"https://github.com/Heang-Dev/KROMA.STUDIO/edit/main/website/content/docs/0.11/km/upgrade.md","target":"_blank","rel":"noreferrer","className":"mt-6 inline-flex items-center gap-1.5 text-[13px] text-muted-foreground no-underline hover:text-foreground","children":[["$","$L40",null,{"icon":{"name":"pencil","size":24,"node":[["path",{"d":"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z","key":"1a8usu"}],["path",{"d":"m15 5 4 4","key":"1mk7zo"}]]},"className":"size-3.5"}]," ","កែទំព័រនេះនៅលើ GitHub"]}]]
+45:null
+37:true
+d:C
+36:0
+16:"$undefined"
+13:"$undefined"
+11:"$undefined"
+f:"$undefined"
+c:"$undefined"
+35:"$undefined"
+1e:"$undefined"
