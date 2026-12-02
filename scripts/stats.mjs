@@ -39,7 +39,10 @@ export async function run({ env, fetch, now, prevText, log = () => {} }) {
 	const dry = env.DRY_RUN === "1";
 	const getJson = async (url, headers) => {
 		const res = await fetch(url, { headers: { "User-Agent": "kroma-stats", ...headers }, signal: AbortSignal.timeout(30_000) });
-		if (!res.ok) throw new Error(`${res.status} ${String(url).replace(/\?.*/, "")}`);
+		if (!res.ok) {
+			const body = await (res.text ? res.text() : Promise.resolve("")).catch(() => "");
+			throw new Error(`${res.status} ${String(url).replace(/\?.*/, "")}${body ? `: ${body.replace(/\s+/g, " ").slice(0, 200)}` : ""}`);
+		}
 		return res.json();
 	};
 	const goatOn = Boolean(env.GOATCOUNTER_CODE && env.GOATCOUNTER_TOKEN);

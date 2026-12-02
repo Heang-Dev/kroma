@@ -48,7 +48,8 @@ jobs:
           PREV: prev.json
           OUT: out/stats.json
       - name: Publish stats.json
-        if: hashFiles('out/stats.json') != ''
+        # Also after a GoatCounter failure (the run fails so it shows, but the GitHub numbers are saved).
+        if: always() && hashFiles('out/stats.json') != ''
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

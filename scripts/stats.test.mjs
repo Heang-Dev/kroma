@@ -86,3 +86,14 @@ test("without GoatCounter set up, the job still moves on (and has no site downlo
 	assert.equal(r.exitCode, 0);
 	assert.ok(!net.calls.some((c) => c.url.startsWith("https://discord.com")), "GitHub's count alone posts nothing");
 });
+
+test("an API error says what the server answered", async () => {
+	const fetch = async (url) => {
+		const u = new URL(url);
+		if (u.hostname === "api.github.com") return { ok: true, status: 200, json: async () => [] };
+		return { ok: false, status: 404, json: async () => ({ error: "no site for this token" }), text: async () => '{"error":"no site for this token"}' };
+	};
+	const logs = [];
+	await run({ env, fetch, now: new Date("2026-12-01T12:07:00Z"), prevText: prev(), log: (m) => logs.push(m) });
+	assert.ok(logs.some((l) => l.includes("404") && l.includes("no site for this token")), logs.join("\n"));
+});
