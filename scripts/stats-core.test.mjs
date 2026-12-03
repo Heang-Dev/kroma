@@ -192,3 +192,13 @@ test("honest: a milestone marked done before site downloads reached it is posted
 	const b = advance(old, sample({ clicks: { mac: 0, windows: 101, appimage: 0, deb: 0 }, windowEnd: "2026-12-01T11:00:00Z" }), "2026-12-01T11:07:00Z");
 	assert.deepEqual(b.newMilestones, [100]);
 });
+
+test("goatcounter: a window is asked for one UTC day at a time", async () => {
+	const { utcDayChunks } = await import("./stats-core.mjs");
+	assert.deepEqual(utcDayChunks("2026-12-02T22:00:00.000Z", "2026-12-03T00:59:59.000Z"), [
+		{ start: "2026-12-02T22:00:00.000Z", end: "2026-12-02T23:59:59.000Z" },
+		{ start: "2026-12-03T00:00:00.000Z", end: "2026-12-03T00:59:59.000Z" },
+	]);
+	assert.deepEqual(utcDayChunks("2026-12-02T10:00:00.000Z", "2026-12-02T10:59:59.000Z"), [{ start: "2026-12-02T10:00:00.000Z", end: "2026-12-02T10:59:59.000Z" }]);
+	assert.deepEqual(utcDayChunks("2026-12-02T11:00:00.000Z", "2026-12-02T10:59:59.000Z"), []);
+});

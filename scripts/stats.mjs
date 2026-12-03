@@ -24,6 +24,7 @@ import {
 	milestoneMessage,
 	parsePrev,
 	siteClicks,
+	utcDayChunks,
 	yesterdayRange,
 } from "./stats-core.mjs";
 
@@ -60,11 +61,8 @@ export async function run({ env, fetch, now, prevText, log = () => {} }) {
 		return all;
 	}
 
-	/** Visits, download clicks and countries for [start, end], or null when GoatCounter isn't set up. */
-	async function goatSample(start, end) {
-		if (!goatOn) return null;
-		if (start >= end) return { visitors: 0, clicks: siteClicks([]), countries: [] };
-		const range = { start, end };
+	/** Visits, download clicks and countries for one UTC day's piece of the window. */
+	async function goatDay(range) {
 		const total = await goat("/stats/total", range);
 		const hits = [];
 		const seen = [];
@@ -80,6 +78,26 @@ export async function run({ env, fetch, now, prevText, log = () => {} }) {
 			clicks: siteClicks(hits),
 			countries: (locations.stats ?? []).map(countryOf).filter((c) => /^[A-Z]{2}$/.test(c)),
 		};
+	}
+
+	/** Visits, download clicks and countries for [start, end], or null when GoatCounter isn't set up. */
+	async function goatSample(start, end) {
+		if (!goatOn) return null;
+		const sum = { visitors: 0, clicks: siteClicks([]), countries: [] };
+		for (const range of utcDayChunks(start, end)) {
+			let day;
+			try {
+				day = await goatDay(range);
+			} catch (err) {
+				// A day with no visits yet: GoatCounter says "not found" instead of zero.
+				if (/^404 .*not found/i.test(err.message)) continue;
+				throw err;
+			}
+			sum.visitors += day.visitors;
+			for (const k of Object.keys(sum.clicks)) sum.clicks[k] += day.clicks[k];
+			sum.countries.push(...day.countries);
+		}
+		return sum;
 	}
 
 	/** Yesterday's top countries and referrers ("Cambodia 20"), cleaned for Discord. */

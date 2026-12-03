@@ -198,3 +198,20 @@ export function cleanName(name) {
 		.trim()
 		.slice(0, 40);
 }
+
+/**
+ * A GoatCounter window split at UTC midnight, one piece per day. GoatCounter answers "not found" for a range that runs
+ * into a day with no visits yet, so each day is asked on its own and an empty day counts as zero.
+ */
+export function utcDayChunks(start, end) {
+	const out = [];
+	let from = Date.parse(start);
+	const to = Date.parse(end);
+	while (from <= to) {
+		const dayEnd = Date.UTC(new Date(from).getUTCFullYear(), new Date(from).getUTCMonth(), new Date(from).getUTCDate() + 1) - 1000;
+		const pieceEnd = Math.min(dayEnd, to);
+		out.push({ start: new Date(from).toISOString(), end: new Date(pieceEnd).toISOString() });
+		from = pieceEnd + 1000;
+	}
+	return out;
+}

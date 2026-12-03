@@ -97,3 +97,26 @@ test("an API error says what the server answered", async () => {
 	await run({ env, fetch, now: new Date("2026-12-01T12:07:00Z"), prevText: prev(), log: (m) => logs.push(m) });
 	assert.ok(logs.some((l) => l.includes("404") && l.includes("no site for this token")), logs.join("\n"));
 });
+
+test("goatcounter: a day with no data yet ('not found') counts as zero, and the run succeeds", async () => {
+	const calls = [];
+	const json = (body, status = 200) => ({ ok: status < 400, status, json: async () => body, text: async () => JSON.stringify(body) });
+	const fetch = async (url) => {
+		calls.push(String(url));
+		const u = new URL(url);
+		if (u.hostname === "api.github.com") return json(u.searchParams.get("page") === "1" ? releases : []);
+		if (u.hostname.endsWith("goatcounter.com")) {
+			// GoatCounter answers "not found" for a range in a day that has no visits yet.
+			if ((u.searchParams.get("end") ?? "").startsWith("2026-12-03")) return json({ error: "not found" }, 404);
+			if (u.pathname.endsWith("/stats/total")) return json({ total: 7, total_events: 1 });
+			if (u.pathname.endsWith("/stats/hits")) return json({ hits: [{ path: "download-mac", event: true, count: 1, path_id: 3 }], more: false });
+			if (u.pathname.endsWith("/stats/locations")) return json({ stats: [{ id: "KH", name: "Cambodia", count: 6 }] });
+		}
+		return json({ id: "1" });
+	};
+	const r = await run({ env, fetch, now: new Date("2026-12-03T01:37:00Z"), prevText: prev({ last: { runAt: "2026-12-02T22:00:00.000Z", milestones: [], dailyPostDate: "2026-12-03", daily: null } }) });
+	assert.equal(r.exitCode, 0);
+	assert.equal(r.out.visitors, 6);
+	assert.equal(r.out.siteDownloads.mac, 1);
+	assert.equal(r.out.last.runAt, "2026-12-03T01:00:00.000Z");
+});
