@@ -120,3 +120,28 @@ test("goatcounter: a day with no data yet ('not found') counts as zero, and the 
 	assert.equal(r.out.siteDownloads.mac, 1);
 	assert.equal(r.out.last.runAt, "2026-12-03T01:00:00.000Z");
 });
+
+test("goatcounter: a rate limit (429) is waited out and retried, and calls are paced", async () => {
+	const json = (body, status = 200) => ({ ok: status < 400, status, json: async () => body, text: async () => JSON.stringify(body) });
+	let limited = 0;
+	const waits = [];
+	const fetch = async (url) => {
+		const u = new URL(url);
+		if (u.hostname === "api.github.com") return json(u.searchParams.get("page") === "1" ? releases : []);
+		if (u.hostname.endsWith("goatcounter.com")) {
+			if (u.pathname.endsWith("/stats/hits") && limited < 2) {
+				limited++;
+				return json({ error: "rate limited exceeded; try again in 278.952967ms" }, 429);
+			}
+			if (u.pathname.endsWith("/stats/total")) return json({ total: 3, total_events: 0 });
+			if (u.pathname.endsWith("/stats/hits")) return json({ hits: [], more: false });
+			if (u.pathname.endsWith("/stats/locations")) return json({ stats: [] });
+		}
+		return json({ id: "1" });
+	};
+	const r = await run({ env, fetch, now: new Date("2026-12-01T12:07:00Z"), prevText: prev(), sleep: async (ms) => waits.push(ms) });
+	assert.equal(r.exitCode, 0);
+	assert.equal(r.out.visitors, 3);
+	assert.ok(waits.filter((ms) => ms >= 279).length >= 2, `waited out the limit: ${waits}`);
+	assert.ok(waits.some((ms) => ms >= 250 && ms < 279), `paced the calls: ${waits}`);
+});

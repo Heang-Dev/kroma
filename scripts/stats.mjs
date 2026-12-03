@@ -35,7 +35,7 @@ const countryOf = (row) => String(row.id || row.name || "").split("-")[0].toUppe
  * One run: fetch, update the totals, post. Returns the new stats (null when nothing should be written) and the exit
  * code. Throws on a GitHub failure or a broken previous stats.json.
  */
-export async function run({ env, fetch, now, prevText, log = () => {} }) {
+export async function run({ env, fetch, now, prevText, log = () => {}, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) }) {
 	const repo = env.GITHUB_REPOSITORY || "Heang-Dev/kroma";
 	const dry = env.DRY_RUN === "1";
 	const getJson = async (url, headers) => {
@@ -47,8 +47,26 @@ export async function run({ env, fetch, now, prevText, log = () => {} }) {
 		return res.json();
 	};
 	const goatOn = Boolean(env.GOATCOUNTER_CODE && env.GOATCOUNTER_TOKEN);
-	const goat = (path, params) =>
-		getJson(`https://${env.GOATCOUNTER_CODE}.goatcounter.com/api/v0${path}?${new URLSearchParams(params)}`, { Authorization: `Bearer ${env.GOATCOUNTER_TOKEN}`, "Content-Type": "application/json" });
+	// GoatCounter allows 4 requests a second: calls are spaced out, and a 429 is waited out (it says how long) and retried.
+	const GOAT_GAP_MS = 260;
+	let lastGoat = 0;
+	async function goat(path, params) {
+		const url = `https://${env.GOATCOUNTER_CODE}.goatcounter.com/api/v0${path}?${new URLSearchParams(params)}`;
+		for (let attempt = 0; ; attempt++) {
+			const gap = GOAT_GAP_MS - (Date.now() - lastGoat);
+			if (gap > 0) await sleep(gap);
+			lastGoat = Date.now();
+			const res = await fetch(url, { headers: { "User-Agent": "kroma-stats", Authorization: `Bearer ${env.GOATCOUNTER_TOKEN}`, "Content-Type": "application/json" }, signal: AbortSignal.timeout(30_000) });
+			if (res.ok) return res.json();
+			const body = await (res.text ? res.text() : Promise.resolve("")).catch(() => "");
+			if (res.status === 429 && attempt < 4) {
+				const ms = Number(/try again in ([\d.]+)ms/.exec(body)?.[1] ?? 1000);
+				await sleep(Math.ceil(ms) + 20);
+				continue;
+			}
+			throw new Error(`${res.status} ${url.replace(/\?.*/, "")}${body ? `: ${body.replace(/\s+/g, " ").slice(0, 200)}` : ""}`);
+		}
+	}
 
 	async function releases() {
 		const headers = { Accept: "application/vnd.github+json", ...(env.GITHUB_TOKEN ? { Authorization: `Bearer ${env.GITHUB_TOKEN}` } : {}) };
