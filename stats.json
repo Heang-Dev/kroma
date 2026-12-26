@@ -1,0 +1,39 @@
+{
+  "updated": "2026-12-26T18:10:23.387Z",
+  "downloads": {
+    "mac": 112,
+    "windows": 92,
+    "linux": 120,
+    "total": 324
+  },
+  "updateChecks": 201,
+  "siteDownloads": {
+    "total": 8,
+    "mac": 1,
+    "windows": 7,
+    "appimage": 0,
+    "deb": 0
+  },
+  "visitors": 36,
+  "countries": 1,
+  "countriesSeen": [
+    "KH"
+  ],
+  "last": {
+    "runAt": "2026-12-26T18:00:00.000Z",
+    "milestones": [],
+    "dailyPostDate": "2026-12-26",
+    "daily": {
+      "downloads": 324,
+      "updateChecks": 201,
+      "siteDownloads": 8,
+      "site": {
+        "mac": 1,
+        "windows": 7,
+        "appimage": 0,
+        "deb": 0
+      },
+      "visitors": 35
+    }
+  }
+}
