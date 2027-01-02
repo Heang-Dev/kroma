@@ -1,0 +1,42 @@
+{
+  "updated": "2027-01-02T20:04:38.532Z",
+  "downloads": {
+    "mac": 112,
+    "windows": 99,
+    "linux": 120,
+    "total": 331
+  },
+  "updateChecks": 210,
+  "siteDownloads": {
+    "total": 8,
+    "mac": 1,
+    "windows": 7,
+    "appimage": 0,
+    "deb": 0
+  },
+  "visitors": 41,
+  "countries": 4,
+  "countriesSeen": [
+    "JP",
+    "KH",
+    "NL",
+    "US"
+  ],
+  "last": {
+    "runAt": "2027-01-02T20:00:00.000Z",
+    "milestones": [],
+    "dailyPostDate": "2027-01-02",
+    "daily": {
+      "downloads": 331,
+      "updateChecks": 209,
+      "siteDownloads": 8,
+      "site": {
+        "mac": 1,
+        "windows": 7,
+        "appimage": 0,
+        "deb": 0
+      },
+      "visitors": 40
+    }
+  }
+}
